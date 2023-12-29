@@ -10,12 +10,7 @@ Currently, it supports the energy and gradient of:
 > * Spin-Flip (SF)-TDDFT
 > * **Mixed-Reference Spin-Flip (MRSF)-TDDFT** [^1]
 
-The unique features are:
-
-> * Low-level C/C++/Fortran with high-level Python interface for easy extendability
-> * OpenMP for parallel execution
-> * LibXC Integration for multiple exchange-functional support
-> * Tight integration with BLAS, LAPACK and nlOPT for high performance
+#### Table of contents
 
 [[_TOC_]]
 
