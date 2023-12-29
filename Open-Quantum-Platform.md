@@ -17,6 +17,8 @@ The unique features are:
 > * LibXC Integration for multiple exchange-functional support
 > * Tight integration with BLAS, LAPACK and nlOPT for high performance
 
+[[_TOC_]]
+
 ## Installation
 
 * Requirements
