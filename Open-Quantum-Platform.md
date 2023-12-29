@@ -1,6 +1,6 @@
 # Welcome to Open Quantum Platform Documentation!
 
-Open Quantum Platform (OQP) is fully modulized software<span dir=""> for performing quantum mechanical calculations featuring the innovative MRSF-TDDFT.</span>
+#### Open Quantum Platform (OQP) is fully modulized software<span dir=""> for performing quantum mechanical calculations featuring the innovative MRSF-TDDFT.</span>
 
 Currently, it supports the energy and gradient of:
 
