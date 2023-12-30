@@ -37,3 +37,5 @@ make -C build install
 ```
 
 If you want to run OQP sequentially without OpenMP, you can use the option `-DENABLE_OPENMP=OFF` in the CMake command.
+
+[Going back to Main](Main)
