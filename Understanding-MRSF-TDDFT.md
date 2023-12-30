@@ -17,18 +17,15 @@ The main source of spin contamination comes from the **red missing** responses (
 
 ![figure](uploads/9a96a82491332a96aa1764b19c795d86/SF_MRSF.png)
 
-
 Yet another important but not much-appreciated source of spin contamination is from the **mismatched** contributions of **L** and **R** of **OO TYPE** (the blues). This is because they are coming from different orbitals' spin-flip transitions as shown below. The former and latter come from spin-flip of O1 and O2 orbitals, respectively. Sometimes, the **mismatched** contributions introduce a major spin contamination.
 
 ![figure](uploads/621d5b72df322b2584574b02bcd56fa1/oo_spin_contamination.png))
-
 
 ## MRSF-TDDFT
 
 The **red missing** configurations can be added into response space by the $M_S$ = -1 component of ROHF. A _hypothetical_ single reference by combining $M_S$ = +1 and $M_S$ = -1 components of ROHF triplet can be constructed by a spinor-like transformation. See more [here](https://doi.org/10.1063/1.5044202). The resulting mixed-reference SF-TDDFT (MRSF-TDDFT) eliminates the spin contamination of SF-TDDFT, allowing automatic identification of the electronic states as singlets and triplets. It should be emphasized that MRSF-TDDFT produces not only **excited** but also **ground** electronic states. Therefore, open shell singlets such as diradicals, which cannot be studied by the Kohn-Sham DFT, can be naturally described by MRSF-TDDFT.
 
 ![figure](uploads/6313c15b4224e6360dc0385531b46de4/main_fig.png))
-
 
 |
 
@@ -54,7 +51,6 @@ The $3 \\Sigma_g^{+}$ state (\[green\]{.title-ref}), entirely composed of doubly
 
 ![figure](uploads/1ec3f1819b14883daec4d6dba64b29a1/H2_dissociation.png))
 
-
 The doubly excited configuration makes a greater contribution to the ground electronic state in the much-stretched region, eventually leading to flattening the dissociation curve at the correct dissociation limit shown by the dashed line. On the other hand, the corresponding ground state of LR-PBE0 curve (TDDFT) has to be obtained by DFT, which does not have the correct asymptotic behavior. See more [here](https://doi.org/10.1021/acs.jpclett.1c00932).
 
 ### Curve Crossing of Butadiene
@@ -65,7 +61,6 @@ One of the difficulties arising when describing the $1^1B{}\_u^+$ and the $2^1A{
 
 ![figure](uploads/32006f87c5f1c7934bf676a52c6724cd/butadiene_BLA.png))
 
-
 As seen above, while both MRSF-TDDFT as well as REKS(4,4) produce the right CI as seen in $\\delta$-CR-EOMCC(2,3), the TDDFT cannot. See more [here](https://doi.org/10.1021/acs.jpclett.1c02707).
 
 ### Conical Intersection Topology
@@ -74,11 +69,9 @@ Conical Intersection (CI) is a molecular geometry at which two (or more) adiabat
 
 ![figure](uploads/c2dad428f46e3d53b1dbbcd313b2d29b/GDV_DCV.png))
 
-
 for the case of a crossing between the ground ($S_0$) and the lowest excited $S_1$ singlet states. The degeneracy is lifted linearly along the **GDV** and **DCV** directions, which lends the potential energy surfaces (PESs) of the intersecting states to the topology of a double cone below, hence the name. The remaining 3N-8 internal coordinates leave the degeneracy intact, thus defining the crossing seam (or the intersection space) of the CI.
 
 ![figure](uploads/cca2c5d5e762d283479e1708f040bfa6/CI_topology.png))
-
 
 The popular TDDFT fails to yield the correct dimensionality of the CI seam and predicts a linear crossing (3N-7) as shown in the right figure above. The problem is simply rooted in the absence of coupling between the ground (described by **reference** DFT) and first excited states (described by **response** of TDDFT).
 
@@ -242,4 +235,4 @@ STATE number 0 is the ROHF **reference**. The **response states** are from STATE
 
 The results of singlets and triplets by various methods are summarized in the table below. The MR-SF-TDDFT corresponds to the current example. The $^1 S$ is the STATE 1 above, which serves as the reference energy of all the other states. The $^3 P_z, ^3 P_x, ^3 P_y$ should be degenerated. However, they are not exactly degenerated, since the orbital optimization step by **reference ROHF** breaks the symmetry among them by selectively choosing one particular orbital out of three $p$ orbitals. As a result, MRSF-TDDFT produces 2.900 and 2.667 eV as compared to the $^1 S$ ground singlet state. Likewise, MRSF-TDDFT produces 4.913 and 4.690 eV VEEs of $^1 Pz, ^1 Px, ^1 Py$ singlet states. The $\\braket{ S^2}$ values are presented in the parentheses. As compared to MRSF-TDDFT, SF-TDDFT is missing one degenerate state of $^1 P\_{x,y}$. In fact,SF-TDDFT mixes it with $^3 P\_{x,y}$ producing a half-half mixture of singlet and triplet states with the averaged singlet (2.667 eV of MRSF-TDDFT) and triplet (4.690 eV of MRSF-TDDFT) energy of 3.688 eV. This half-half mixture can be easily seen from its $\\braket{ S^2}$ value of 1.00 in the parentheses. The $\\braket{ S^2}$ = 1.00 represents neither singlet nor triplet state.
 
-![figure](![Be_atom](uploads/9296dd945014147dee4b6548b509a729/Be_atom.png))
+![figure](uploads/9296dd945014147dee4b6548b509a729/Be_atom.png)
