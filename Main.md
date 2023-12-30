@@ -1,14 +1,14 @@
 # Welcome to Open Quantum Platform Documentation!
 
-Open Quantum Platform (OQP) is fully modulized software<span dir=""> for performing quantum mechanical calculations featuring the innovative MRSF-TDDFT.</span>
+Open Quantum Platform (OQP) is a fully modularized software designed for conducting quantum mechanical calculations, offering innovative capabilities such as Mixed-Reference Spin-Flip (MRSF)-TDDFT. OQP currently provides support for calculating both the energy and gradient of the following quantum theories:
 
-Currently, it supports the energy and gradient of:
+- Hartree-Fock Theory
+- Density Functional Theory (DFT)
+- Time-Dependent Density Functional Theory (TDDFT)
+- Spin-Flip (SF)-TDDFT
+- Mixed-Reference Spin-Flip (MRSF)-TDDFT [^1] [^2]
 
-> * <span dir="">Hartree-Fock Theory</span>
-> * <span dir="">Density Functional Theory (DFT)</span>
-> * Time-Dependent Density Functional Theory (TDDFT)
-> * Spin-Flip (SF)-TDDFT
-> * **Mixed-Reference Spin-Flip (MRSF)-TDDFT** [^1] [^2]
+These modules allow researchers and scientists to perform a wide range of quantum mechanical calculations using OQP's versatile capabilities.
 
 
 ## References
