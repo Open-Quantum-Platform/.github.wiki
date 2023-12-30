@@ -12,19 +12,19 @@ Currently, it supports the energy and gradient of:
 
 ## Installation
 
-* Requirements
+* Requirements OQP utilizes various external libraries of BLAS, LAPACK, nlOPT, libXC, etc with the specific cmake version for compilation. OQP currently only supports gcc as it adopts unique features of gcc. Ninja is not required as it can compile without it.
 
   ```
+    gcc
     SciPy
     cmake >= 3.25
-    ninja
   ```
-* Download the source files
+* Download the source files from its repository.
 
   ```
     git clone ssh://git@qchemlab.knu.ac.kr:21022/open-quantum-package/modules.git
   ```
-* Compile with and without ninja
+* Compile with and without ninja. OQP is currently parallelized with the help of OpenMP.
 
   ```
     **With ninja and OpenMP**
@@ -40,13 +40,12 @@ Currently, it supports the energy and gradient of:
     **-DENABLE_OPENMP=OFF for sequential run**
   ```
 
-## Running test files
+## Running test files can be done with a simple shell script of **oqp.sh** located in in bin directory.
 
 ```
   cd examples
   ../bin/oqp.sh any_example_file.inp
 ```
-
 
 ## References
 
