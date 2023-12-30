@@ -19,13 +19,13 @@ The main source of spin contamination comes from the **red missing** responses (
 
 Yet another important but not much-appreciated source of spin contamination is from the **mismatched** contributions of **L** and **R** of **OO TYPE** (the blues). This is because they are coming from different orbitals' spin-flip transitions as shown below. The former and latter come from spin-flip of O1 and O2 orbitals, respectively. Sometimes, the **mismatched** contributions introduce a major spin contamination.
 
-![figure](uploads/621d5b72df322b2584574b02bcd56fa1/oo_spin_contamination.png))
+![figure](uploads/621d5b72df322b2584574b02bcd56fa1/oo_spin_contamination.png)
 
 ## MRSF-TDDFT
 
 The **red missing** configurations can be added into response space by the $M_S$ = -1 component of ROHF. A _hypothetical_ single reference by combining $M_S$ = +1 and $M_S$ = -1 components of ROHF triplet can be constructed by a spinor-like transformation. See more [here](https://doi.org/10.1063/1.5044202). The resulting mixed-reference SF-TDDFT (MRSF-TDDFT) eliminates the spin contamination of SF-TDDFT, allowing automatic identification of the electronic states as singlets and triplets. It should be emphasized that MRSF-TDDFT produces not only **excited** but also **ground** electronic states. Therefore, open shell singlets such as diradicals, which cannot be studied by the Kohn-Sham DFT, can be naturally described by MRSF-TDDFT.
 
-![figure](uploads/6313c15b4224e6360dc0385531b46de4/main_fig.png))
+![figure](uploads/6313c15b4224e6360dc0385531b46de4/main_fig.png)
 
 |
 
@@ -37,11 +37,11 @@ There are multiple advantages of MRSF-TDDFT over TDDFT. Here, we list just some 
 
 In the case of C and N+ atoms, MRSF-TDDFT produces 8 states of $^3 P, ^1 D, ^1 S$ as
 
-![figure](uploads/2e133d86382c49726ca7c51ef3becd66/C_Np_MRSF.png)){.align-center}
+![figure](uploads/2e133d86382c49726ca7c51ef3becd66/C_Np_MRSF.png)
 
 On the other hand, only 4 states can be represented by TDDFT as
 
-![figure](uploads/0e746761a397e181d10663d4c8dd857b/C_Np_LR.png)){.align-center}
+![figure](uploads/0e746761a397e181d10663d4c8dd857b/C_Np_LR.png)
 
 This demonstrates that the conventional TDDFT misses many electronic states. Especially, the doubly excited configuration of $^1 S$ is completely missing in TDDFT.
 
@@ -49,7 +49,7 @@ This demonstrates that the conventional TDDFT misses many electronic states. Esp
 
 The $3 \\Sigma_g^{+}$ state (\[green\]{.title-ref}), entirely composed of doubly excited configuration is missing in TDDFT (LR) but presents in MRSF-TDDFT as shown below in the case of $H_2$ dissociation.
 
-![figure](uploads/1ec3f1819b14883daec4d6dba64b29a1/H2_dissociation.png))
+![figure](uploads/1ec3f1819b14883daec4d6dba64b29a1/H2_dissociation.png)
 
 The doubly excited configuration makes a greater contribution to the ground electronic state in the much-stretched region, eventually leading to flattening the dissociation curve at the correct dissociation limit shown by the dashed line. On the other hand, the corresponding ground state of LR-PBE0 curve (TDDFT) has to be obtained by DFT, which does not have the correct asymptotic behavior. See more [here](https://doi.org/10.1021/acs.jpclett.1c00932).
 
@@ -59,7 +59,7 @@ In linear all-trans polyenes, internal conversion (IC) between the $1^1B{}\_u^+$
 
 One of the difficulties arising when describing the $1^1B{}\_u^+$ and the $2^1A{}\_g^-$ states is their radically different nature. The former state comprises a one-electron HOMO $\\to$ LUMO transition and it displays pronounced ionic characteristics, while the latter is dominated by HOMO $\\to$ LUMO double excitations, requiring a balanced theory with both dynamic and nondynamic electron correlation.
 
-![figure](uploads/32006f87c5f1c7934bf676a52c6724cd/butadiene_BLA.png))
+![figure](uploads/32006f87c5f1c7934bf676a52c6724cd/butadiene_BLA.png)
 
 As seen above, while both MRSF-TDDFT as well as REKS(4,4) produce the right CI as seen in $\\delta$-CR-EOMCC(2,3), the TDDFT cannot. See more [here](https://doi.org/10.1021/acs.jpclett.1c02707).
 
@@ -67,11 +67,11 @@ As seen above, while both MRSF-TDDFT as well as REKS(4,4) produce the right CI a
 
 Conical Intersection (CI) is a molecular geometry at which two (or more) adiabatic electronic states become degenerate. As the intersecting electronic states at a CI are coupled by the non-vanishing non-adiabatic coupling, CIs provide efficient funnels for the state-to-state population transfer mediated by the nuclear motion. The degeneracy of the intersecting states at a CI is lifted along two directions in the space of internal molecular coordinates **Q**, which are defined by the gradient difference and derivative coupling vectors (**GDV** and **DCV**, respectively) given by
 
-![figure](uploads/c2dad428f46e3d53b1dbbcd313b2d29b/GDV_DCV.png))
+![figure](uploads/c2dad428f46e3d53b1dbbcd313b2d29b/GDV_DCV.png)
 
 for the case of a crossing between the ground ($S_0$) and the lowest excited $S_1$ singlet states. The degeneracy is lifted linearly along the **GDV** and **DCV** directions, which lends the potential energy surfaces (PESs) of the intersecting states to the topology of a double cone below, hence the name. The remaining 3N-8 internal coordinates leave the degeneracy intact, thus defining the crossing seam (or the intersection space) of the CI.
 
-![figure](uploads/cca2c5d5e762d283479e1708f040bfa6/CI_topology.png))
+![figure](uploads/cca2c5d5e762d283479e1708f040bfa6/CI_topology.png)
 
 The popular TDDFT fails to yield the correct dimensionality of the CI seam and predicts a linear crossing (3N-7) as shown in the right figure above. The problem is simply rooted in the absence of coupling between the ground (described by **reference** DFT) and first excited states (described by **response** of TDDFT).
 
