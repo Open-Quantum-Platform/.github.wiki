@@ -1,5 +1,3 @@
-# Understanding MRSF-TDDFT Theory
-
 ## TDDFT
 
 Perhaps, the linear-response (LR)-TDDFT is the most practical
