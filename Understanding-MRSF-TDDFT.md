@@ -248,4 +248,4 @@ The results of singlets and triplets by various methods are summarized in the ta
 
 ![figure](uploads/9296dd945014147dee4b6548b509a729/Be_atom.png)
 
-[Going back to Main](Main)
+[Going back to Main](Open Quantum Platform Documentation)
