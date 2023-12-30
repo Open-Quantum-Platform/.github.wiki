@@ -1,19 +1,30 @@
-## TDDFT
+## Time-Dependent Density Functional Theory (TDDFT)
 
-Perhaps, the linear-response (LR)-TDDFT is the most practical formulation of TDDFT, which can be used if the external perturbation is relatively small in the sense that it does not completely destroy the ground state of a given system. As a result, any variation of the system in the form of responses will depend only on the ground-state wave-function. For example, it simply means that any excited states can be obtained as derived quantities (response states) of the ground state, which eliminates the need for new additional methods to obtain excited states. It should be emphasized that not only exited states but also ground states can be obtained as response states by spin-flip techniques.
+Time-Dependent Density Functional Theory (TDDFT) offers a practical framework for studying excited states in quantum systems, particularly when the external perturbation is relatively small, preserving the ground state's integrity. In such cases, the system's responses are primarily dependent on the ground-state wave-function. This formulation has significant advantages:
 
-Although it has become one of the most popular quantum theories for excited states, there are a number of well-known failures of the popular LR-TDDFT method:
+- **Excited State Derivation:** TDDFT allows us to derive excited states as variations or responses of the ground state, eliminating the need for additional methods to obtain excited states. In essence, any excited state can be obtained as a "response state" of the ground state.
+- **Ground State as a Response State:** TDDFT extends its utility beyond excited states; it also enables the ground state to be obtained as a response state using spin-flip techniques.
 
-- failure to capture non-local properties for long-range charge transfer excited states,
-- failure to capture double excitation characters in excited states,
-- poor description of static correlation of the closed-sell reference state undergoing bond-breaking
-- and lack of coupling between the ground and excited states for conical intersections (CI) and avoided crossings.
+However, despite its popularity, the Linear-Response (LR)-TDDFT method has some well-documented limitations:
 
-## SF-TDDFT
+1. **Non-Local Properties:** LR-TDDFT may fail to capture non-local properties, particularly for long-range charge transfer excited states.
+2. **Double Excitation Characters:** It may provide a poor description of excited states with double excitation character.
+3. **Static Correlation:** LR-TDDFT may struggle to accurately describe static correlation in closed-shell reference states that undergo bond-breaking.
+4. **Lack of Coupling:** It lacks the capability to model the coupling between ground and excited states, which is essential for conical intersections (CI) and avoided crossings.
 
-All these drawbacks can be efficiently corrected by the spin-flip (SF)-TDDFT method. It considers an open-shell high-spin triplet state (such as ROHF) as a reference instead of the closed-shell reference of LR-TDDFT. However, the conventional formulation of SF-TDDFT selects only one $M_S$ = +1 component of the triplet reference (See the figure below), which leads to a considerable **spin contamination** in the excited states. For example, the state with $\\braket{ S^2}$ = 1.00 in the Be Atom example below represents neither singlet nor triplet state.
+Researchers and scientists should be aware of these limitations when applying LR-TDDFT and consider alternative methods or approaches for cases where these limitations may impact the accuracy of their calculations.
 
-The main source of spin contamination comes from the **red missing** responses (the red configurations below) leading to spin incompleteness. A fundamental solution for this problem is to include **red missing** configurations in the response space of SF-TDDFT.
+## Spin-Flip Time-Dependent Density Functional Theory (SF-TDDFT)
+
+Spin-Flip Time-Dependent Density Functional Theory (SF-TDDFT) offers an efficient solution to several drawbacks associated with the Linear-Response (LR)-TDDFT method. SF-TDDFT takes a different approach by considering an open-shell high-spin triplet state (e.g., Restricted Open-Shell Hartree-Fock or ROHF) as a reference, in contrast to the closed-shell reference used in LR-TDDFT.
+
+However, a limitation of the conventional formulation of SF-TDDFT is that it selects only one component with $M_S$ = +1 from the triplet reference (as shown in the figure below). This limitation results in significant "spin contamination" in the excited states. For example, in the case of the Be Atom example provided below, a state with `$\\braket{S^2}$` = 1.00 does not represent either a singlet or triplet state.
+
+The primary source of this spin contamination stems from the exclusion of certain response configurations, denoted as the "red missing" responses (as shown in the red configurations below), leading to spin incompleteness. To address this issue, a fundamental solution is to include these "red missing" configurations in the response space of SF-TDDFT.
+
+![figure](uploads/1a4655dd68b26440e9585c2995e296ba/SF_MRSF.png)
+
+By incorporating these "red missing" configurations, SF-TDDFT aims to provide a more complete and accurate description of excited states, mitigating the spin contamination issue associated with the conventional approach.
 
 ![figure](uploads/9a96a82491332a96aa1764b19c795d86/SF_MRSF.png)
 
