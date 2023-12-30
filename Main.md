@@ -1,5 +1,8 @@
 # Welcome to Open Quantum Platform Documentation!
 
+
+## What is OQP?
+
 Open Quantum Platform (OQP) is a fully modularized software designed for conducting quantum mechanical calculations, offering innovative capabilities such as Mixed-Reference Spin-Flip (MRSF)-TDDFT. OQP currently provides support for calculating both the energy and gradient of the following quantum theories:
 
 - Hartree-Fock Theory
@@ -10,6 +13,10 @@ Open Quantum Platform (OQP) is a fully modularized software designed for conduct
 
 These modules allow researchers and scientists to perform a wide range of quantum mechanical calculations using OQP's versatile capabilities.
 
+
+## Contents
+
+[Link to Installation](Installation)
 
 ## References
 
