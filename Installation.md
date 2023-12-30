@@ -8,7 +8,7 @@ Required libraries and tools:
 - **SciPy**
 - **CMake** (Version >= 3.25)
 
-2. **Downloading OQP Source Files** 
+2. **Downloading OQP Source Files**
 
 You can download the source files from the OQP repository using the following command:
 
@@ -38,4 +38,4 @@ make -C build install
 
 If you want to run OQP sequentially without OpenMP, you can use the option `-DENABLE_OPENMP=OFF` in the CMake command.
 
-[Going back to Main](Main)
+[Going back to Main](Open Quantum Platform Documentation)
