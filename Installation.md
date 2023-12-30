@@ -1,5 +1,3 @@
-## Installation
-
 * Requirements OQP utilizes various external libraries of BLAS, LAPACK, nlOPT, libXC, etc with the specific cmake version for compilation. OQP currently only supports gcc as it adopts unique features of gcc. Ninja is not required as it can compile without it.
 
   ```
