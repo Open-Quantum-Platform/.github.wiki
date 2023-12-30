@@ -40,7 +40,7 @@ responses (the red configurations below) leading to spin incompleteness.
 A fundamental solution for this problem is to include **red missing**
 configurations in the response space of SF-TDDFT.
 
-![](images/SF_MRSF.png){.align-center}
+![](![SF_MRSF](uploads/9a96a82491332a96aa1764b19c795d86/SF_MRSF.png)){.align-center}
 
 |
 
@@ -52,7 +52,7 @@ latter comes from spin-flip of O1 and O2 orbitals, respectively.
 Sometimes, the **mismatched** contributions introduce a major spin
 contamination.
 
-![](images/oo_spin_contamination.png){.align-center}
+![](![oo_spin_contamination](uploads/621d5b72df322b2584574b02bcd56fa1/oo_spin_contamination.png)){.align-center}
 
 ## MRSF-TDDFT
 
@@ -68,7 +68,7 @@ and triplets. It should be emphasized that MRSF-TDDFT produces not only
 singlet such as diradicals, which cannot be studied by the Kohn-Sham
 DFT, can be naturally described by MRSF-TDDFT.
 
-![](images/main_fig.png){.align-center}
+![](![main_fig](uploads/6313c15b4224e6360dc0385531b46de4/main_fig.png)){.align-center}
 
 |
 
@@ -82,11 +82,11 @@ just some of them.
 In the case of C and N+ atoms, MRSF-TDDFT produces 8 states of
 $^3 P, ^1 D, ^1 S$ as
 
-![](images/C_Np_MRSF.png){.align-center}
+![](![C_Np_MRSF](uploads/2e133d86382c49726ca7c51ef3becd66/C_Np_MRSF.png)){.align-center}
 
 On the other hand, only 4 states can be represented by TDDFT as
 
-![](images/C_Np_LR.png){.align-center}
+![](![C_Np_LR](uploads/0e746761a397e181d10663d4c8dd857b/C_Np_LR.png)){.align-center}
 
 This demonstrates that the conventional TDDFT misses many electronic
 states. Especially, the doubly excited configuration of $^1 S$ is
@@ -98,7 +98,7 @@ The $3 \Sigma_g^{+}$ state ([green]{.title-ref}), entirely composed of
 doubly excited configuration is missing in TDDFT (LR) but presents in
 MRSF-TDDFT as shown below in the case of $H_2$ dissociation.
 
-![](images/H2_dissociation.png){.align-center}
+![](![H2_dissociation](uploads/1ec3f1819b14883daec4d6dba64b29a1/H2_dissociation.png)){.align-center}
 
 The doubly excited configuration makes greater contribution to the
 ground electronic state in the much stretched region, eventually leading
@@ -122,7 +122,7 @@ displays pronounced ionic characteristics, while the latter is dominated
 by HOMO $\to$ LUMO double excitations, requiring a balanced theory with
 both dynamic and nondynamic electron correlation.
 
-![](images/butadiene_BLA.png){.align-center}
+![](![butadiene_BLA](uploads/32006f87c5f1c7934bf676a52c6724cd/butadiene_BLA.png)){.align-center}
 
 As seen above, while both MRSF-TDDFT as well as REKS(4,4) produces the
 right CI as seen in $\delta$-CR-EOMCC(2,3), the TDDFT cannot. See more
@@ -140,7 +140,7 @@ space of internal molecular coordinates **Q**, which are defined by the
 gradient difference and derivative coupling vectors (**GDV** and
 **DCV**, respectively) given by
 
-![](images/GDV_DCV.png){.align-center}
+![](![GDV_DCV](uploads/c2dad428f46e3d53b1dbbcd313b2d29b/GDV_DCV.png)){.align-center}
 
 for the case of a crossing between the ground ($S_0$) and the lowest
 excited $S_1$ singlet states. The degeneracy is lifted linearly along
@@ -150,7 +150,7 @@ below, hence the name. The remaining 3N-8 internal coordinates leave the
 degeneracy intact, thus defining the crossing seam (or the intersection
 space) of the CI.
 
-![](images/CI_topology.png){.align-center}
+![](![CI_topology](uploads/cca2c5d5e762d283479e1708f040bfa6/CI_topology.png)){.align-center}
 
 The popular TDDFT fails to yield the correct dimensionality of the CI
 seam and predicts a linear crossing (3N-7) as shown in the right figure
