@@ -8,9 +8,9 @@ Required libraries and tools:
 - **SciPy**
 - **CMake** (Version >= 3.25)
 
-2. \*\*Downloading
+2. \*\*Downloading OQP Source Files\*\* 
 
-OQP Source Files\*\* You can download the source files from the OQP repository using the following command:
+You can download the source files from the OQP repository using the following command:
 
 ```bash
 git clone ssh://git@qchemlab.knu.ac.kr:21022/open-quantum-package/modules.git
