@@ -16,7 +16,9 @@ These modules allow researchers and scientists to perform a wide range of quantu
 
 ## Contents
 
-[Link to Installation](Installation)
+- [Installation](Installation)
+- [Running](Running)
+- [Understanding MRSF-TDDFT](Understanding MRSF-TDDFT)
 
 ## References
 
