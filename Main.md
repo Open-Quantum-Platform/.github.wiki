@@ -10,14 +10,6 @@ Currently, it supports the energy and gradient of:
 > * Spin-Flip (SF)-TDDFT
 > * **Mixed-Reference Spin-Flip (MRSF)-TDDFT** [^1] [^2]
 
-## Running
-
-* Test runs can be performed with a simple shell script of **oqp.sh** located in bin directory.
-
-```
-  cd examples
-  ../bin/oqp.sh any_example_file.inp
-```
 
 ## References
 
