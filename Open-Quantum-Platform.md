@@ -40,7 +40,9 @@ Currently, it supports the energy and gradient of:
     **-DENABLE_OPENMP=OFF for sequential run**
   ```
 
-## Running test files can be done with a simple shell script of **oqp.sh** located in in bin directory.
+## Running
+
+* Test runs can be done with a simple shell script of **oqp.sh** located in bin directory.
 
 ```
   cd examples
