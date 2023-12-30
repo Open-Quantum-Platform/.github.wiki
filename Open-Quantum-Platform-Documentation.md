@@ -1,6 +1,4 @@
-# Welcome to Open Quantum Platform Documentation!
-
-This is the Wiki page for Open Quantum Platform.
+Welcome to Open Quantum Platform Documentation! This is the Wiki page for Open Quantum Platform.
 
 
 ## What is OQP?
