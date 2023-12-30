@@ -176,7 +176,7 @@ A          A          A          A
 9  BE 1  Z    1.203939   0.227360   0.134299   0.000000
 ```
 
-Even though, the three orbitals (3, 4 and 5 above) are degenerate, the orbital energy of 3 is -0.0433, while those of 4 and 5 are 0.0141 as a result of the ROHF calculation above.
+Even though the three orbitals (3, 4 and 5 above) are degenerate, the orbital energy of 3 is -0.0433, while those of 4 and 5 are 0.0141 as a result of the ROHF calculation above.
 
 The major transition contributions of each states by MRSF-TDDFT is seen from
 
