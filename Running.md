@@ -20,4 +20,4 @@ This script will run OQP with the specified input file, allowing you to perform 
 Details on how to use OQP within a Python environment (if available) will be announced in the future (TBA). Please refer to official OQP documentation or announcements for further information on utilizing OQP with Python.
 
 
-[Going back to Main](Main)
+[Going back to Main](Open Quantum Platform Documentation)
