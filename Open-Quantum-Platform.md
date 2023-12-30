@@ -8,11 +8,7 @@ Currently, it supports the energy and gradient of:
 > * <span dir="">Density Functional Theory (DFT)</span>
 > * Time-Dependent Density Functional Theory (TDDFT)
 > * Spin-Flip (SF)-TDDFT
-> * **Mixed-Reference Spin-Flip (MRSF)-TDDFT** [^1]
-
-#### Table of contents
-
-[[_TOC_]]
+> * **Mixed-Reference Spin-Flip (MRSF)-TDDFT** [^1] [^2]
 
 ## Installation
 
@@ -23,12 +19,12 @@ Currently, it supports the energy and gradient of:
     cmake >= 3.25
     ninja
   ```
-* Installation
+* Download the source files
 
   ```
     git clone ssh://git@qchemlab.knu.ac.kr:21022/open-quantum-package/modules.git
   ```
-* Compile
+* Compile with and without ninja
 
   ```
     **With ninja and OpenMP**
@@ -43,24 +39,20 @@ Currently, it supports the energy and gradient of:
   
     **-DENABLE_OPENMP=OFF for sequential run**
   ```
-* Run
 
-  ```
-    cd examples
-    ../bin/oqp.sh any_example_file.inp
-  ```
-* Detailed Documentations
+## Running test files
 
-  ```
-    Shall be released soon
-  ```
+```
+  cd examples
+  ../bin/oqp.sh any_example_file.inp
+```
 
 ## Citing OQP
 
 The following paper should be cited in publications utilizing the OQP program package:
 
-- Lee, S.; Filatov, M.; Lee, S.; Choi, C. H. Eliminating spin-contamination of spin-flip time dependent density functional theory within linear response formalism by the use of zeroth-order mixed-reference (MR) reduced density matrix. J. Chem. Phys. 2018, 149, 104101
-- Lee, S.; Kim, E. E.; Nakata, H.; Lee, S.; Choi, C. H. Efficient implementations of analytic energy gradient for mixed-reference spin-flip time-dependent density functional theory (MRSF-TDDFT). J. Chem. Phys. 2019, 150, 184111
+- Energy of MRSF-TDDFT [<sup>1</sup>](#fn-1)
+- Gradient of MRSF-TDDFT [<sup>2</sup>](#fn-2)
 
 ## Bug reports and feature requests
 
@@ -78,8 +70,10 @@ The **Open Quantum Platform (OQP)** shall be made available under an open-source
 >
 > If you are unsure which license is appropriate for your use case or need more information about our commercial licensing options, please contact cheolho.choi@gmail.com.
 
-#### References
+## References
 
 ---
 
-[^1]: (a) Lee, S.; Filatov, M.; Lee, S.; Choi, C. H. Eliminating spin-contamination of spin-flip time dependent density functional theory within linear response formalism by the use of zeroth-order mixed-reference (MR) reduced density matrix. [J. Chem. Phys. 2018, 149, 104101](https://doi.org/10.1063/1.5044202), (b) Lee, S.; Kim, E. E.; Nakata, H.; Lee, S.; Choi, C. H. Efficient implementations of analytic energy gradient for mixed-reference spin-flip time-dependent density functional theory (MRSF-TDDFT). [J. Chem. Phys. 2019, 150, 184111](https://doi.org/10.1063/1.5086895)
+[^1]: Lee, S.; Filatov, M.; Lee, S.; Choi, C. H. Eliminating spin-contamination of spin-flip time dependent density functional theory within linear response formalism by the use of zeroth-order mixed-reference (MR) reduced density matrix. [J. Chem. Phys. 2018, 149, 104101](https://doi.org/10.1063/1.5044202) [:leftwards_arrow_with_hook:<sup>2</sup>](#fnref-1-2) [:leftwards_arrow_with_hook:<sup>2</sup>](#fnref-1-2)
+
+[^2]: Lee, S.; Kim, E. E.; Nakata, H.; Lee, S.; Choi, C. H. Efficient implementations of analytic energy gradient for mixed-reference spin-flip time-dependent density functional theory (MRSF-TDDFT). [J. Chem. Phys. 2019, 150, 184111](https://doi.org/10.1063/1.5086895) [:leftwards_arrow_with_hook:<sup>2</sup>](#fnref-2-2)
