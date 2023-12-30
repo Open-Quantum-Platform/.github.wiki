@@ -42,7 +42,7 @@ Currently, it supports the energy and gradient of:
 
 ## Running
 
-* Test runs can be done with a simple shell script of **oqp.sh** located in bin directory.
+* Test runs can be performed with a simple shell script of **oqp.sh** located in bin directory.
 
 ```
   cd examples
