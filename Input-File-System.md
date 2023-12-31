@@ -16,17 +16,21 @@ The input file of OQP utilizes the Python ini-style config. (https://docs.python
 
 | KEYWORD | Description |
 | ------ | ------ |
-| **system** | Atomic Numbers and XYZ coordinate |
-| **charge** | Charge of the system (default: 0) |
+| **guess** | huckel (default) or hcore |
+| **file** | The path and file name of converged MO |
 
 - \[scf\] Group: Options of Self-Consistent Field methods of HF and DFT
 
 | KEYWORD | Description |
 | ------ | ------ |
-| **system** | Atomic Numbers and XYZ coordinate |
-| **charge** | Charge of the system (default: 0) |```
-type=rohf
-```
+| **type** | rhf, rohf and uhf |
+| **maxit** | Maximum iteration of SCF (default: 30) |
+| **conv** | Convergency Creteria of SCF (default: 1.0e-6 |
+| **incremental** | Incremental Fock Build (default: true) |
+| **properties** | Atomic charges (Mulliken, Lodin) and Moments (el_mom) |
+| **gradient** | Calculating gradient (Default: false) |
+| **save_molden** | Saving molden file (Default: true) |
+
 
 - \[tdhf\] Group: Options of linear response theories such as TDDFT, SF-TDDFT and MRSF-TDDFT
 
