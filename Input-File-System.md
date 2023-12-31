@@ -14,7 +14,10 @@ The input file of OQP utilizes the Python ini-style config. (https://docs.python
 
 - \[guess\] Group: Initial guess
 
-
+| KEYWORD | Description |
+| ------ | ------ |
+| **system** | Atomic Numbers and XYZ coordinate |
+| **charge** | Charge of the system (default: 0) |
 
 - \[scf\] Group: Options of Self-Consistent Field methods of HF and DFT
 
