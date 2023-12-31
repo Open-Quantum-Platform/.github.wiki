@@ -21,20 +21,29 @@ The input file of OQP utilizes the Python ini-style config. (https://docs.python
 
 - \[scf\] Group: Options of Self-Consistent Field methods of HF and DFT
 
-```
+| KEYWORD | Description |
+| ------ | ------ |
+| **system** | Atomic Numbers and XYZ coordinate |
+| **charge** | Charge of the system (default: 0) |```
 type=rohf
 ```
 
 - \[tdhf\] Group: Options of linear response theories such as TDDFT, SF-TDDFT and MRSF-TDDFT
 
-```
+| KEYWORD | Description |
+| ------ | ------ |
+| **system** | Atomic Numbers and XYZ coordinate |
+| **charge** | Charge of the system (default: 0) |```
 type=mrsf
 nstate=5
 ```
 
 - \[dftgrid\] Group: Options of Numerical Grids
 
-```
+| KEYWORD | Description |
+| ------ | ------ |
+| **system** | Atomic Numbers and XYZ coordinate |
+| **charge** | Charge of the system (default: 0) |```
 type=mrsf
 nstate=5
 ```
