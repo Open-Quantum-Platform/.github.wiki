@@ -36,7 +36,7 @@ The input file of OQP utilizes the Python ini-style config. (https://docs.python
 
 | KEYWORD | Description |
 | ------ | ------ |
-| **type** | rpa (TDDFT, default), tda (Tamm Dancoff Approximation to TDDFT), sf (SF-TDDFT), mrsf (MRSF-TDDFT |
+| **type** | rpa (TDDFT, default), tda (Tamm Dancoff Approximation to TDDFT), sf (SF-TDDFT), mrsf (MRSF-TDDFT) |
 | **nstate** | Number of response states (default: 1) |
 | **target** | Target state for Property Calculation (default:1) |
 | **maxit** | Maximum iteration of Davidson Iteration (default: 0) |
