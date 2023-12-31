@@ -47,10 +47,7 @@ The input file of OQP utilizes the Python ini-style config. (https://docs.python
 | **properties** | Atomic charges (Mulliken, Lodin) and Moments (el_mom) of Target State |
 | **gradient** | Calculating gradient (Default: false) |
 
-```
-type=mrsf
-nstate=5
-```
+
 
 - \[dftgrid\] Group: Options of Numerical Grids
 
