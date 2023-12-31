@@ -36,8 +36,18 @@ The input file of OQP utilizes the Python ini-style config. (https://docs.python
 
 | KEYWORD | Description |
 | ------ | ------ |
-| **system** | Atomic Numbers and XYZ coordinate |
-| **charge** | Charge of the system (default: 0) |```
+| **type** | Atomic Numbers and XYZ coordinate |
+| **nstate** | Charge of the system (default: 0) |
+| **target** | Atomic Numbers and XYZ coordinate |
+| **maxit** | Charge of the system (default: 0) |
+| **multiplicity** | Atomic Numbers and XYZ coordinate |
+| **conv** | Charge of the system (default: 0) |
+| **zvconv** | Atomic Numbers and XYZ coordinate |
+| **nvdav** | Charge of the system (default: 0) |
+| **properties** | Atomic Numbers and XYZ coordinate |
+| **gradient** | Charge of the system (default: 0) |
+
+```
 type=mrsf
 nstate=5
 ```
@@ -47,7 +57,19 @@ nstate=5
 | KEYWORD | Description |
 | ------ | ------ |
 | **system** | Atomic Numbers and XYZ coordinate |
-| **charge** | Charge of the system (default: 0) |```
+| **charge** | Charge of the system (default: 0) |
+| **system** | Atomic Numbers and XYZ coordinate |
+| **charge** | Charge of the system (default: 0) |
+| **system** | Atomic Numbers and XYZ coordinate |
+| **charge** | Charge of the system (default: 0) |
+| **system** | Atomic Numbers and XYZ coordinate |
+| **charge** | Charge of the system (default: 0) |
+```
 type=mrsf
 nstate=5
 ```
+
+
+[Going back to Users' Guides](User%20Documentation)
+
+[Going back to Main](Open%20Quantum%20Platform%20Documentation)
