@@ -1,28 +1,3 @@
-## Running Test Runs with the Provided Script
-
-To perform test runs in Open Quantum Platform (OQP), you can use the provided shell script named **oqp.sh**, which is located in the `bin` directory. Follow these steps to run OQP using the script:
-
-1. Navigate to the `examples` directory:
-
-   ```bash
-   cd examples
-   ```
-2. Execute the `oqp.sh` script with your desired input file (replace `any_example_file.inp` with your actual input file):
-
-   ```bash
-   ../bin/oqp.sh any_example_file.inp
-   ```
-
-This script will run OQP with the specified input file, allowing you to perform test calculations.
-
-## Submitting to Slurm Queueing System
-
-```
-sbatch bin/oqp.sh your_test_file.inp
-```
-
-## Using Python Environment (To be Announced)
-
-Details on how to use OQP within a Python environment (if available) will be announced in the future (TBA). Please refer to official OQP documentation or announcements for further information on utilizing OQP with Python.
+1. [Running Jobs](Running jobs)
 
 [Going back to Main](Open%20Quantum%20Platform%20Documentation)
