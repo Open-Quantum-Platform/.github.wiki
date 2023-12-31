@@ -28,8 +28,8 @@ The input file of OQP utilizes the Python ini-style config. (https://docs.python
 | **conv** | Convergency Creteria of SCF (default: 1.0e-6) |
 | **incremental** | Incremental Fock Build (default: true) |
 | **properties** | Atomic charges (Mulliken, Lodin) and Moments (el_mom) |
-| **gradient** | Calculating gradient (Default: false) |
-| **save_molden** | Saving molden file (Default: true) |
+| **gradient** | Calculating gradient (default: false) |
+| **save_molden** | Saving molden file (default: true) |
 
 
 - \[tdhf\] Group: Options of linear response theories such as TDDFT, SF-TDDFT and MRSF-TDDFT
@@ -45,26 +45,19 @@ The input file of OQP utilizes the Python ini-style config. (https://docs.python
 | **zvconv** | Convergency Creteria of Z Vector Step (default: 1.0e-06) |
 | **nvdav** | Maximum iteration of Z Vector Step (default: 50) |
 | **properties** | Atomic charges (Mulliken, Lodin) and Moments (el_mom) of Target State |
-| **gradient** | Calculating gradient (Default: false) |
+| **gradient** | Calculating gradient (default: false) |
 
 
 
 - \[dftgrid\] Group: Options of Numerical Grids
 
-| KEYWORD | Description |
-| ------ | ------ |
-| **system** | Atomic Numbers and XYZ coordinate |
-| **charge** | Charge of the system (default: 0) |
-| **system** | Atomic Numbers and XYZ coordinate |
-| **charge** | Charge of the system (default: 0) |
-| **system** | Atomic Numbers and XYZ coordinate |
-| **charge** | Charge of the system (default: 0) |
-| **system** | Atomic Numbers and XYZ coordinate |
-| **charge** | Charge of the system (default: 0) |
-```
-type=mrsf
-nstate=5
-```
+| KEYWORD | Description | value |
+| ------ | ------ | ------ |
+| **rad_type** | Type of radial grid | mhl, log3, ta, becke |
+| **rad_npts** | Number of radial grid points  | (default: 96) |
+| **ang_npts** | Number of angluar grid points  | (default: 302) |
+| **partfun** | Type of radial grid | mhl, log3, ta, becke |
+| **prund** | Atomic Numbers and XYZ coordinate | xx |
 
 
 [Going back to Users' Guides](User%20Documentation)
