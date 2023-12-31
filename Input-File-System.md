@@ -53,12 +53,11 @@ The input file of OQP utilizes the Python ini-style config. (https://docs.python
 
 | KEYWORD | Description | value |
 | ------ | ------ | ------ |
-| **rad_type** | Type of radial grid | mhl, log3, ta, becke |
-| **rad_npts** | Number of radial grid points  | (default: 96) |
-| **ang_npts** | Number of angluar grid points  | (default: 302) |
-| **partfun** | Type of radial grid | mhl, log3, ta, becke |
-| **prund** | Atomic Numbers and XYZ coordinate | xx |
-
+| **rad_type** | Type of radial grid | mhl (default), log3, ta, becke |
+| **rad_npts** | Number of radial grid points  | 96 (default) |
+| **ang_npts** | Number of angluar grid points  | 302 (default) |
+| **partfun** | Type of Partition Function | ssf (default), becke, erf, sstep2, sstep3, step5, sstep5 |
+| **prund** | Pruning grid points | ao (default), SG1 |
 
 [Going back to Users' Guides](User%20Documentation)
 
