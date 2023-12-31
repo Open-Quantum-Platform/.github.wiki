@@ -30,7 +30,10 @@ This forward-looking approach represents a significant step toward streamlining 
 ## Contents
 
 - [Installation](Installation)
-- [User's Guides](User Documentation)
+- [Users' Guides](User Documentation)
+- [Developers' Guides](Developer Documentation)
+- [Administrators' Guides](Administration Documentation)
+- [Quantum Chemistry in Action](Quantum Chemistry Documentation)
 - [Understanding MRSF-TDDFT](Understanding MRSF-TDDFT)
 
 ## References
