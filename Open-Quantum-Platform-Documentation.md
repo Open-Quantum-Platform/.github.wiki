@@ -30,7 +30,7 @@ This forward-looking approach represents a significant step toward streamlining 
 ## Contents
 
 - [Installation](Installation)
-- [Running](Running)
+- [User's Guides](User Documentation)
 - [Understanding MRSF-TDDFT](Understanding MRSF-TDDFT)
 
 ## References
