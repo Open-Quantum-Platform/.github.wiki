@@ -36,16 +36,16 @@ The input file of OQP utilizes the Python ini-style config. (https://docs.python
 
 | KEYWORD | Description |
 | ------ | ------ |
-| **type** | Atomic Numbers and XYZ coordinate |
-| **nstate** | Charge of the system (default: 0) |
-| **target** | Atomic Numbers and XYZ coordinate |
-| **maxit** | Charge of the system (default: 0) |
-| **multiplicity** | Atomic Numbers and XYZ coordinate |
-| **conv** | Charge of the system (default: 0) |
-| **zvconv** | Atomic Numbers and XYZ coordinate |
-| **nvdav** | Charge of the system (default: 0) |
-| **properties** | Atomic Numbers and XYZ coordinate |
-| **gradient** | Charge of the system (default: 0) |
+| **type** | rpa (TDDFT, default), tda (Tamm Dancoff Approximation to TDDFT), sf (SF-TDDFT), mrsf (MRSF-TDDFT |
+| **nstate** | Number of response states (default: 1) |
+| **target** | Target state for Property Calculation (default:1) |
+| **maxit** | Maximum iteration of Davidson Iteration (default: 0) |
+| **multiplicity** | Target Spin States |
+| **conv** | Convergency Creteria of Davidson Iteration (default: 1.0e-6) |
+| **zvconv** | Convergency Creteria of Z Vector Step (default: 1.0e-06) |
+| **nvdav** | Maximum iteration of Z Vector Step (default: 50) |
+| **properties** | Atomic charges (Mulliken, Lodin) and Moments (el_mom) of Target State |
+| **gradient** | Calculating gradient (Default: false) |
 
 ```
 type=mrsf
