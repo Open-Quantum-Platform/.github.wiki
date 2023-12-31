@@ -25,7 +25,7 @@ The input file of OQP utilizes the Python ini-style config. (https://docs.python
 | ------ | ------ |
 | **type** | rhf, rohf and uhf |
 | **maxit** | Maximum iteration of SCF (default: 30) |
-| **conv** | Convergency Creteria of SCF (default: 1.0e-6 |
+| **conv** | Convergency Creteria of SCF (default: 1.0e-6) |
 | **incremental** | Incremental Fock Build (default: true) |
 | **properties** | Atomic charges (Mulliken, Lodin) and Moments (el_mom) |
 | **gradient** | Calculating gradient (Default: false) |
