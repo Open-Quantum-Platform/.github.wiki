@@ -7,9 +7,9 @@ The input file of OQP utilizes the Python ini-style config. (https://docs.python
 | **system** | Atomic Numbers and XYZ coordinate |
 | **charge** | Charge of the system (default: 0) |
 | **multiplicity** | Spin multiplicity for SCF (default=1) |
-| **basis** | Basis Sets |
-| **method** | Quantum theory (default=HF)|
-| **functional**| The exchange-correlation functional for DFT|
+| **basis** | Basis Sets. Any basis sets in basis_sets sub-folder can be used. |
+| **method** | Quantum theory (default=HF) Available methods are HF and TDHF|
+| **functional**| The exchange-correlation (XC) functional for DFT. Virtually most of XC functionals of libXC can be used. |
 | **runtype** | energy (default) or gradient |
 
 - \[guess\] : Initial guess
