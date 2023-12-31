@@ -25,5 +25,6 @@ sbatch bin/oqp.sh your_test_file.inp
 
 Details on how to use OQP within a Python environment (if available) will be announced in the future (TBA). Please refer to official OQP documentation or announcements for further information on utilizing OQP with Python.
 
-[Going back to Users' Guides](User Documentation)
+[Going back to Users' Guides](User%20Documentation)
+
 [Going back to Main](Open%20Quantum%20Platform%20Documentation)
