@@ -1,6 +1,5 @@
 Welcome to Open Quantum Platform Documentation! This is the Wiki page for Open Quantum Platform.
 
-
 ## What is OQP?
 
 Open Quantum Platform (OQP) is a fully modularized software designed for conducting quantum mechanical calculations, offering innovative capabilities such as Mixed-Reference Spin-Flip (MRSF)-TDDFT. OQP currently provides support for calculating both the energy and gradient of the following quantum theories:
@@ -13,7 +12,6 @@ Open Quantum Platform (OQP) is a fully modularized software designed for conduct
 
 These modules allow researchers and scientists to perform a wide range of quantum mechanical calculations using OQP's versatile capabilities.
 
-
 ## Why OQP?
 
 The Open Quantum Platform (OQP) has been initiated with the aim of promoting the modularization of scientific software. This modularity serves several crucial purposes, including:
@@ -23,18 +21,18 @@ The Open Quantum Platform (OQP) has been initiated with the aim of promoting the
 - Lowering the steep learning curve for new users and contributors.
 - Reducing the overhead associated with software maintenance.
 - Enabling adaptation to future heterogeneous hardware architectures.
-- Above all, eliminating the need for redundant code development.
+- Above all, **eliminating the need for redundant code development**.
 
 This forward-looking approach represents a significant step toward streamlining and advancing computational methods in various scientific domains.
 
 ## Contents
 
 - [Installation](Installation)
-- [Users' Guides](User Documentation)
-- [Developers' Guides](Developer Documentation)
-- [Administrators' Guides](Administration Documentation)
-- [Quantum Chemistry in Action](Quantum Chemistry Documentation)
-- [Understanding MRSF-TDDFT](Understanding MRSF-TDDFT)
+- [Users' Guides](User%20Documentation)
+- [Developers' Guides](Developer%20Documentation)
+- [Administrators' Guides](Administration%20Documentation)
+- [Quantum Chemistry in Action](Quantum%20Chemistry%20Documentation)
+- [Understanding MRSF-TDDFT](Understanding%20MRSF-TDDFT)
 
 ## References
 
