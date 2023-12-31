@@ -2,13 +2,15 @@ The input file of OQP utilizes the Python ini-style config. (https://docs.python
 
 - \[input\] : Description of the molecular system and Quantum Chemical method
 
-> - **system**: Atomic Numbers and XYZ coordinate 
-> - **charge**: Charge of the system (default: 0)
-> - **multiplicity**: Spin multiplicity for SCF (default=1)
-> - **basis**: Basis Sets 
-> - **method**: Quantum theory (default=HF)
-> - **functional**: The exchange-correlation functional for DFT
-> - **runtype**: energy (default) or gradient 
+| KEYWORD | Description |
+| ------ | ------ |
+| **system** | Atomic Numbers and XYZ coordinate |
+| **charge** | Charge of the system (default: 0) |
+| **multiplicity** | Spin multiplicity for SCF (default=1) |
+| **basis** | Basis Sets |
+| **method** | Quantum theory (default=HF)|
+| **functional**| The exchange-correlation functional for DFT|
+| **runtype** | energy (default) or gradient |
 
 - \[guess\] : Initial guess
 
