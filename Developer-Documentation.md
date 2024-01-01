@@ -14,4 +14,6 @@
 
 ## 8. [Two Electron Integrals](Two Electron Integrals) ##
 
+## 9. [HowTos !](howtos) ##
+
 [Going back to Main](Open%20Quantum%20Platform%20Documentation)
