@@ -4,7 +4,7 @@ OQP utilizes various external libraries, including BLAS, LAPACK, nlOPT, and libX
 
 Required libraries and tools:
 
-- **GCC**
+- **GCC** > (Version >= 8)
 - **SciPy**
 - **CMake** (Version >= 3.25)
 
