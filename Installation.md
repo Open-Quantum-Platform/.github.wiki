@@ -22,7 +22,7 @@ To compile OQP with Ninja and enable OpenMP parallelization, follow these steps:
 
 ```bash
 cd modules
-cmake -B build -G Ninja -DUSE_LIBINT=OFF -DCMAKE_C_COMPILER=gcc -DCMAKE_CXX_COMPILER=g++ -DCMAKE_Fortran_COMPILER=gfortran -DCMAKE_INSTALL_PREFIX=. -DENABLE_OPENMP=ON
+cmake -B build -G Ninja -DUSE_LIBINT=OFF -DCMAKE_C_COMPILER=gcc -DCMAKE_CXX_COMPILER=g++ -DCMAKE_Fortran_COMPILER=gfortran -DCMAKE_INSTALL_PREFIX=. -DENABLE_OPENMP=ON -DLINALG_LIB_INT64=OFF
 ninja -C build install
 ```
 
@@ -32,10 +32,10 @@ To compile OQP without Ninja and OpenMP support, use the following commands:
 
 ```bash
 cd modules
-cmake -B build -DUSE_LIBINT=OFF -DCMAKE_C_COMPILER=gcc -DCMAKE_CXX_COMPILER=g++ -DCMAKE_Fortran_COMPILER=gfortran -DCMAKE_INSTALL_PREFIX=. -DENABLE_OPENMP=ON
+cmake -B build -DUSE_LIBINT=OFF -DCMAKE_C_COMPILER=gcc -DCMAKE_CXX_COMPILER=g++ -DCMAKE_Fortran_COMPILER=gfortran -DCMAKE_INSTALL_PREFIX=. -DENABLE_OPENMP=ON -DLINALG_LIB_INT64=OFF
 make -C build install
 ```
 
-If you want to run OQP sequentially without OpenMP, you can use the option `-DENABLE_OPENMP=OFF` in the CMake command.
+4. If you want to run OQP sequentially without OpenMP, you can use the option `-DENABLE_OPENMP=OFF` in the CMake command.
 
 [Going back to Main](Open Quantum Platform Documentation)
