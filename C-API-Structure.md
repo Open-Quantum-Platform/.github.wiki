@@ -34,7 +34,7 @@ type, bind(C) :: oqp_handle_t
 end type
 ```
 
-##Overall process of utilizing OQP through C API
+## Overall process of utilizing OQP through C API
 1. Use OQP header
 ```
 /* Using OQP library in the code: */
