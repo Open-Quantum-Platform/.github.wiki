@@ -2,9 +2,9 @@
 
 ## 2. [The Modules of OQP](/open-quantum-package/modules/-/wikis/The Modules of OQP)
 
-## 3. [Running modules from Python](/open-quantum-package/modules/-/wikis/Running modules from Python)
+## 3. [C API Structure](C%20API%20Structure)
 
-## 4. [C API Structure](C%20API%20Structure)
+## 4. [Running modules from Python](/open-quantum-package/modules/-/wikis/Running modules from Python)
 
 ## 5. [External Libraries](External%20Libraries)
 
