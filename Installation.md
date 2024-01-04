@@ -7,6 +7,8 @@ Required libraries and tools:
 - **GCC** > (Version >= 8)
 - **SciPy**
 - **CMake** (Version >= 3.25)
+- **libdlfind**
+- Python 3 with `cffi` package installed
 
 2. **Downloading OQP Source Files**
 
