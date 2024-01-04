@@ -12,7 +12,9 @@ The **modules** are special subroutines that can perform certain tasks of quantu
 | tdhf_energy | oqp.tdhf_energy |  It is the main driver for the energy of TDDFT. |
 | sf_tdhf_energy | oqp.sf_tdhf_energy |  It is the main driver for the energy of SF-TDDFT |
 | mrsf_tdhf_energy | oqp.mrsf_tdhf_energy |  It is the main driver for the energy of MRSF-TDDFT |
-| tdhf_grad | oqp.tdhf_grad |  Gradient of TDDFT |
+| tdhf_grad | oqp.tdhf_grad |  It computes the gradient of TDDFT |
+| sf_grad | oqp.tdhf_grad |  It computes the gradient of SF-TDDFT |
+| mrsf_grad | oqp.tdhf_grad |  It computes the gradient of MRSF-TDDFT |
 | tdhf_z_vector | oqp.tdhf_z_vector |  It solves Z-Vector for TDDFT |
 
 | sf_grad | oqp.sf_grad |  Gradient of SF-TDDFT |
