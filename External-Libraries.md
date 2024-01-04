@@ -6,3 +6,4 @@
 - LAPACK for linear algebra: [https://www.netlib.org/lapack/]
 - libdlfind for geometry optimization: [https://github.com/digital-chemistry-laboratory/libdlfind]
 - libtagarray for simple data tagging system: [Igor Gerasimov]
+- fprettify for auto-formating Fortran source code: [https://github.com/pseewald/fprettify]
