@@ -1,4 +1,5 @@
 ## The modules of OQP
+The **modules** are special subroutines that can perform certain tasks of quantum mechanical calculations. And the **modules** can be accessed from Python, C, C++ through C API interface. The following table lists all the **modules** of OQP.
 
 | Fortran | Python | Description |
 | ------ | ------ | ------ |
@@ -19,3 +20,5 @@
 | mrsf_tdhf_z_vector | oqp.mrsf_tdhf_z_vector |  Solving Z-Vector for MRSF-TDDFT |
 | population_analysis | oqp.population_analysis |  Mulliken Population Analysis |
 | resp | oqp.resp | Computing RESP Potentials |
+
+[Going back to Developer Documentation](Developer Documentation)
