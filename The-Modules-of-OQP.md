@@ -10,19 +10,15 @@ The **modules** are special subroutines that can perform certain tasks of quantu
 | hf_dft_energy | oqp.hf_dft_energy | It is the main SCF driver for both HF and DFT. |
 | hf_dft_gradient | oqp.hf_dft_gradient |  It computes the gradient for both HF and DFT. |
 | tdhf_energy | oqp.tdhf_energy |  It is the main driver for the energy of TDDFT. |
-| sf_tdhf_energy | oqp.sf_tdhf_energy |  It is the main driver for the energy of SF-TDDFT |
-| mrsf_tdhf_energy | oqp.mrsf_tdhf_energy |  It is the main driver for the energy of MRSF-TDDFT |
-| tdhf_grad | oqp.tdhf_grad |  It computes the gradient of TDDFT |
-| sf_grad | oqp.tdhf_grad |  It computes the gradient of SF-TDDFT |
-| mrsf_grad | oqp.tdhf_grad |  It computes the gradient of MRSF-TDDFT |
-| tdhf_z_vector | oqp.tdhf_z_vector |  It solves Z-Vector for TDDFT |
-
-| sf_grad | oqp.sf_grad |  Gradient of SF-TDDFT |
-
-
-| mrsf_grad | oqp.mrsf_grad |  Gradient of MRSF-TDDFT |
-
-| population_analysis | oqp.population_analysis |  Mulliken Population Analysis |
-| resp | oqp.resp | Computing RESP Potentials |
+| sf_tdhf_energy | oqp.sf_tdhf_energy |  It is the main driver for the energy of SF-TDDFT. |
+| mrsf_tdhf_energy | oqp.mrsf_tdhf_energy |  It is the main driver for the energy of MRSF-TDDFT. |
+| tdhf_grad | oqp.tdhf_grad |  It computes the gradient of TDDFT. |
+| sf_grad | oqp.tdhf_grad |  It computes the gradient of SF-TDDFT. |
+| mrsf_grad | oqp.tdhf_grad |  It computes the gradient of MRSF-TDDFT. |
+| tdhf_z_vector | oqp.tdhf_z_vector |  It solves Z-Vector for TDDFT. |
+| sf_tdhf_z_vector | oqp.tdhf_z_vector |  It solves Z-Vector for SF-TDDFT. |
+| mrsf_tdhf_z_vector | oqp.tdhf_z_vector |  It solves Z-Vector for MRSF-TDDFT. |
+| population_analysis | oqp.population_analysis |  Mulliken and Lodin Population Analysis |
+| resp | oqp.resp | It computes ESP charges fitted by modified Merz-Kollman method. |
 
 [Going back to Developer Documentation](Developer Documentation)
