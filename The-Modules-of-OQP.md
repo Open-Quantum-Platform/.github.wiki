@@ -21,4 +21,8 @@ The **modules** are special subroutines that can perform certain tasks of quantu
 | population_analysis | oqp.population_analysis |  Mulliken and Lodin Population Analysis |
 | resp | oqp.resp | It computes ESP charges fitted by modified Merz-Kollman method. |
 
+
+## Polymorphism of modules
+The **modules** can be subroutines of external programs written in Python, Fortran, C, C++, etc via the standalone library of liboqp.so.
+
 [Going back to Developer Documentation](Developer Documentation)
