@@ -1,6 +1,6 @@
 ## 1. [Structure of OQP](Structure%20of%20OQP)
 
-## 2. [Python Accessible Fortran Modules](/open-quantum-package/modules/-/wikis/Python%20Accessible%20Fortran%20Modules)
+## 2. [The Modules of OQP](/open-quantum-package/modules/-/wikis/Python%20Accessible%20Fortran%20Modules)
 
 ## 3. [Python Methods and Data Structure](/open-quantum-package/modules/-/wikis/Python%20Methods%20and%20Data%20Structure)
 
