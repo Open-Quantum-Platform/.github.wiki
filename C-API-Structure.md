@@ -85,3 +85,13 @@ guess_huckel(oqp, &Clog, &Cshl, &Chst, &Cdmt);
 hf_dft_energy(oqp, &Clog, &Cshl, &Chst, &Cdmt, &Cmoe);
 ```
 
+5. Getting the Results
+```
+/* The calculation results are available in output files
+   as well as in the `oqp` handle */
+/* E.g. print energy */
+printf("RHF energy of the H2 molecule is: %f Hartree\n",
+        oqp->mol_energy->energy);
+/* Destroy OQP handle when it is not needed */
+oqp_clean(oqp);
+```
