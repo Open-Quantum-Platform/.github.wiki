@@ -1,4 +1,4 @@
-## The modules of OQP
+## The modules
 The **modules** are special subroutines that can perform certain tasks of quantum mechanical calculations. And the **modules** can be accessed from Python, C, C++ through C API interface. The following table lists all the **modules** of OQP.
 
 | Fortran | Python | Description |
