@@ -19,7 +19,7 @@ The **modules** are special subroutines that can perform certain tasks of quantu
 | sf_tdhf_z_vector | oqp.tdhf_z_vector |  It solves Z-Vector for SF-TDDFT. |
 | mrsf_tdhf_z_vector | oqp.tdhf_z_vector |  It solves Z-Vector for MRSF-TDDFT. |
 | population_analysis | oqp.population_analysis |  Mulliken and Lodin Population Analysis |
-| resp | oqp.resp | It computes ESP charges fitted by modified Merz-Kollman method. |
+| resp | oqp.resp | It computes ESP charges fitted by the modified Merz-Kollman method. |
 
 
 ## Polymorphism of modules
