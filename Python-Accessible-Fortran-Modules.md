@@ -1,26 +1,21 @@
-\begin{tabular}{lll}
-\hline
-       Name in Fortran & Name in Python & Details\\
-%       &       & SCF              & Part &    Response           &  Part &       \\
-%Name                       & Exchange functional      & $\alpha_1$             & $\alpha_1$ + $\beta_1$ & $\alpha_2$             & $\alpha_2$ + $\beta_2$   & Correlation functional                \\ 
-\hline
-\textbf{apply\_basis} &\textbf{oqp.apply\_basis} & Setting Up Basis Sets\\
-\textbf{electric\_moments} & \textbf{oqp.electric\_moments} & Computing Electric Moments \\
-\textbf{guess\_hcore} &\textbf{oqp.guess\_hcore} & Initial Guess with H core\\
-\textbf{guess\_huckel} &\textbf{oqp.guess\_huckel} & Initial Guess with Huckel\\
-\textbf{hf\_dft\_energy} &\textbf{oqp.hf\_dft\_energy} & SCF for both HF and DFT\\
-\textbf{hf\_dft\_gradient} & \textbf{oqp.hf\_dft\_gradient} & Gradient for both HF and DFT\\
-\textbf{tdhf\_energy} & \textbf{oqp.tdhf\_energy} & Energy of TDDFT\\
-\textbf{tdhf\_grad} & \textbf{oqp.tdhf\_grad} & Gradient of TDDFT\\
-\textbf{tdhf\_z\_vector} & \textbf{oqp.tdhf\_z\_vector} & Solving Z-Vector for TDDFT\\ 
-\textbf{sf\_tdhf\_energy} & \textbf{oqp.sf\_tdhf\_energy} & Energy of SF-TDDFT\\
-\textbf{sf\_grad} & \textbf{oqp.sf\_grad} & Gradient of SF-TDDFT\\
-\textbf{sf\_tdhf\_z\_vector} & \textbf{oqp.sf\_tdhf\_z\_vector} & Solving Z-Vector for SF-TDDFT\\ 
-\textbf{mrsf\_tdhf\_energy} & \textbf{oqp.mrsf\_tdhf\_energy} & Energy of MRSF-TDDFT\\
-\textbf{mrsf\_grad} & \textbf{oqp.mrsf\_grad} & Gradient of MRSF-TDDFT\\
-\textbf{mrsf\_tdhf\_z\_vector} & \textbf{oqp.mrsf\_tdhf\_z\_vector} & Solving Z-Vector for MRSF-TDDFT\\ 
-\textbf{population\_analysis} & \textbf{oqp.population\_analysis} & Mulliken Population Analysis\\
-\textbf{resp} & \textbf{oqp.resp} & Computing RESP Potentials\\
-\chc{NAC and SOC Module???} & \\
-%\\ \hline
-\end{tabular}
+## The modules of OQP
+
+| Fortran | Python | Description |
+| ------ | ------ | ------ |
+| apply_basis | oqp.apply_basis |  Setting Up Basis Sets |
+| electric_moments | oqp.electric_moments |  Computing Electric Moments  |
+| guess_hcore | oqp.guess_hcore |  Initial Guess with H core |
+| guess_huckel | oqp.guess_huckel |  Initial Guess with Huckel |
+| hf_dft_energy | oqp.hf_dft\_energy |  SCF for both HF and DFT |
+| hf_dft_gradient | oqp.hf_dft\_gradient |  Gradient for both HF and DFT |
+| tdhf_energy | oqp.tdhf_energy |  Energy of TDDFT |
+| tdhf_grad | oqp.tdhf_grad |  Gradient of TDDFT |
+| tdhf_z_vector | oqp.tdhf_z_vector |  Solving Z-Vector for TDDFT |
+| sf_tdhf_energy | oqp.sf_tdhf_energy |  Energy of SF-TDDFT |
+| sf_grad | oqp.sf_grad |  Gradient of SF-TDDFT |
+| sf_tdhf_z\_vector | oqp.sf_tdhf_z_vector |  Solving Z-Vector for SF-TDDFT |
+| mrsf_tdhf_energy | oqp.mrsf_tdhf_energy |  Energy of MRSF-TDDFT |
+| mrsf_grad | oqp.mrsf_grad |  Gradient of MRSF-TDDFT |
+| mrsf_tdhf_z_vector | oqp.mrsf_tdhf_z_vector |  Solving Z-Vector for MRSF-TDDFT |
+| population_analysis | oqp.population_analysis |  Mulliken Population Analysis |
+| resp | oqp.resp | Computing RESP Potentials |
