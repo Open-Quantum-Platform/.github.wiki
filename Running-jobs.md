@@ -15,6 +15,20 @@ To perform test runs in Open Quantum Platform (OQP), you can use the provided sh
 
 This script will run OQP with the specified input file, allowing you to perform test calculations.
 
+## Energy and Gradient Calculations (Shall be significantly updated.)
+
+Set up keyword:
+```
+gradient=True
+```
+either in [scf] or [tdhf] section.
+
+And use oqp.sh script.
+
+## Geometry Optimizations (Shall be significantly updated.)
+
+Just use oqp_dl-find.sh script. 
+
 ## Submitting to Slurm Queueing System
 
 ```
