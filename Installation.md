@@ -53,9 +53,16 @@ There are many issues locating the correct BLAS/LAPACK libraries. So this is wha
 brew install openblas
 brew install lapack
 cd modules
-cmake -B build -G Ninja -DUSE_LIBINT=OFF -DLINALG_LIB_INT64=OFF -DCMAKE_C_COMPILER=/opt/homebrew/bin/gcc-11 -DCMAKE_CXX_COMPILER=/opt/homebrew/bin/g++-11 -DCMAKE_Fortran_COMPILER=gfortran-11 -DBLAS_LIBRARIES=/opt/homebrew/opt/openblas/lib/libopenblas.dylib -DLAPACK_LIBRARIES=/opt/homebrew/opt/lapack/lib/liblapack.dylib -DCMAKE_INSTALL_PREFIX=. -DENABLE_OPENMP=ON
+cmake -B build -G Ninja -DUSE_LIBINT=OFF -DLINALG_LIB_INT64=OFF -DCMAKE_C_COMPILER=gcc-11 -DCMAKE_CXX_COMPILER=g++-11 -DCMAKE_Fortran_COMPILER=gfortran-11 -DBLAS_LIBRARIES=/opt/homebrew/opt/openblas/lib/libopenblas.dylib -DLAPACK_LIBRARIES=/opt/homebrew/opt/lapack/lib/liblapack.dylib -DCMAKE_INSTALL_PREFIX=. -DENABLE_OPENMP=ON
 ninja -C build install
 ```
-- sudo cp lib/liboqp.dylib /usr/local/lib
+* Note that depending on homebrew, the default location of library can be /usr/local/opt rather than /opt/homebrew/opt.
+
+- After this, we should copy the compiled library to certain location as MacOS does not allow export as
+
+```
+sudo cp lib/liboqp.dylib /usr/local/lib
+```
+
 
 [Going back to Main](Open%20Quantum%20Platform%20Documentation)
