@@ -42,7 +42,7 @@ make -C build install
 
 ## MacOS Installation including both Intel and Apple Silicon Chip
 
-There are many issues locating the correct BLAS/LAPACK libraries. So this is what we recommend.
+There are many issues locating the correct BLAS/LAPACK libraries. So this is what we recommend with gcc version 11.
 
 - Install OpenBLAS and LAPACK by homebrew
 
