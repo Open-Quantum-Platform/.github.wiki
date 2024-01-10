@@ -56,5 +56,6 @@ cd modules
 cmake -B build -G Ninja -DUSE_LIBINT=OFF -DLINALG_LIB_INT64=OFF -DCMAKE_C_COMPILER=/opt/homebrew/bin/gcc-11 -DCMAKE_CXX_COMPILER=/opt/homebrew/bin/g++-11 -DCMAKE_Fortran_COMPILER=gfortran-11 -DBLAS_LIBRARIES=/opt/homebrew/opt/openblas/lib/libopenblas.dylib -DLAPACK_LIBRARIES=/opt/homebrew/opt/lapack/lib/liblapack.dylib -DCMAKE_INSTALL_PREFIX=. -DENABLE_OPENMP=ON
 ninja -C build install
 ```
+- sudo cp lib/liboqp.dylib /usr/local/lib
 
 [Going back to Main](Open%20Quantum%20Platform%20Documentation)
