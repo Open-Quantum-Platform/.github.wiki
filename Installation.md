@@ -40,4 +40,18 @@ make -C build install
 
 4. If you want to run OQP sequentially without OpenMP, you can use the option `-DENABLE_OPENMP=OFF` in the CMake command.
 
-[Going back to Main](Open Quantum Platform Documentation)
+## MacOS Installation including both Intel and Apple Silicon Chip
+
+There are many issues locating the correct BLAS/LAPACK libraries. So this is what we recommend.
+
+- Install OpenBLAS and LAPACK by homebrew
+
+```
+brew install openblas
+brew install lapack
+cd modules
+cmake -B build -G Ninja -DUSE_LIBINT=OFF -DLINALG_LIB_INT64=OFF -DCMAKE_C_COMPILER=/opt/homebrew/bin/gcc-11 -DCMAKE_CXX_COMPILER=/opt/homebrew/bin/g++-11 -DCMAKE_Fortran_COMPILER=gfortran-11 -DBLAS_LIBRARIES=/opt/homebrew/opt/openblas/lib/libopenblas.dylib -DLAPACK_LIBRARIES=/opt/homebrew/opt/lapack/lib/liblapack.dylib -DCMAKE_INSTALL_PREFIX=. -DENABLE_OPENMP=ON
+ninja -C build install
+```
+
+[Going back to Main](Open%20Quantum%20Platform%20Documentation)
