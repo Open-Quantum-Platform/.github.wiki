@@ -38,7 +38,10 @@ cmake -B build -DUSE_LIBINT=OFF -DCMAKE_C_COMPILER=gcc -DCMAKE_CXX_COMPILER=g++ 
 make -C build install
 ```
 
-4. If you want to run OQP sequentially without OpenMP, you can use the option `-DENABLE_OPENMP=OFF` in the CMake command.
+**Options**
+
+- If you want to run OQP sequentially without OpenMP, you can use the option `-DENABLE_OPENMP=OFF` in the CMake command.
+- -DUSE_LIBINT=ON will replace the default ERI based on Rys Quadrature with libint.
 
 ## MacOS Installation including both Intel and Apple Silicon Chip
 
