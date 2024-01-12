@@ -12,7 +12,7 @@ Open Quantum Platform (OQP) is a fully modularized software designed for conduct
 
 ### Additional Features
 - ERI for supporting upto i angular momentum
-- Default ERI(Electron Repulsion Integral) by Rys Quadrature and optional libint
+- Default ERI(Electron Repulsion Integral) by Rys Quadrature and optional libint support 
 - libXC for supporting nearly most of exchange-correlation functionals
 - Arbitrary basis set support system with  simple files
 - High performance multi-threading parallelism by OpenMP
