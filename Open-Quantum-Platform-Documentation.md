@@ -9,8 +9,14 @@ Open Quantum Platform (OQP) is a fully modularized software designed for conduct
 - Time-Dependent Density Functional Theory (TDDFT)
 - Spin-Flip (SF)-TDDFT
 - Mixed-Reference Spin-Flip (MRSF)-TDDFT [^1] [^2]
+
+### Additional Features
 - ERI for supporting upto i angular momentum
+- Default ERI(Electron Repulsion Integral) by Rys Quadrature and optional libint
 - libXC for supporting nearly most of exchange-correlation functionals
+- Arbitrary basis set support system with  simple files
+- High performance multi-threading parallelism by OpenMP
+- Optimal utilization of BLAS and LAPACK
 
 These modules allow researchers and scientists to perform a wide range of quantum mechanical calculations using OQP's versatile capabilities.
 
