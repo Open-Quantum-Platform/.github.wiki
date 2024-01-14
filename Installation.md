@@ -45,7 +45,7 @@ make -C build install
 
 ## MacOS Installation including both Intel and Apple Silicon Chip
 
-There are many issues locating the correct BLAS/LAPACK libraries. So this is what we recommend in the case of gcc version 11.
+There are many issues with locating the correct BLAS/LAPACK libraries. So this is what we recommend in the case of gcc version 11.
 
 
 - Install gcc, gfortran by homebrew
@@ -63,7 +63,7 @@ ninja -C build install
 - After this, we should copy the compiled library to a certain location as MacOS does not allow export due to System Integrity Protection.
 
 ```
-sudo cp lib/liboqp.dylib /usr/local/lib
+sudo ln -s /Users/your_ID/modules/lib/liboqp.dylib /usr/local/lib/.
 ```
 
 
