@@ -60,7 +60,7 @@ ninja -C build install
 ```
 * Note that depending on homebrew, the default location of the BLAS/LAPACK library can be /usr/local/opt rather than /opt/homebrew/opt.
 
-- After this, we should copy the compiled library to a certain location as MacOS does not allow export due to System Integrity Protection.
+- After this, we should copy the compiled library to a certain location as MacOS does not allow export DYLD_LIBRARY_PATH due to System Integrity Protection.
 
 ```
 sudo ln -s /Users/your_ID/modules/lib/liboqp.dylib /usr/local/lib/.
