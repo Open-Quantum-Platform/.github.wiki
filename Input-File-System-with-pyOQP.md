@@ -1,6 +1,4 @@
-## Input manual
-
- Full input sections and keywords
+**Full input sections and keywords**
 
 <pre>
 [input]
@@ -79,7 +77,7 @@
     ims=0
 </pre>
 
-Details for keywords
+**Details for keywords**
 
 ### [input]
 
