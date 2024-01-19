@@ -46,7 +46,7 @@ istate=2
 icoord=3
 ```
 
-## Geometry optimization of thymine S<sub>1 </sub>state with MRSF-TDDFT/BHHLYP/6-31g\*
+## MECI Search between S<sub>1 </sub> and S<sub>0 </sub> of ethylene with MRSF-TDDFT/BHHLYP/6-31g\*
 
 ```
 [input]
@@ -81,7 +81,8 @@ energy_shift=1e-5
 energy_gap=1e-4
 rmsd_grad=5e-4
 max_grad=1e-3
-`
+```
+
 [Going back to Users' Guides](User%20Documentation)
 
 [Going back to Main](Open%20Quantum%20Platform%20Documentation)
