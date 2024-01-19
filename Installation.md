@@ -46,6 +46,16 @@ pip install pyoqp/.
 - If you want to run OQP sequentially without OpenMP, you can use the option `-DENABLE_OPENMP=OFF` in the CMake command.
 - -DUSE_LIBINT=ON will replace the default ERI based on Rys Quadrature with libint.
 
+**Environmental Settings**
+
+        export OQP_ROOT=/path/to/oqp
+        export OMP_NUM_THREADS=4
+        export LD_LIBRARY_PATH=$OQP_ROOT/lib:$LD_LIBRARY_PATH
+
+**Test Examples**
+
+        git clone ssh://git@qchemlab.knu.ac.kr:21022/KNU-QChem-Group/oqp-inputs.git
+
 ## MacOS Installation including both Intel and Apple Silicon Chip
 
 There are many issues with locating the correct BLAS/LAPACK libraries. So this is what we recommend in the case of gcc version 11.
