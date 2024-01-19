@@ -6,9 +6,10 @@ Required libraries and tools:
 
 - **GCC**  (Version >= 8)
 - **scipy**  (Version >= 1.10)
+- **numpy**  (Version >= 1.20)
 - **cmake** (Version >= 3.25)
-- **libdlfind**
-- **ninja** (optional
+- **libdlfind** (Version >= 0.0.3)
+- **ninja** (optional)
 - Python 3 with `cffi` package installed
 
 2. **Downloading OQP Source Files**
