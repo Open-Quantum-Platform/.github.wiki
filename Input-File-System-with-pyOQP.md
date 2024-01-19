@@ -1,4 +1,4 @@
-pyOQP is initiated by Prof. Jingbai at Hoffmann Institute of Advanced Materials, Shenzhen, China.
+pyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materials, Shenzhen, China.
 
 ##Full input sections and keywords
 
