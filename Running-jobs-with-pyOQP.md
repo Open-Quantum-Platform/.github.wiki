@@ -1,4 +1,4 @@
-## Running Jobs with the Provided Script
+## Three ways of running jobs.
 
 pyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materials, Shenzhen, China, which is a new Python interface of liboqp.so core OQP library.
 
