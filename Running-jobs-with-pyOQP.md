@@ -1,5 +1,6 @@
 ## Running Test Runs with the Provided Script
 
+pyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materials, Shenzhen, China, which is a new Python interface of core liboqp.so.
 
 1. run oqp with command
 
