@@ -5,7 +5,7 @@ OQP utilizes various external libraries, including BLAS, LAPACK, nlOPT, and libX
 Required libraries and tools:
 
 - **GCC** > (Version >= 8)
-- **SciPy**
+- **SciPy** > (Version >= 1.10)
 - **CMake** (Version >= 3.25)
 - **libdlfind**
 - Python 3 with `cffi` package installed
@@ -26,6 +26,7 @@ To compile OQP with Ninja and enable OpenMP parallelization, follow these steps:
 cd modules
 cmake -B build -G Ninja -DUSE_LIBINT=OFF -DCMAKE_C_COMPILER=gcc -DCMAKE_CXX_COMPILER=g++ -DCMAKE_Fortran_COMPILER=gfortran -DCMAKE_INSTALL_PREFIX=. -DENABLE_OPENMP=ON -DLINALG_LIB_INT64=OFF
 ninja -C build install
+pip install pyoqp/.
 ```
 
 4. **Compilation without Ninja and OpenMP Support**
@@ -36,6 +37,7 @@ To compile OQP without Ninja and OpenMP support, use the following commands:
 cd modules
 cmake -B build -DUSE_LIBINT=OFF -DCMAKE_C_COMPILER=gcc -DCMAKE_CXX_COMPILER=g++ -DCMAKE_Fortran_COMPILER=gfortran -DCMAKE_INSTALL_PREFIX=. -DENABLE_OPENMP=ON -DLINALG_LIB_INT64=OFF
 make -C build install
+pip install pyoqp/.
 ```
 
 **Options**
@@ -57,6 +59,7 @@ brew install lapack
 cd modules
 cmake -B build -G Ninja -DUSE_LIBINT=OFF -DLINALG_LIB_INT64=OFF -DCMAKE_C_COMPILER=gcc-11 -DCMAKE_CXX_COMPILER=g++-11 -DCMAKE_Fortran_COMPILER=gfortran-11 -DBLAS_LIBRARIES=/opt/homebrew/opt/openblas/lib/libopenblas.dylib -DLAPACK_LIBRARIES=/opt/homebrew/opt/lapack/lib/liblapack.dylib -DCMAKE_INSTALL_PREFIX=. -DENABLE_OPENMP=ON
 ninja -C build install
+pip install pyoqp/.
 ```
 * Note that depending on homebrew, the default location of the BLAS/LAPACK library can be /usr/local/opt rather than /opt/homebrew/opt.
 
