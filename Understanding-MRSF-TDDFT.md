@@ -26,7 +26,6 @@ The primary source of this spin contamination stems from the exclusion of certai
 
 By incorporating these "red missing" configurations, SF-TDDFT aims to provide a more complete and accurate description of excited states, mitigating the spin contamination issue associated with the conventional approach.
 
-![figure](uploads/9a96a82491332a96aa1764b19c795d86/SF_MRSF.png)
 
 Yet another important but not much-appreciated source of spin contamination is from the **mismatched** contributions of **L** and **R** of **OO TYPE** (the blues). This is because they are coming from different orbitals' spin-flip transitions as shown below. The former and latter come from spin-flip of O1 and O2 orbitals, respectively. Sometimes, the **mismatched** contributions introduce a major spin contamination.
 
