@@ -1,4 +1,4 @@
-## 1. [Running Jobs](Running jobs) ##
+## 1. [Running Jobs with pyOQP](Running jobs with pyOQP) ##
 
 ## 2. [Input File System](Input File System) ##
 
