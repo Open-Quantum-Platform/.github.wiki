@@ -1,13 +1,14 @@
 1. **Required Libraries for OQP Compilation**
 
-OQP utilizes various external libraries, including BLAS, LAPACK, nlOPT, and libXC. The compilation process specifically requires CMake version 3.25 or higher. Please note that OQP currently only supports the GCC compiler due to its unique features. Ninja is optional for compilation as OQP can be compiled without it.
+OQP utilizes various external libraries, including tagarray, BLAS, LAPACK, nlOPT, and libXC. The compilation process specifically requires CMake version 3.25 or higher. Please note that OQP currently only supports the GCC compiler due to its unique features. Ninja is optional for compilation as OQP can be compiled without it.
 
 Required libraries and tools:
 
-- **GCC** > (Version >= 8)
-- **SciPy** > (Version >= 1.10)
-- **CMake** (Version >= 3.25)
+- **GCC**  (Version >= 8)
+- **scipy**  (Version >= 1.10)
+- **cmake** (Version >= 3.25)
 - **libdlfind**
+- **ninja** (optional
 - Python 3 with `cffi` package installed
 
 2. **Downloading OQP Source Files**
