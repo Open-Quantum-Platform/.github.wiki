@@ -412,3 +412,8 @@ dlfind section handle the DL-FIND library for geometry optimization
       1          conical intersection optimization with penalty function algorithm, require [input]runtype=meci
       2          conical intersection optimization with gradient projection algorithm, require [input]runtype=meci
       3          conical intersection optimization with Lagrange–Newton algorithm, require [input]runtype=meci
+
+
+[Going back to Users' Guides](User%20Documentation)
+
+[Going back to Main](Open%20Quantum%20Platform%20Documentation)
