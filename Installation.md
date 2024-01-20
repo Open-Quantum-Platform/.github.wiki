@@ -29,6 +29,7 @@ cd modules
 cmake -B build -G Ninja -DUSE_LIBINT=OFF -DCMAKE_C_COMPILER=gcc -DCMAKE_CXX_COMPILER=g++ -DCMAKE_Fortran_COMPILER=gfortran -DCMAKE_INSTALL_PREFIX=. -DENABLE_OPENMP=ON -DLINALG_LIB_INT64=OFF
 ninja -C build install
 pip install pyoqp/.
+bash pyoqp/patch.sh
 ```
 
 4. **Compilation without Ninja and OpenMP Support**
@@ -40,6 +41,7 @@ cd modules
 cmake -B build -DUSE_LIBINT=OFF -DCMAKE_C_COMPILER=gcc -DCMAKE_CXX_COMPILER=g++ -DCMAKE_Fortran_COMPILER=gfortran -DCMAKE_INSTALL_PREFIX=. -DENABLE_OPENMP=ON -DLINALG_LIB_INT64=OFF
 make -C build install
 pip install pyoqp/.
+bash pyoqp/patch.sh
 ```
 
 **Options**
