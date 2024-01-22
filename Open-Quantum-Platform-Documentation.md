@@ -42,6 +42,7 @@ This forward-looking approach represents a significant step toward streamlining 
 - [Administrators' Guides](Administration%20Documentation)
 - [Quantum Chemistry in Action](Quantum%20Chemistry%20Documentation)
 - [Understanding MRSF-TDDFT](Understanding%20MRSF-TDDFT)
+- [Background of OQP](Background of OQP)
 
 ## References
 
