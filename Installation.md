@@ -55,7 +55,13 @@ bash pyoqp/patch.sh
         export OMP_NUM_THREADS=4
         export LD_LIBRARY_PATH=$OQP_ROOT/lib:$LD_LIBRARY_PATH
 
-**Test Examples**
+**Test**
+
+        cd examples
+        oqp_test
+        cat test_log.txt
+ 
+**More Examples**
 
         git clone ssh://git@qchemlab.knu.ac.kr:21022/KNU-QChem-Group/oqp-inputs.git
 
