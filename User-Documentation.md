@@ -1,6 +1,6 @@
 ## pyOQP
 
-pyOQP is the main wrapper of OQP mainly developed by Prof. Jingbai Li.
+pyOQP is the main wrapper of OQP mainly developed by Prof. Jingbai Li at Hoffmann Institute of Advanced Materials, Shenzhen, China.
 
 ## Contents
 
