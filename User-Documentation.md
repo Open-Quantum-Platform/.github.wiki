@@ -4,7 +4,7 @@ pyOQP is the main wrapper of OQP mainly developed by Prof. Jingbai Li at Hoffman
 
 ## Contents
 
-- [Running Jobs with pyOQP](Running jobs with pyOQP) ##
+- [Running Jobs with pyOQP](Running jobs with pyOQP) 
 
 - [Input File System with pyOQP](Input File System with pyOQP)
 
