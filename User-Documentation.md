@@ -1,6 +1,13 @@
 ## pyOQP
 
-pyOQP is the main wrapper of OQP mainly developed by Prof. Jingbai Li at Hoffmann Institute of Advanced Materials, Shenzhen, China.
+pyOQP is the main wrapper of OQP being developed by Prof. Jingbai Li at Hoffmann Institute of Advanced Materials, Shenzhen, China. Based on the energy and gradient information of OQP, pyOQP is capable of the following tasks:
+
+- Conducting geometry optimization for any electronic state.
+- Performing transition state searches for any electronic state.
+- Carrying out minimum energy conical intersection searches.
+- Performing numerical vibrational frequency calculations.
+
+Please refer to the provided keywords and examples for more details.
 
 ## Contents
 
