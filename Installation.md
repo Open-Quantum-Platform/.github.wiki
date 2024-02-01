@@ -65,29 +65,6 @@ bash pyoqp/patch.sh
 
         git clone ssh://git@qchemlab.knu.ac.kr:21022/KNU-QChem-Group/oqp-inputs.git
 
-## MacOS Installation including both Intel and Apple Silicon Chip
-
-There are many issues with locating the correct BLAS/LAPACK libraries. So this is what we recommend in the case of gcc version 11.
-
-
-- Install gcc, gfortran by homebrew
-- Install OpenBLAS and LAPACK by homebrew
-
-```
-brew install openblas
-brew install lapack
-cd modules
-cmake -B build -G Ninja -DUSE_LIBINT=OFF -DLINALG_LIB_INT64=OFF -DCMAKE_C_COMPILER=gcc-11 -DCMAKE_CXX_COMPILER=g++-11 -DCMAKE_Fortran_COMPILER=gfortran-11 -DBLAS_LIBRARIES=/opt/homebrew/opt/openblas/lib/libopenblas.dylib -DLAPACK_LIBRARIES=/opt/homebrew/opt/lapack/lib/liblapack.dylib -DCMAKE_INSTALL_PREFIX=. -DENABLE_OPENMP=ON
-ninja -C build install
-pip install pyoqp/.
-```
-* Note that depending on homebrew, the default location of the BLAS/LAPACK library can be /usr/local/opt rather than /opt/homebrew/opt.
-
-- After this, we should copy the compiled library to a certain location as MacOS does not allow export DYLD_LIBRARY_PATH due to System Integrity Protection.
-
-```
-sudo ln -s /Users/your_ID/modules/lib/liboqp.dylib /usr/local/lib/.
-```
 
 
 [Going back to Main](Open%20Quantum%20Platform%20Documentation)
