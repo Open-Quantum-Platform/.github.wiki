@@ -3,83 +3,89 @@ pyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
 ## Full input sections and keywords
 
 <pre>
-[input] 
-charge=0 
-basis='' 
-functional='' 
-method=hf
-runtype=energy
-system=''
+[input]
+ charge=0
+ basis=''
+ functional=''
+ method=hf
+ runtype=energy
+ system=''
+ d4=False
 
-[guess]
-type=huckel
-file=''
-save_mol=False
-continue_geom=False
+[guess] 
+ type=huckel file='' 
+ save_mol=False 
+ continue_geom=False 
 
 [scf]
-type=rhf
-maxit=30
-multiplicity=1
-conv=1.0e-6
-incremental=True
-init_scf=no
-init_it=0
-save_molden=True
+ type=rhf
+ maxit=30
+ multiplicity=1
+ conv=1.0e-6
+ incremental=True
+ init_scf=no
+ init_it=0
+ save_molden=True
 
 [dftgrid]
-rad_type=mhl
-rad_npts=96
-ang_npts=302
-partfun=ssf
-pruned=''
+ rad_type=mhl
+ rad_npts=96
+ ang_npts=302
+ partfun=ssf
+ pruned=''
 
 [tdhf]
-type='rpa'
-maxit=50
-multiplicity=1
-conv=1.0e-6
-nstate=1
-zvconv=1.0e-10
-nvdav=50
+ type='rpa'
+ maxit=50
+ multiplicity=1
+ conv=1.0e-6
+ nstate=1
+ zvconv=1.0e-10
+ nvdav=50 
 
 [properties]
-scf_prop='el_mom,mulliken'
-td_prop=False
-grad=0
-nac=''
-soc=''
-export=False
+ scf_prop='el_mom,mulliken'
+ td_prop=False grad=0 nac=''
+ soc=''
+ export=False 
 
 [optimize]
-lib=scipy
-optimizer=bfgs
-step_size=0.1
-step_tol=1e-2
-maxit=30
-mep_maxit=10
-rmsd_grad=1e-4
-rmsd_step=1e-3
-max_grad=3e-4
-max_step=2e-3
-istate=0
-jstate=1
-energy_shift=1e-6
-energy_gap=1e-5
-meci-search=penalty
-pen_sigma=1.0
-pen_alpha=0.0
-pen_incre=1.0
-init_scf=False
+ lib=scipy
+ optimizer=bfgs
+ step_size=0.1
+ step_tol=1e-2
+ maxit=30
+ mep_maxit=10
+ rmsd_grad=1e-4
+ rmsd_step=1e-3
+ max_grad=3e-4
+ max_step=2e-3
+ istate=0
+ jstate=1
+ energy_shift=1e-6
+ energy_gap=1e-5
+ meci_search=penalty
+ pen_sigma=1.0
+ pen_alpha=0.0
+ pen_incre=1.0
+ init_scf=False 
 
 [dlfind]
-printl=2
-icoord=0
-iopt=3
-ims=0
+ printl=2
+ icoord=0
+ iopt=3
+ ims=0
+
+[hess]
+ type=numerical
+ state=0
+ dx=0.01
+ nproc=1
+ read=False
+ restart=False
 </pre>
 
-## Details for keywords**
+## Details for keywords **
 
 ### \[input\]
 
@@ -132,6 +138,12 @@ input section handle the basic information of molecular system
        O  -0.0000000000   0.0000000000  -0.0410615540
        H  -0.5331943294   0.5331943294  -0.6144692230
        H   0.5331943294  -0.5331943294  -0.6144692230
+  ```
+- d4 // apply DFTD4 dispersion correction
+
+  ```
+      False      do not compute DFTD4 corrections according to functional (default)
+      True       compute DFTD4 corrections for energy and gradients. some functional might not be supported
   ```
 
 ### \[guess\]
@@ -479,6 +491,40 @@ dlfind section handle the DL-FIND library for geometry optimization
   1          conical intersection optimization with penalty function algorithm, require [input]runtype=meci
   2          conical intersection optimization with gradient projection algorithm, require [input]runtype=meci
   3          conical intersection optimization with Lagrange–Newton algorithm, require [input]runtype=meci
+  ```
+
+### \[hess\]
+
+hess section handle hessian and frequence calculations
+
+- type // set the type of hessian
+  ```
+  numerical   compute hessian numerically by evaluating the gradient with a small displacemet(default)
+  ```
+
+- state // set the state for frequency calculation
+  ```
+  0 (default)
+  ```
+
+- dx // set a small displacement for numerical hessian
+  ```
+  0.01 (default) move each coordiante forward and backward with the displacement. The unit is in Bohr
+  ```
+    
+- nproc // set the number of subprocess for numerical hessian
+  ```
+  1 (default)  the total number of running CPU is nproc * OMP_NUM_THREADS       
+  ```
+    
+- read // read computed hessian data
+  ```
+  False        read the .hess.json file to retreive the computed frequency data
+  ```
+    
+- restart // restart hessian calculation
+  ```
+  False        read the strach data in _num_hess folder to continue the calculation
   ```
 
 [Going back to Users' Guides](User%20Documentation)
