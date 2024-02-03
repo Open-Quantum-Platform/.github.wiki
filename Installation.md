@@ -9,6 +9,7 @@ Required libraries and tools:
 - **numpy**  (Version >= 1.20)
 - **cmake** (Version >= 3.25)
 - **libdlfind** (Version >= 0.0.3)
+- **cffi**
 - **ninja** (optional)
 - Python 3 with `cffi` package installed
 
