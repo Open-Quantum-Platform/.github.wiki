@@ -38,6 +38,7 @@ This forward-looking approach represents a significant step toward streamlining 
 
 - [Installation](Installation)
 - [Users' Guides](User%20Documentation)
+- [External Software](External Software)
 - [Developers' Guides](Developer%20Documentation)
 - [Administrators' Guides](Administration%20Documentation)
 - [Quantum Chemistry in Action](Quantum%20Chemistry%20Documentation)
