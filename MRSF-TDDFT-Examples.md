@@ -1,4 +1,4 @@
-##MRSF-TDDFT Energy calculation 
+## MRSF-TDDFT Energy calculation 
 
 ```
 
