@@ -119,7 +119,7 @@ input section handle the basic information of molecular system
   ```
   energy     single-point energy (default)
   grad       single-point energy and gradients
-  hessian    frequency calculation (not available yet)
+  hess       frequency calculation 
   nac        non-adiabatic coupling (not available yet)
   soc        spin-orbit coupling (not available yet)
   optimize   local minimum geometry optimization
