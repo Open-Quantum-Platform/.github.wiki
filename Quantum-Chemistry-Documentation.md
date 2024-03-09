@@ -9,4 +9,4 @@ In each section below you can find different calculations in different theories.
 [TDDFT Examples](TDDFT Examples)
 
 
-[Going back to Main](Open Quantum Platform Documentation)
+[Going back to Main](Home)
