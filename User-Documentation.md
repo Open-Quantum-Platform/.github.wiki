@@ -19,4 +19,4 @@ Please refer to the provided keywords and examples for more details.
 
 - [Example Input Files](Example Input Files) 
 
-[Going back to Main](Open%20Quantum%20Platform%20Documentation)
+[Going back to Main](Home)
