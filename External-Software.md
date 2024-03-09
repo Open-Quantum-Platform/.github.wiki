@@ -8,4 +8,4 @@ These are the list of external software that can be interfacing with OQP.
 - [PyRAI2MD](PyRAI2MD) 
 
 
-[Going back to Main](Open%20Quantum%20Platform%20Documentation)
+[Going back to Main](Home)
