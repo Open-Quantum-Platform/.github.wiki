@@ -1,6 +1,6 @@
 ## pyOQP Examples for Different Theories 
 
-In each section below you can find different calculations in different theories. 
+In the following sections, you will discover a diverse range of calculations spanning various theories. For each OQP input file keyword, we provide detailed explanations, offering an insightful exploration into the scientific principles underlying each theory, basis-set, and functional. 
 
 [MRSF-TDDFT Examples](MRSF-TDDFT Examples)
 
