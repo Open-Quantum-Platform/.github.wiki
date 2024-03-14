@@ -149,7 +149,6 @@ state=0
 **\[input\] Section**
 
 - **method**: Indicates that the Hartree-Fock (HF) method will be used. However, the specification of a DFT functional (bhhlyp) suggests that the calculation will incorporate DFT principles, which is indicating a hybrid approach. In practice, HF calculations do not use a functional, so this setup is aim to use RHF as the basis for a DFT calculation, combining the two methodologies.
-[Back](Quantum Chemistry Documentation)
 
 **[scf] Section**
 
