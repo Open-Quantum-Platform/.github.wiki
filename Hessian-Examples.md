@@ -1,0 +1,47 @@
+## An Examples of a MRSF-TDDFT Numerical Hessian calculation 
+```
+[input]
+system=
+   O  -0.0000000000   0.0000000000  -0.0410615540
+   H  -0.5331943294   0.5331943294  -0.6144692230
+   H   0.5331943294  -0.5331943294  -0.6144692230
+charge=0
+functional=bhhlyp
+basis=6-31g*
+runtype=hess
+method=tdhf
+
+[scf]
+type=rohf
+multiplicity=3
+
+[tdhf]
+type=mrsf
+nstate=2
+
+[hess]
+state=1
+```
+
+## An Examples of a Restricted Hartree-Fock(RHF) DFT Numerical Hessian calculation 
+```
+[input]
+system=
+   O  -0.0000000000   0.0000000000  -0.0410615540
+   H  -0.5331943294   0.5331943294  -0.6144692230
+   H   0.5331943294  -0.5331943294  -0.6144692230
+charge=0
+functional=bhhlyp
+basis=6-31g*
+runtype=hess
+method=hf
+
+[scf]
+type=rhf
+multiplicity=1
+
+[hess]
+state=0
+```
+
+[Back](Quantum Chemistry Documentation)
