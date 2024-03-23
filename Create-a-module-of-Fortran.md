@@ -38,9 +38,6 @@ In this example, a public subroutine called get_basis_overlap is defined with in
    end subroutine state_overlap_c
 ```
 
-3. Defining it in include/oqp.h
-
-```
 3. Defining its C interface in modules.F90
 
 ```
