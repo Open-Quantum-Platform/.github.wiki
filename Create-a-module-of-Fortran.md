@@ -10,25 +10,14 @@ A default module **get_state_overlap** shall be used to explain the overall proc
 
 ```
 module nac_mod
-
-!###############################################################################
-
   implicit none
-!###############################################################################
-
   character(len=*), parameter :: module_name = "nac_mod"
-
-!###############################################################################
-
   public get_state_overlap
-
-!###############################################################################
 
 contains
 
   subroutine get_basis_overlap(infos, alog)
-    ! output overlap  writes to  mol.data["OQP::basis_overlap"]
-    ! xyz_old is taken from mol.data["OQP::xyz_old"]
+
 ......
 
 end module nac_mod
