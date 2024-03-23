@@ -38,7 +38,16 @@ In this example, a public subroutine called get_basis_overlap is defined with in
    end subroutine state_overlap_c
 ```
 
-2. Calling from Python
+3. Defining it in include/oqp.h
+
+```
+3. Defining its C interface in modules.F90
+
+```
+void get_state_overlap(struct oqp_handle_t *inf, struct Cstring *log);
+```
+
+4. Calling from Python
 
 Within a Python script, the subroutine now can be called as simple as
 ```
