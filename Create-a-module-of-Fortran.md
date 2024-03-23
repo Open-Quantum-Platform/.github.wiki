@@ -44,7 +44,7 @@ In this example, a public subroutine called get_basis_overlap is defined with in
 void get_state_overlap(struct oqp_handle_t *inf, struct Cstring *log);
 ```
 
-4. Calling from Python
+4. Calling it from Python
 
 Within a Python script, the subroutine now can be called as simple as
 ```
