@@ -1,6 +1,6 @@
 ### What is tagarray?
 
-A tagarray is array of any type with a tag such that it can be accessed from any Language with the tag. It is especially useful when one needs to pass data between different computer languages. The source code is located in external/libtagarray subdirectory. The general tagarrays that OQP utilizes are defined in source/tagarray_driver.F90.
+A tagarray is an array of any type with a tag such that it can be accessed from any Language with the tag. It is especially useful when one needs to pass data between different computer languages. The source code is located in external/libtagarray subdirectory. The general tagarrays that OQP utilizes are defined in source/tagarray_driver.F90.
 
 ### Creating a tagarray in Python and passed to Fortran
 
