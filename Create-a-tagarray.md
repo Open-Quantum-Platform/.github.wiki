@@ -25,12 +25,12 @@ contains
     use oqp_tagarray_driver, only: data_has_tags, tagarray_get_data, ta_type_real64
    .....
     character(len=*), parameter :: subroutine_name = "Fortran_example"
-  ! Tagarray
+  ! 1) Set the tag of Tagarray for Fortran
     character(len=*), parameter :: tags_general(*) = (/ character(len=80) :: &
         "OQP::Python_matrix" /)
+  ! 2) Define a pointer of Python_matrix
     real(kind=dp), contiguous, pointer :: Python_matrix(:,:)
-
-  ! Load data that was previously allocated from the Python script.
+  ! 3) Load data that was previously allocated from the Python script.
     call data_has_tags(infos%dat, tags_general, module_name, subroutine_name, with_abort)
     call tagarray_get_data(infos%dat, "OQP::Python_matrix", Python_matrix)
 
