@@ -1,6 +1,51 @@
-Tagarray is entirely written by Igor Gerasimov for simple data interoperability among computer languages. 
+Tagarray is entirely written by Igor Gerasimov for simple data interoperability among computer languages. Some [examples](Create a tagarray) of its utilization are provided.
 
-Here we provide a simple Python script for its use.
+Here we provide the tagarrays for OQP as defined in source/tagarray_driver.F90.
 
+```
+  character(len=*), parameter, public :: OQP_prefix = "OQP::"
+  character(len=*), parameter, public :: OQP_DM_A = OQP_prefix // "DM_A"
+  character(len=*), parameter, public :: OQP_DM_B = OQP_prefix // "DM_B"
+  character(len=*), parameter, public :: OQP_FOCK_A = OQP_prefix // "FOCK_A"
+  character(len=*), parameter, public :: OQP_FOCK_B = OQP_prefix // "FOCK_B"
+  character(len=*), parameter, public :: OQP_E_MO_A = OQP_prefix // "E_MO_A"
+  character(len=*), parameter, public :: OQP_E_MO_B = OQP_prefix // "E_MO_B"
+  character(len=*), parameter, public :: OQP_VEC_MO_A = OQP_prefix // "VEC_MO_A"
+  character(len=*), parameter, public :: OQP_VEC_MO_B = OQP_prefix // "VEC_MO_B"
+  character(len=*), parameter, public :: OQP_Hcore = OQP_prefix // "Hcore"
+  character(len=*), parameter, public :: OQP_SM = OQP_prefix // "SM"
+  character(len=*), parameter, public :: OQP_TM = OQP_prefix // "TM"
+  character(len=*), parameter, public :: OQP_XINTS = OQP_prefix // "XINTS"
+  character(len=*), parameter, public :: OQP_WAO = OQP_prefix // "WAO"
+  character(len=*), parameter, public :: OQP_td_abxc = OQP_prefix // "td_abxc"
+  character(len=*), parameter, public :: OQP_td_bvec_mo = OQP_prefix // "td_bvec_mo"
+  character(len=*), parameter, public :: OQP_td_mrsf_density = OQP_prefix // "td_mrsf_density"
+  character(len=*), parameter, public :: OQP_td_p = OQP_prefix // "td_p"
+  character(len=*), parameter, public :: OQP_td_t = OQP_prefix // "td_t"
+  character(len=*), parameter, public :: OQP_td_xpy = OQP_prefix // "td_xpy"
+  character(len=*), parameter, public :: OQP_td_xmy = OQP_prefix // "td_xmy"
+  character(len=*), parameter, public :: OQP_td_energies = OQP_prefix // "td_energies"
+  character(len=*), parameter, public :: OQP_DM_A_comment = "Alpha-spin triangle Density matrix"
+  character(len=*), parameter, public :: OQP_DM_B_comment = "Beta-spin triangle Density matrix"
+  character(len=*), parameter, public :: OQP_FOCK_A_comment = "Alpha-spin triangle Fock matrix"
+  character(len=*), parameter, public :: OQP_FOCK_B_comment = "Beta-spin triangle Fock matrix"
+  character(len=*), parameter, public :: OQP_E_MO_A_comment = "Energies of alpha molecular orbitals"
+  character(len=*), parameter, public :: OQP_E_MO_B_comment = "Energies of beta molecular orbitals"
+  character(len=*), parameter, public :: OQP_VEC_MO_A_comment = "Coefficients of alpha molecular orbitals"
+  character(len=*), parameter, public :: OQP_VEC_MO_B_comment = "Coefficients of beta molecular orbitals"
+  character(len=*), parameter, public :: OQP_Hcore_comment = "triangle core Hamiltonian matrix"
+  character(len=*), parameter, public :: OQP_SM_comment = "triangle Overlap matrix"
+  character(len=*), parameter, public :: OQP_TM_comment = "triangle Kinetic-Energy matrix"
+  character(len=*), parameter, public :: OQP_XINTS_comment = "??? XINTS ???"
+  character(len=*), parameter, public :: OQP_WAO_comment = "??? WAO ???"
+  character(len=*), parameter, public :: OQP_td_abxc_comment = "??? td_abxc ???"
+  character(len=*), parameter, public :: OQP_td_bvec_mo_comment = "??? td_bvec_mo ???"
+  character(len=*), parameter, public :: OQP_td_mrsf_density_comment = "??? td_mrsf_density ???"
+  character(len=*), parameter, public :: OQP_td_p_comment = "??? td_p ???"
+  character(len=*), parameter, public :: OQP_td_t_comment = "??? td_t ???"
+  character(len=*), parameter, public :: OQP_td_xpy_comment = OQP_prefix // "(X+Y) vector for target state in TD-DFT calculations"
+  character(len=*), parameter, public :: OQP_td_xmy_comment = OQP_prefix // "(X-Y) vector for target state in TD-DFT calculations"
+  character(len=*), parameter, public :: OQP_td_energies_comment = OQP_prefix // "Responce energies"
+```
 
 [Going back to Developer Documentation](Developer's Documentation)
