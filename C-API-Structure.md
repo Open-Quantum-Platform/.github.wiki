@@ -96,4 +96,4 @@ printf("RHF energy of the H2 molecule is: %f Hartree\n",
 oqp_clean(oqp);
 ```
 
-[Going back to Developer Documentation](Developer Documentation)
+[Going back to Developer Documentation](Developer's Documentation)
