@@ -1,15 +1,17 @@
-## 1. [Structure of OQP](Structure%20of%20OQP)
+General information for developers.
 
-## 2. [The Modules of OQP](/open-quantum-package/modules/-/wikis/The Modules of OQP)
+## 1. [HowTos !](howtos)
 
-## 3. [C API Structure](C%20API%20Structure)
+## 2. [Structure of OQP](Structure%20of%20OQP)
 
-## 4. [Running modules from Python](/open-quantum-package/modules/-/wikis/Running modules from Python)
+## 3. [The Modules of OQP](/open-quantum-package/modules/-/wikis/The%20Modules%20of%20OQP)
 
-## 5. [External Libraries](External%20Libraries)
+## 4. [C API Structure](C%20API%20Structure)
 
-## 6. [Tagarray](Tagarray)
+## 5. [Running modules from Python](/open-quantum-package/modules/-/wikis/Running%20modules%20from%20Python)
 
-## 9. [HowTos !](howtos)
+## 6. [External Libraries](External%20Libraries)
 
-[Going back to Main](Home)
+## 7. [Tagarray](Tagarray)
+
+# [Going back to Main](Home)
