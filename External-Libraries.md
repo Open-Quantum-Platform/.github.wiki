@@ -8,4 +8,4 @@
 - libtagarray for simple data tagging system: [Igor Gerasimov]
 - fprettify for auto-formating Fortran source code: [https://github.com/pseewald/fprettify]
 
-[Going back to Developer Documentation](Developer Documentation)
+[Going back to Developer Documentation](Developer's Documentation)
