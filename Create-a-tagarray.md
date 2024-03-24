@@ -58,9 +58,7 @@ contains
     character(len=*), parameter :: subroutine_name = "Fortran_example"
     character(len=*), parameter :: tags_alloc(*) = (/ character(len=80) :: &
         "OQP::Fortran_matrix" /)
-
     real(kind=dp), contiguous, pointer :: Fortran_matrix(:,:)
-
 
 ! Define the size of an array in Fortran level
     call infos%dat%remove_records(tags_alloc)
