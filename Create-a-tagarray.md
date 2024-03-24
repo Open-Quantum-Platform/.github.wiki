@@ -60,15 +60,15 @@ contains
         "OQP::Fortran_matrix" /)
     real(kind=dp), contiguous, pointer :: Fortran_matrix(:,:)
 
-! Define the size of an array in Fortran level
+! a) Define the size
     call infos%dat%remove_records(tags_alloc)
     call infos%dat%reserve_data("OQP::Fortran_matrix", ta_type_real64, &
           2*3, (/ 2, 3 /), comment="An example of alloc data in Fortran")
-! Allocate memory for the array in Fortran level
+! b) Allocate memory
     call data_has_tags(infos%dat, tags_alloc, module_name, subroutine_name, with_abort)
     call tagarray_get_data(infos%dat, "OQP::Fortran_matrix", Fortran_matrix)
     if (ok/=0) call show_message('Cannot allocate memory', with_abort)
-! Assign data for the array in Fortran level
+! c) Assign data
     chc_matrix_f = reshape([0.1d0, 0.2d0, 0.3d0, 0.4d0, 0.5d0, 0.6d0], [2, 3])
     write(iw, fmt="(/16X,43('=')/16X,a/16X,43('='))") &
         'This is an example of tagarray defined in Fortran'
