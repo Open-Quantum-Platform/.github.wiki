@@ -77,12 +77,12 @@ contains
    .....
 ```
 
-2. Creating a tagarray of Python_matrix in a Python script using numpy format with the tag of OQP::Python_matrix. The oqp.example is a Fortran subroutine.
+2. Load the tagarray of Fortran_matrix in a Python script.
 
 ```
-    mol.data["OQP::Python_matrix"] = np.reshape([1, 2.0, 3, 4.0, 5, 6], (2,3)) 
-    oqp.Fortran_example(mol)
+    result = mol.data["OQP::Fortran_matrix"]
 ```
+
 
 
 [Going back to Howtos](howtos)
