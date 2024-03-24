@@ -42,9 +42,9 @@ contains
 
 ### Creating a tagarray in Fortran and passed to Python
 
-A default module **get_state_overlap** shall be used to explain the overall process of making a module. Note that the oqp.Fortran_example should be provided by the process described in [Creating a new module of Fortran](Create%20a%20module%20of%20Fortran).
+Note that the oqp.Fortran_example should be provided by the process described in [Creating a new module of Fortran](Create%20a%20module%20of%20Fortran).
 
-1. A Fortran code that creates a "Fortran_matrix".
+1. A Fortran code that creates a tagarray of "Fortran_matrix".
 
 ```
 module example_mod
