@@ -25,4 +25,4 @@ The **modules** are special subroutines that can perform certain tasks of quantu
 ## Polymorphism of modules
 The **modules** can be subroutines of external programs written in Python, Fortran, C, C++, etc via the standalone library of liboqp.so.
 
-[Going back to Developer Documentation](Developer Documentation)
+[Going back to Developer Documentation](Developer's Documentation)
