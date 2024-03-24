@@ -1,6 +1,6 @@
 ### What is a module?
 
-A module is a subroutine or function that can be called from any computer language. To achieve it, every module should have its own C API.
+A module is a subroutine or function that can be called from any computer language. To achieve it, every module should have its own C API. Although current example takes a specific case of Fortran, the process can be applied to any other computer language. 
 
 ### Creating a module written in Fortran
 
@@ -47,6 +47,7 @@ void get_state_overlap(struct oqp_handle_t *inf, struct Cstring *log);
 4. Calling it from Python
 
 Within a Python script, the subroutine now can be called as simple as
+
 ```
 oqp.get_state_overlap(mol)
 ```
