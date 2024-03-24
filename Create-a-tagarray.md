@@ -1,10 +1,10 @@
 ### What is tagarray?
 
-A tagarray is array of any type with a tag such that it can be accessed from any Language with the tag. It is especially useful when one needs to pass data between different computer languages. The source code is located in external/libtagarray subdirectory.
+A tagarray is array of any type with a tag such that it can be accessed from any Language with the tag. It is especially useful when one needs to pass data between different computer languages. The source code is located in external/libtagarray subdirectory. The general tagarrays that OQP utilizes are defined in source/tagarray_driver.F90.
 
 ### Creating a tagarray in Python and passed to Fortran
 
-Note that the oqp.Fortran_example should be provided by the process described in [Creating a new module of Fortran](Create a module of Fortran).
+Note that the oqp.Fortran_example should be provided by the process described in [Creating a new module of Fortran](Create%20a%20module%20of%20Fortran).
 
 1. Creating a tagarray of Python_matrix in a Python script using numpy format with the tag of OQP::Python_matrix. The oqp.example is a Fortran subroutine.
 
@@ -42,7 +42,7 @@ contains
 
 ### Creating a tagarray in Fortran and passed to Python
 
-A default module **get_state_overlap** shall be used to explain the overall process of making a module. Note that the oqp.Fortran_example should be provided by the process described in [Creating a new module of Fortran](Create a module of Fortran).
+A default module **get_state_overlap** shall be used to explain the overall process of making a module. Note that the oqp.Fortran_example should be provided by the process described in [Creating a new module of Fortran](Create%20a%20module%20of%20Fortran).
 
 1. A Fortran code that creates a "Fortran_matrix".
 
@@ -80,7 +80,5 @@ contains
 ```
     result = mol.data["OQP::Fortran_matrix"]
 ```
-
-
 
 [Going back to Howtos](howtos)
