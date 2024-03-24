@@ -6,7 +6,7 @@ A tagarray is array of any type with a tag such that it can be accessed from any
 
 A default module **get_state_overlap** shall be used to explain the overall process of making a module.
 
-1. Creating a tagarray of example_matrix_py in a Python script using numpy format with the tag of OQP::Python_matrix. The oqp.example is a Fortran subroutine.
+1. Creating a tagarray of Python_matrix in a Python script using numpy format with the tag of OQP::Python_matrix. The oqp.example is a Fortran subroutine.
 
 ```
     mol.data["OQP::Python_matrix"] = np.reshape([1, 2.0, 3, 4.0, 5, 6], (2,3)) 
