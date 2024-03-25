@@ -124,7 +124,7 @@ This particular combination is designed to balance the need for accurate exchang
 
 
 
-[MRSF TDDFT Examples](MRSF-TDDFT Energy calculation log file)
+[MRSF-TDDFT Energy calculation log file](MRSF-TDDFT Energy calculation log file)
 ## An Examples of a MRSF-TDDFT Gradient calculation
 
 ```
