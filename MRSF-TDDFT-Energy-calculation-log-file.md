@@ -142,18 +142,39 @@ After OQP read all of the sections in your input file, it will start the SCF pro
 125 [2] Defined through Gaussian implementation;
 ```
 
+The next part is this
 
 
+```
+127 The global hybrid part:                  5.00000000E-01
+128  
+129      DFT Threshold         = 0.179E-07
+130  Radial quadrature:   96 points
+131  Smallest Gaussian primitive exponent=        0.1612777588 of type -S-
+132  on atom number   2 has radial normalization=  1.000000
+133   Largest Gaussian primitive exponent=     5484.6716600000 of type -S-
+134  on atom number   1 has radial normalization=  1.000000
+135    Step  CPU time in seconds =        4.5      wall time in seconds =       0.1
+136    Total CPU time in seconds =        4.5      wall time in seconds =       0.1
+137 
+
+```
+**Global Hybrid Part: 0.50000000**: This refers to the mixing parameter in hybrid Density Functional Theory (DFT) calculations. Hybrid functionals are a class of approximations used in DFT to include a portion of exact exchange from Hartree-Fock theory with the rest from DFT exchange-correlation functionals. A value of 0.5 means that 50% of the exchange is coming from the exact Hartree-Fock method, and the rest is from DFT. This is typical of hybrid functionals like BHHLYP.
 
 
+**DFT Threshold = 0.179E-07**: This threshold indicates the convergence criterion for the self-consistent field (SCF) procedure in DFT calculations. A smaller threshold means more accurate results but requires more computational time. The value 0.179E-07 suggests that the calculations are stopped when changes in the electron density between iterations fall below this value.
 
 
+**Radial quadrature: 96 points**: In DFT, integrals over electron density are evaluated numerically. Radial quadrature points refer to the number of points used in the numerical integration over the radial coordinate. Here, 96 points indicate the level of discretization and directly impact the accuracy and computational cost of the calculation.
 
 
+_**Gaussian Primitive Exponents**_
 
-
-
-
+- _Smallest/Largest Gaussian primitive exponent_: Gaussian primitives are functions used in the basis set for molecular orbital calculations. The exponents determine how spread out or contracted these functions are.
+- _The smallest exponent (0.1612777588) _corresponds to a widely spread out function, indicating involvement in describing long-range interactions or diffuse electrons (such as in anions or excited states).
+- _The largest exponent (5484.6716600000)_ corresponds to a very contracted function, useful for describing core electrons or regions very close to nuclei.
+- _Type -S-_ indicates these are s-type orbitals (spherical symmetry).
+- _Radial normalization = 1.000000_ for both smallest and largest exponents ensures that the functions are properly normalized for accurate calculations.
 
 
 
