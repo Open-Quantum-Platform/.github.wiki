@@ -444,8 +444,8 @@ This section of the log file provides detailed information on spin-adapted spin-
 345          17 -0.998701         6  ->     7
 346
 ```
-- **State #1, #2, and #3**: These entries detail the energies and properties of the first three excited states resulting from spin-flip transitions. Each state's energy is provided in electron volts (eV), and the expectation value of the squared spin operator, <S^2>, is given, indicating the spin purity of the state. In this case, all states have <S^2> = 0.0000, suggesting they are pure singlet states.
-- **DRF (Dominant Response Functions), Coefficients, OCC (Occupied), and VIR (Virtual)**: This part lists the most significant contributions to each excited state in terms of single-electron transitions between occupied (OCC) and virtual (VIR) molecular orbitals. The coefficients indicate the magnitude and sign of each contribution. For example, for State #1, a significant transition is observed from orbital 6 to orbital 5 with a coefficient of 0.992805, denoting a major contributor to this excitation.
+- **State # 1, # 2, and # 3**: These entries detail the energies and properties of the first three excited states resulting from spin-flip transitions. Each state's energy is provided in electron volts (eV), and the expectation value of the squared spin operator, <S^2>, is given, indicating the spin purity of the state. In this case, all states have <S^2> = 0.0000, suggesting they are pure singlet states.
+- **DRF (Dominant Response Functions), Coefficients, OCC (Occupied), and VIR (Virtual)**: This part lists the most significant contributions to each excited state in terms of single-electron transitions between occupied (OCC) and virtual (VIR) molecular orbitals. The coefficients indicate the magnitude and sign of each contribution. For example, for State # 1, a significant transition is observed from orbital 6 to orbital 5 with a coefficient of 0.992805, denoting a major contributor to this excitation.
 
 
 
@@ -471,14 +471,126 @@ The next section of the log file is **Summary table** which contains the iformat
 
 
 
+This section of the log file provides information about the dispersion correction settings.  Dispersion corrections are important for accurately modeling long-range van der Waals (vdW) interactions, which are often poorly represented in conventional Density Functional Theory (DFT) calculations.
+```
+359    ==============================================
+360    PyOQP: Dispersion Correction
+361    ==============================================
+362
+363    PyOQP dftd correction:                            False
+364    PyOQP dftd method:                                dftd4
+365    PyOQP dftd functional:                           bhhlyp
+```
+- **PyOQP dftd correction**: The setting False indicates that dispersion corrections were not applied in this particular set of calculations. Dispersion corrections are often necessary for accurately predicting intermolecular interactions, molecular geometries, and binding energies, especially in systems where van der Waals forces play a significant role.
+- **PyOQP dftd method**: Despite dispersion corrections being disabled, the method specified for such corrections is dftd4. The DFT-D4 method is a recent and advanced scheme for computing dispersion corrections, known for its accuracy and applicability to a wide range of molecules and materials. It calculates dispersion energies based on a set of atom-pairwise terms adjusted for each element, considering their chemical environment.
+- **PyOQP dftd functional**: You can find the full explanation for this part in the input files wiki page.
+
+
+
+ 
+The next part of the log file indicates Final energy, first electronic energies which we saw at the previous section and the the energy of the same states but with considering the _Dispersion Correction_, as we menstioned in the last section:
+```
+363    PyOQP dftd correction:                            False
+```
+so there will be no difference between the "PyOQP electronic energies" and "PyOQP dispersion corrected energies".
+
+```
+368    ==============================================
+369    PyOQP: Final Energy
+370    ==============================================
+371    PyOQP electronic energies
+372    PyOQP state 0      -76.07743512
+373    PyOQP state 1      -76.36094728
+374    PyOQP state 2      -76.03213625
+375    PyOQP state 3      -75.97386951
+376
+377    PyOQP dftd correction 0.00000000
+378
+379    PyOQP dispersion corrected energies
+380    PyOQP state 0      -76.07743512
+381    PyOQP state 1      -76.36094728
+382    PyOQP state 2      -76.03213625
+383    PyOQP state 3      -75.97386951
+```
+
+_Electric Charge_
+- **C_o**: The total electric charge of the molecule is given in atomic units (a.u.), here reported as +0.00000, indicating the molecule is overall neutral. This is a fundamental property that influences how the molecule interacts electrostatically with its surroundings.
+
+_Electric Dipole Moment_
+- **D_o**: The electric dipole moment, measured in Debye, is a vector quantity that describes the separation of positive and negative charges within the molecule. The analysis reports the dipole moment components along the X, Y, and Z axes, with a significant value along the Z-axis (0.51758202 Debye) and a norm of the same magnitude, indicating an asymmetrical charge distribution primarily along the Z-axis. This property affects the molecule's interaction with external electric fields and is related to molecular polarity.
+
+_Electric Quadrupole Moment_
+- **Q_X, Q_Y, Q_Z**: The electric quadrupole moments, provided in Buckingham units, quantify the distribution of charge that creates a quadrupole, or a pair of dipoles. These values give a more nuanced view of the molecule's electrostatic field than the dipole moment alone, describing how charge distributions vary in space, which influences intermolecular interactions and spectroscopic properties.
+
+_Electric Octupole Moment_
+- **O_xxx, O_xxy, ...**: The electric octupole moments, measured in Buckingham*Angstrom units, offer an even more detailed representation of the molecule's electrostatic potential, accounting for complex distributions of charge that extend beyond those described by the dipole and quadrupole moments. These higher-order moments can be significant for large molecules or those with complex shapes.
 
 
 
 
 
+The Mulliken population analysis section of the log file provides detailed insights into the electron distribution among atomic orbitals (AOs):
+```
+422     ============================
+423     Mulliken population analysis
+424     ============================
+425
+426   Gross AO population (Mulliken)
+427
+428 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+429
+430        #    A  N  L     Population
+431 ----------------------------------
+432        1    O  1  S       1.994243
+433        2    O  1  S       1.009685
+434        3    O  1  S       0.644704
+435        4    O  1  X       0.811150
+436        5    O  1  Y       0.811150
+437        6    O  1  Z       1.165173
+438        7    O  1  X       0.425756
+439        8    O  1  Y       0.425756
+440        9    O  1  Z       0.580985
+441       10    O  1 XX       0.019243
+442       11    O  1 YY       0.019243
+443       12    O  1 ZZ       0.015065
+444       13    O  1 XY       0.003731
+445       14    O  1 XZ       0.008436
+446       15    O  1 YZ       0.008436
+447       16    H  2  S       0.439508
+448       17    H  2  S       0.589113
+449       18    H  3  S       0.439508
+450       19    H  3  S       0.589113
+451 ==================================
+
+```
+_Orbital Entries:_
+- The first column (#) lists the orbital indices.
+- The second column (A) identifies the atom type (O for oxygen, H for hydrogen).
+- The third column (N) indicates the atom number within the molecule.
+- The fourth column (L) specifies the type of orbital (S for s-orbital, X, Y, Z for p-orbitals, XX, YY, ZZ for d-orbitals, etc.).
+- The fifth column (Population) provides the Mulliken population or the estimated number of electrons in each orbital.
+<details><summary>Interpretation</summary>
+- **Oxygen Atom**: The Mulliken populations for the oxygen atom's orbitals vary, with the 1s orbital (entries 1-3) showing a significant population, indicative of its core electrons. The p-orbitals (entries 4-9) and d-orbitals (entries 10-15) have lower populations, reflecting the valence electron distribution and hybridization state of oxygen in the molecule.
+- **Hydrogen Atoms**: The populations for the 1s orbitals of the hydrogen atoms (entries 16-19) are less than 1, suggesting partial sharing of these electrons with oxygen, consistent with covalent bonding in water.
+
+</details>
 
 
-
+The last section of this log file demonstrates atomic partial charges derived from the Mulliken population analysis offers insight into the distribution of electronic charge across different atoms within the molecule.
+```
+453   Atomic partial charges (Mulliken)
+454
+455 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+456
+457        #    Name        Charge
+458 ------------------------------
+459        1    O         0.057243
+460        2    H        -0.028622
+461        3    H        -0.028622
+462 ==============================
+```
+- **Oxygen (O)** has a partial charge of +0.057243, suggesting it holds a slight positive charge relative to its standard state. This positive value indicates that oxygen, in the context of this molecule, is slightly electron-deficient.
+- **Hydrogen (H)** atoms each have a partial charge of -0.028622, implying they are slightly electron-rich compared to their neutral state. This negative value reflects a small accumulation of electron density on the hydrogen atoms.
 
 
 
