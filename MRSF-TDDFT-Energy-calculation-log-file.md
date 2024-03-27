@@ -404,9 +404,9 @@ This part of the log file documents the use of the Davidson algorithm in calcula
 
 The log shows three iterations of the Davidson algorithm, with each iteration refining the energies (E) of the first three excited states of the system, measured in electron volts (eV), and their associated errors.
 
-- _Iteration #1_: Initial estimates of the energies for the three states are provided, with the largest error in the estimates reported as 1.588e−2. This step sets the baseline for subsequent refinements.
-- _Iteration #2_: The energy values are updated, and the errors are significantly reduced, showing the algorithm's effectiveness in quickly honing in on accurate values. The maximum error decreases dramatically to 3.743e-5.
-- Iteration #3: By the third iteration, the energies of the states have further converged to highly precise values, with the maximum error now below the convergence threshold (1e-6), indicating successful convergence of the calculations.
+- _Iteration # 1_: Initial estimates of the energies for the three states are provided, with the largest error in the estimates reported as 1.588e−2. This step sets the baseline for subsequent refinements.
+- _Iteration # 2_: The energy values are updated, and the errors are significantly reduced, showing the algorithm's effectiveness in quickly honing in on accurate values. The maximum error decreases dramatically to 3.743e-5.
+- Iteration # 3: By the third iteration, the energies of the states have further converged to highly precise values, with the maximum error now below the convergence threshold (1e-6), indicating successful convergence of the calculations.
 
 
 
@@ -443,6 +443,14 @@ This section of the log file provides detailed information on spin-adapted spin-
 344         ---  --------     ------    ------
 345          17 -0.998701         6  ->     7
 346
+```
+- **State #1, #2, and #3**: These entries detail the energies and properties of the first three excited states resulting from spin-flip transitions. Each state's energy is provided in electron volts (eV), and the expectation value of the squared spin operator, <S^2>, is given, indicating the spin purity of the state. In this case, all states have <S^2> = 0.0000, suggesting they are pure singlet states.
+- **DRF (Dominant Response Functions), Coefficients, OCC (Occupied), and VIR (Virtual)**: This part lists the most significant contributions to each excited state in terms of single-electron transitions between occupied (OCC) and virtual (VIR) molecular orbitals. The coefficients indicate the magnitude and sign of each contribution. For example, for State #1, a significant transition is observed from orbital 6 to orbital 5 with a coefficient of 0.992805, denoting a major contributor to this excitation.
+
+
+
+The next section of the log file is **Summary table** which contains the iformation response theo 
+```
 347      Summary table
 348
 349  State      Energy       Excitation   Excitation(eV)  <S^2>      Transition dipole moment, A.U.   Oscillator
@@ -456,8 +464,20 @@ This section of the log file provides detailed information on spin-adapted spin-
 357    Total CPU time in seconds =       50.6      wall time in seconds =       0.7
 
 ```
-- **State #1, #2, and #3**: These entries detail the energies and properties of the first three excited states resulting from spin-flip transitions. Each state's energy is provided in electron volts (eV), and the expectation value of the squared spin operator, <S^2>, is given, indicating the spin purity of the state. In this case, all states have <S^2> = 0.0000, suggesting they are pure singlet states.
-- **DRF (Dominant Response Functions), Coefficients, OCC (Occupied), and VIR (Virtual)**: This part lists the most significant contributions to each excited state in terms of single-electron transitions between occupied (OCC) and virtual (VIR) molecular orbitals. The coefficients indicate the magnitude and sign of each contribution. For example, for State #1, a significant transition is observed from orbital 6 to orbital 5 with a coefficient of 0.992805, denoting a major contributor to this excitation.
+- **State 0** is identified as the ROHF/UHF (Restricted Open-Shell Hartree-Fock/Unrestricted Hartree-Fock) reference state, with an energy of -76.0774351214 Hartrees. This is our reference state. 
+- **State 1** shows an excitation energy of -7.714758 eV relative to the ground state (This is our S0 state), indicating a lower energy state than the reference, with a <S^2> value of 0.000, suggesting it maintains a singlet character. Its transition dipole moment in all directions (X, Y, Z) is 0.0000 A.U., and it has an oscillator strength of 0.0000, indicating it may not be optically active.
+- **State 2** (S1 state) has an excitation energy of 1.232645 eV with a relative energy difference from the ground state of 8.947403 eV. The transition dipole moments are -0.1790 A.U. in the X and Y directions and -0.0000 A.U. in the Z direction, with an absolute magnitude of 0.2532 A.U. Its oscillator strength of 0.0140 suggests a weak but non-zero probability of transition from the ground state, indicating potential optical activity.
+- **State 3** (S2 state) is excited to 2.818164 eV above the reference state, with a total relative excitation energy of 10.532922 eV. Similar to State 1, its transition dipole moments are 0.0000 in all directions, and it has an oscillator strength of 0.0000, suggesting no optical activity.
+
+
+
+
+
+
+
+
+
+
 
 
 
