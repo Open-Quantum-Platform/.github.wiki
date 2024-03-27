@@ -343,7 +343,7 @@ The next section of the log file is **Energy components**, Please notice this se
 - **Nuclear Repulsion Energy = 9.2886933083 Hartrees**: This energy component is the electrostatic potential energy due to repulsions between the positively charged nuclei in the molecule. It's independent of the electronic state and depends only on the positions of the nuclei.
 - **TOTAL Energy = -76.0774351214 Hartrees**: The sum of the one-electron, two-electron, and nuclear repulsion energies, representing the total energy of the molecular system. 
 - **Potential and Kinetic Energy Components**: Additional details provide insights into the distribution of potential and kinetic energies within the system, including electron-electron, nucleus-electron, and nucleus-nucleus potential energies. The total potential energy sums to -152.3032983221 Hartrees, while the total kinetic energy of the electrons is reported as 76.2258632007 Hartrees.
-- Virial Ratio (V/T) = 1.9980527859: The virial theorem relates the average total kinetic energy (T) of a system to its total potential energy (V), with the ratio providing insights into the system's dynamical properties. A ratio close to 2 indicates that the system is in a stable quantum mechanical state under the influence of Coulomb forces.
+- **Virial Ratio (V/T) = 1.9980527859**: The virial theorem relates the average total kinetic energy (T) of a system to its total potential energy (V), with the ratio providing insights into the system's dynamical properties. A ratio close to 2 indicates that the system is in a stable quantum mechanical state under the influence of Coulomb forces.
 
 
 This segment of the log file introduces the setup and execution of Time-Dependent Density Functional Theory (TDDFT) steps.
@@ -570,7 +570,7 @@ _Orbital Entries:_
 - The fourth column (L) specifies the type of orbital (S for s-orbital, X, Y, Z for p-orbitals, XX, YY, ZZ for d-orbitals, etc.).
 - The fifth column (Population) provides the Mulliken population or the estimated number of electrons in each orbital.
 <details><summary>Interpretation</summary>
-- **Oxygen Atom**: The Mulliken populations for the oxygen atom's orbitals vary, with the 1s orbital (entries 1-3) showing a significant population, indicative of its core electrons. The p-orbitals (entries 4-9) and d-orbitals (entries 10-15) have lower populations, reflecting the valence electron distribution and hybridization state of oxygen in the molecule.
+- Oxygen Atom: The Mulliken populations for the oxygen atom's orbitals vary, with the 1s orbital (entries 1-3) showing a significant population, indicative of its core electrons. The p-orbitals (entries 4-9) and d-orbitals (entries 10-15) have lower populations, reflecting the valence electron distribution and hybridization state of oxygen in the molecule.
 - **Hydrogen Atoms**: The populations for the 1s orbitals of the hydrogen atoms (entries 16-19) are less than 1, suggesting partial sharing of these electrons with oxygen, consistent with covalent bonding in water.
 
 </details>
