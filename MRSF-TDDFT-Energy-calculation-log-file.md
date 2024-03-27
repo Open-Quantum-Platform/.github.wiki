@@ -142,8 +142,7 @@ After OQP read all of the sections in your input file, it will start the SCF pro
 125 [2] Defined through Gaussian implementation;
 ```
 
-The next part is this
-
+In the next part OQP will set up the given functional:
 
 ```
 127 The global hybrid part:                  5.00000000E-01
@@ -177,9 +176,171 @@ _**Gaussian Primitive Exponents**_
 - _Radial normalization = 1.000000_ for both smallest and largest exponents ensures that the functions are properly normalized for accurate calculations.
 
 
+```
+
+138    Direct SCF iterations begin...
+139    ===============================================================================================
+140      Iteration       Energy              DeltaE              Skip        Error          Conv
+141    ===============================================================================================
+142         1        -75.5246623667       -75.5246623667               0   0.71504778      SD
+143         2        -76.0720337296        -0.5473713629               0   0.07265210      C-DIIS
+144         3        -76.0771389941        -0.0051052645               0   0.01868587      C-DIIS
+145         4        -76.0773577720        -0.0002187779               0   0.00961078      C-DIIS
+146         5        -76.0774338910        -0.0000761190               0   0.00102724      C-DIIS
+147         6        -76.0774351060        -0.0000012150               0   0.00014020      C-DIIS
+148         7        -76.0774351212        -0.0000000153               0   0.00000853      C-DIIS
+149         8        -76.0774351214        -0.0000000002               0   0.00000053      C-DIIS
+150    ----------------------------------------------------------------
+151           SCF convergence achieved ....
+152
+153  Final ROHF energy is      -76.0774351214 after   8 iterations
+154
+155
+156  DFT: XC energy              =        -4.7785703259
+157  DFT: total electron density =        10.0000405899
+158  DFT: number of electrons    =        10
+159
+
+```
+In this portion you can see all iteration in SCF procedure, starting from the initial guess of the electron density, moving through successive refinements.
+In the last column, **Conv** located which means the convergence method employed, with "SD" standing for steepest descent in the first iteration and "C-DIIS" denoting the Conjugate-Direction Direct Inversion in the Iterative Subspace method used in subsequent iterations to accelerate convergence.
+
+The log file demonstrates  the SCF process converging to a final Restricted Open-Shell Hartree-Fock (ROHF) energy of -76.0774351214 Hartrees after 8 iterations, which indicates efficient convergence to a stable electronic structure.
+
+```
+161           ===============================
+162           Molecular Orbitals and Energies
+163           ===============================
+164
+165    -------------- Alpha Orbitals -------------
+166
+167                           1                2                3                4                5
+168                   -19.8714502618    -1.2828277384    -0.7345645566    -0.6116633038    -0.3978704556
+169     1  O  1  S     -0.9935640348    -0.2143498030    -0.0000000000    -0.0670599080     0.0000000000
+170     2  O  1  S     -0.0241337111     0.5118822273     0.0000000000     0.1523508053     0.0000000000
+171     3  O  1  S     -0.0078530668     0.4090814275    -0.0000000000     0.2684598925    -0.0000000000
+172     4  O  1  X      0.0000000000     0.0000000000    -0.4049851169     0.0000000000    -0.5037391549
+173     5  O  1  Y      0.0000000000    -0.0000000000     0.4049851169    -0.0000000000    -0.5037391549
+174     6  O  1  Z      0.0005672855    -0.1046688476     0.0000000000     0.6185575504     0.0000000000
+175     7  O  1  X      0.0000000000    -0.0000000000    -0.2168488816    -0.0000000000    -0.3038456887
+176     8  O  1  Y     -0.0000000000     0.0000000000     0.2168488816     0.0000000000    -0.3038456887
+177     9  O  1  Z      0.0000063379    -0.0384589565     0.0000000000     0.3779120969     0.0000000000
+178    10  O  1 XX      0.0064364634     0.0137490170     0.0000000000     0.0044948753     0.0000000000
+179    11  O  1 YY      0.0064364634     0.0137490170    -0.0000000000     0.0044948753     0.0000000000
+180    12  O  1 ZZ      0.0063101032     0.0178214626    -0.0000000000    -0.0380910372     0.0000000000
+181    13  O  1 XY      0.0000736824    -0.0150304631    -0.0000000000     0.0054556305     0.0000000000
+182    14  O  1 XZ     -0.0000000000     0.0000000000     0.0303578651     0.0000000000     0.0200045485
+183    15  O  1 YZ      0.0000000000     0.0000000000    -0.0303578651    -0.0000000000     0.0200045485
+184    16  H  2  S     -0.0003707529     0.1242508893     0.2091458235    -0.1269584314     0.0000000000
+185    17  H  2  S      0.0006266880     0.0042916930     0.0629976771    -0.0492357228     0.0000000000
+186    18  H  3  S     -0.0003707529     0.1242508893    -0.2091458235    -0.1269584314    -0.0000000000
+187    19  H  3  S      0.0006266880     0.0042916930    -0.0629976771    -0.0492357228    -0.0000000000
+188
+189                           6                7                8                9               10
+190                     0.0083874571     0.1541069425     0.8006793543     0.8414713141     0.8537231289
+191     1  O  1  S     -0.1029907943    -0.0000000000    -0.0000000000    -0.0186340579    -0.0000000000
+192     2  O  1  S      0.1906259841    -0.0000000000    -0.0000000000    -0.5740948076     0.0000000000
+193     3  O  1  S      1.1789875323     0.0000000000     0.0000000000     1.0545620554    -0.0000000000
+194     4  O  1  X     -0.0000000000     0.2738842308     0.0553669892    -0.0000000000    -0.6436234885
+195     5  O  1  Y      0.0000000000    -0.2738842308    -0.0553669892     0.0000000000    -0.6436234885
+196     6  O  1  Z     -0.2582971515     0.0000000000    -0.0000000000    -0.8497072611     0.0000000000
+197     7  O  1  X     -0.0000000000     0.5048825961     0.4253215528     0.0000000000     0.7584784230
+198     8  O  1  Y      0.0000000000    -0.5048825961    -0.4253215528     0.0000000000     0.7584784230
+199     9  O  1  Z     -0.3996807281    -0.0000000000     0.0000000000     0.8883156083    -0.0000000000
+200    10  O  1 XX     -0.0366513706    -0.0000000000    -0.0000000000    -0.2011959477     0.0000000000
+201    11  O  1 YY     -0.0366513706    -0.0000000000    -0.0000000000    -0.2011959477     0.0000000000
+202    12  O  1 ZZ     -0.0233509846    -0.0000000000    -0.0000000000    -0.2209316956     0.0000000000
+203    13  O  1 XY      0.0071834849    -0.0000000000     0.0000000000     0.0382934313    -0.0000000000
+204    14  O  1 XZ     -0.0000000000    -0.0027778769     0.1598505339    -0.0000000000    -0.0108873705
+205    15  O  1 YZ      0.0000000000     0.0027778769    -0.1598505339     0.0000000000    -0.0108873705
+206    16  H  2  S     -0.1275908455     0.1207176158     0.8222665170    -0.0929535765     0.0000000000
+207    17  H  2  S     -0.9405310557     1.2994242549    -0.5240494184     0.0495265752    -0.0000000000
+208    18  H  3  S     -0.1275908455    -0.1207176158    -0.8222665170    -0.0929535765    -0.0000000000
+209    19  H  3  S     -0.9405310557    -1.2994242549     0.5240494184     0.0495265752     0.0000000000
+210
+211                          11               12               13               14               15
+212                     0.9103753817     1.0650992556     1.1773111704     1.6888444348     1.6941919033
+213     1  O  1  S      0.0303840680     0.0000000000     0.0830277780     0.0000000000    -0.0038836978
+214     2  O  1  S     -0.6005286944     0.0000000000     1.4640401261     0.0000000000    -0.0674922437
+215     3  O  1  S      0.9667174978    -0.0000000000    -3.6715354161    -0.0000000000     0.1797216142
+216     4  O  1  X     -0.0000000000     0.6967058828    -0.0000000000    -0.0000000000     0.0000000000
+217     5  O  1  Y      0.0000000000    -0.6967058828     0.0000000000     0.0000000000     0.0000000000
+218     6  O  1  Z      0.1687233463    -0.0000000000    -0.4046321261    -0.0000000000     0.0045967349
+219     7  O  1  X      0.0000000000    -1.1558739414     0.0000000000    -0.0000000000     0.0000000000
+220     8  O  1  Y     -0.0000000000     1.1558739414    -0.0000000000    -0.0000000000    -0.0000000000
+221     9  O  1  Z      0.2261532857     0.0000000000     1.1062450596     0.0000000000    -0.1097638449
+222    10  O  1 XX     -0.1294197274     0.0000000000     0.4407297763     0.8660254038     0.4856211076
+223    11  O  1 YY     -0.1294197274     0.0000000000     0.4407297763    -0.8660254038     0.4856211076
+224    12  O  1 ZZ     -0.1560766725     0.0000000000     0.3902217213     0.0000000000    -1.0030878467
+225    13  O  1 XY     -0.2313178289    -0.0000000000    -0.2389871007     0.0000000000    -0.0946302936
+226    14  O  1 XZ      0.0000000000     0.0135257750     0.0000000000    -0.0000000000    -0.0000000000
+227    15  O  1 YZ     -0.0000000000    -0.0135257750    -0.0000000000    -0.0000000000     0.0000000000
+228    16  H  2  S      0.8310636919     0.0945570296     0.3002156904     0.0000000000    -0.0671946126
+229    17  H  2  S     -0.6732014045    -1.0452388253     0.8503588997     0.0000000000    -0.0298090510
+230    18  H  3  S      0.8310636919    -0.0945570296     0.3002156904     0.0000000000    -0.0671946126
+231    19  H  3  S     -0.6732014045     1.0452388253     0.8503588997     0.0000000000    -0.0298090510
+232
+233                          16               17               18               19
+234                     1.7258549631     2.2901604403     2.6205849317     3.5650833583
+235     1  O  1  S     -0.0000000000    -0.0645575391    -0.0000000000    -0.4688125339
+236     2  O  1  S     -0.0000000000    -0.5122494716    -0.0000000000     0.2649365007
+237     3  O  1  S      0.0000000000     1.7076521135     0.0000000000     3.7551015718
+238     4  O  1  X      0.0043434749     0.0000000000     0.0052604023     0.0000000000
+239     5  O  1  Y      0.0043434749    -0.0000000000    -0.0052604023    -0.0000000000
+240     6  O  1  Z      0.0000000000     0.0432254270     0.0000000000     0.1195588158
+241     7  O  1  X      0.0202848763     0.0000000000    -0.6507637016    -0.0000000000
+242     8  O  1  Y      0.0202848763    -0.0000000000     0.6507637016     0.0000000000
+243     9  O  1  Z     -0.0000000000    -0.7837676709    -0.0000000000    -0.3230954766
+244    10  O  1 XX      0.0000000000    -0.1906681056    -0.0000000000    -1.5618580470
+245    11  O  1 YY     -0.0000000000    -0.1906681056    -0.0000000000    -1.5618580470
+246    12  O  1 ZZ      0.0000000000    -0.0069390980    -0.0000000000    -1.5688839929
+247    13  O  1 XY      0.0000000000    -1.0907621136    -0.0000000000    -0.0086502363
+248    14  O  1 XZ      0.7067398978    -0.0000000000     0.9133438224     0.0000000000
+249    15  O  1 YZ      0.7067398978     0.0000000000    -0.9133438224    -0.0000000000
+250    16  H  2  S      0.0000000000    -0.8842955309    -0.9913481425     0.1427923891
+251    17  H  2  S     -0.0000000000    -0.1669599215     0.0288478688    -0.5793130453
+252    18  H  3  S      0.0000000000    -0.8842955309     0.9913481425     0.1427923891
+253    19  H  3  S     -0.0000000000    -0.1669599215    -0.0288478688    -0.5793130453
+```
+This portion of log file demonstrates the _Molecular Orbitals_ and their _Energies_.  
+In the calculation we used ROHF method, which is a hybrid approach that allows for both closed and open-shell systems. It maintains paired electrons in the same spatial orbitals (like RHF) while allowing unpaired electrons to have different spatial wavefunctions for α and β spins. 
+
+- **Molecular Orbitals and Energies**: The list begins with the energy levels of the first five molecular orbitals (denoted by numbers 1 through 5). These energy values are given in atomic units (Hartrees), with the more negative values indicating lower energy (more stable) orbitals. For example, the first orbital has a significantly lower energy (-19.8714502618 Hartrees) compared to the others, suggesting it is the most stable and likely represents a core orbital associated with the oxygen atom in the system.
+- **Contribution of Atomic Orbitals**: Following the orbital energies, the table breaks down the composition of each molecular orbital in terms of atomic orbitals from the constituent atoms, labeled with their atomic number, type of orbital (S, P, etc.), and their respective contributions to each MO. For instance, "1 O 1 S" denotes the contribution of the 1s orbital of the first (oxygen) atom to the molecular orbitals. The coefficients (e.g., -0.9935640348 for the first MO) indicate the weight of each atomic orbital in the composition of the MO. A zero coefficient means that the atomic orbital does not contribute to the molecular orbital.
+- **Symmetry and Contributions**: The presence of zeroes for certain orbitals at specific MOs hints at symmetry considerations within the molecule that affect orbital overlap and contributions. For example, orbitals labeled "X", "Y", and "Z" show the directional properties of p orbitals and their contributions to MOs, which are crucial for understanding the spatial distribution and chemical bonding characteristics of electrons in the molecule.
 
 
+The next section of the log file is **Energy components**, Please notice this section does not contain gradient and response calculation information. 
+```
+255           =================
+256           Energy components
+257           =================
+258
+259          Wavefunction normalization =       1.0000000000
+260
+261                 One electron energy =    -121.5660379888
+262                 Two electron energy =      36.1999095591
+263            Nuclear repulsion energy =       9.2886933083
+264                                       ------------------
+265                        TOTAL energy =     -76.0774351214
+266
+267  Electron-electron potential energy =      36.1999095591
+268   Nucleus-electron potential energy =    -197.7919011895
+269    Nucleus-nucleus potential energy =       9.2886933083
+270                                       ------------------
+271              TOTAL potential energy =    -152.3032983221
+272                TOTAL kinetic energy =      76.2258632007
+273                  Virial ratio (V/T) =       1.9980527859
+274
+275    Step  CPU time in seconds =       34.9      wall time in seconds =       0.5
+276    Total CPU time in seconds =       36.6      wall time in seconds =       0.5
+277
 
+```
+- **Wavefunction Normalization = 1.0000000000**: This indicates that the calculated wavefunction is correctly normalized. Normalization ensures that the total probability density of finding electrons within the molecular system sums up to one, a fundamental requirement for valid quantum mechanical solutions.
+- **One Electron Energy = -121.5660379888 Hartrees**: This component represents the sum of the energies associated with each electron moving in the average field created by all other electrons and nuclei. It includes the kinetic energy of the electrons and their potential energy due to interactions with nuclei.
+- **Two Electron Energy = 36.1999095591 Hartrees:** This term accounts for the repulsion energy between pairs of electrons due to their charge interactions. It highlights electron-electron correlation effects not captured by the one-electron energy.
+- **Nuclear Repulsion Energy = 9.2886933083 Hartrees**: This energy component is the electrostatic potential energy due to repulsions between the positively charged nuclei in the molecule. It's independent of the electronic state and depends only on the positions of the nuclei.
 
 
 
