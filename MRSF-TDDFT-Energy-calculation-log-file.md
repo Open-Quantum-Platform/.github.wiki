@@ -341,6 +341,124 @@ The next section of the log file is **Energy components**, Please notice this se
 - **One Electron Energy = -121.5660379888 Hartrees**: This component represents the sum of the energies associated with each electron moving in the average field created by all other electrons and nuclei. It includes the kinetic energy of the electrons and their potential energy due to interactions with nuclei.
 - **Two Electron Energy = 36.1999095591 Hartrees:** This term accounts for the repulsion energy between pairs of electrons due to their charge interactions. It highlights electron-electron correlation effects not captured by the one-electron energy.
 - **Nuclear Repulsion Energy = 9.2886933083 Hartrees**: This energy component is the electrostatic potential energy due to repulsions between the positively charged nuclei in the molecule. It's independent of the electronic state and depends only on the positions of the nuclei.
+- **TOTAL Energy = -76.0774351214 Hartrees**: The sum of the one-electron, two-electron, and nuclear repulsion energies, representing the total energy of the molecular system. 
+- **Potential and Kinetic Energy Components**: Additional details provide insights into the distribution of potential and kinetic energies within the system, including electron-electron, nucleus-electron, and nucleus-nucleus potential energies. The total potential energy sums to -152.3032983221 Hartrees, while the total kinetic energy of the electrons is reported as 76.2258632007 Hartrees.
+- Virial Ratio (V/T) = 1.9980527859: The virial theorem relates the average total kinetic energy (T) of a system to its total potential energy (V), with the ratio providing insights into the system's dynamical properties. A ratio close to 2 indicates that the system is in a stable quantum mechanical state under the influence of Coulomb forces.
+
+
+This segment of the log file introduces the setup and execution of Time-Dependent Density Functional Theory (TDDFT) steps.
+```
+278    ==============================================
+279    PyOQP: TDDFT steps
+280    ==============================================
+281
+282    PyOQP method:                       tdhf
+283    PyOQP functional:                   bhhlyp
+284    PyOQP td type:                      mrsf
+285    PyOQP td maxit:                     50
+286    PyOQP td multiplicity:              1
+287    PyOQP td convergence:               1e-06
+288    PyOQP td number of states:          3
+289    PyOQP td z-vector of convergence:   1e-06
+290    PyOQP td dimension of Davidson:     50
+291
+292
+293                     ++++++++++++++++++++++++++++++++++++++++
+294                        MODULE: MRSF_TDHF_Energy
+295                        Computing Energy of MRSF-TDDFT
+296                     ++++++++++++++++++++++++++++++++++++++++
+```
+
+
+
+This part of the log file documents the use of the Davidson algorithm in calculating the energies of singlet response states as part of a Time-Dependent Density Functional Theory (TDDFT) calculation. The Davidson algorithm is a numerical method designed to find a few of the lowest eigenvalues (and corresponding eigenvectors) of large matrices.
+```
+298   ==============================================
+299   Davidson algorithm for SINGLET response states
+300   ==============================================
+301
+302     Davidson iteration #   1
+303     State    1   E =   -7.371697 eV    err. =  0.015876
+304     State    2   E =    1.330138 eV    err. =  0.005446
+305     State    3   E =    2.883993 eV    err. =  0.002930
+306           Max error =  1.588E-02 / 1.000E-06
+307
+308     Davidson iteration #   2
+309     State    1   E =   -7.714415 eV    err. =  0.000022
+310     State    2   E =    1.233681 eV    err. =  0.000037
+311     State    3   E =    2.818417 eV    err. =  0.000015
+312           Max error =  3.743E-05 / 1.000E-06
+313
+314     Davidson iteration #   3
+315     State    1   E =   -7.714759 eV    err. =  0.000000
+316     State    2   E =    1.232645 eV    err. =  0.000001
+317     State    3   E =    2.818164 eV    err. =  0.000000
+318           Max error =  9.441E-07 / 1.000E-06
+319
+320   MRSF-TD-DFT energies converged in    3 iterations
+321
+
+```
+
+**Davidson Iterations**
+
+The log shows three iterations of the Davidson algorithm, with each iteration refining the energies (E) of the first three excited states of the system, measured in electron volts (eV), and their associated errors.
+
+- _Iteration #1_: Initial estimates of the energies for the three states are provided, with the largest error in the estimates reported as 1.588e−2. This step sets the baseline for subsequent refinements.
+- _Iteration #2_: The energy values are updated, and the errors are significantly reduced, showing the algorithm's effectiveness in quickly honing in on accurate values. The maximum error decreases dramatically to 3.743e-5.
+- Iteration #3: By the third iteration, the energies of the states have further converged to highly precise values, with the maximum error now below the convergence threshold (1e-6), indicating successful convergence of the calculations.
+
+
+
+The energies of the excited states after convergence are as follows:
+- [ ] **State 1: -7.714759 eV**
+- [ ] **State 2: 1.232645 eV**
+- [ ] **State 3: 2.818164 eV**
+
+
+
+This section of the log file provides detailed information on spin-adapted spin-flip excitations.
+```
+323   ===================================
+324   Spin-adapted spin-flip excitations
+325   ===================================
+326
+327  State #   1  Energy =   -7.714758 eV
+328                <S^2> =    0.0000
+329         DRF    Coeff        OCC       VIR
+330         ---  --------     ------    ------
+331           4 -0.063155         4  ->     5
+332           6  0.992805         6  ->     5
+333          35 -0.098780         6  ->    10
+334
+335  State #   2  Energy =    1.232645 eV
+336                <S^2> =    0.0000
+337         DRF    Coeff        OCC       VIR
+338         ---  --------     ------    ------
+339           5 -0.998471         5  ->     5
+340
+341  State #   3  Energy =    2.818164 eV
+342                <S^2> =    0.0000
+343         DRF    Coeff        OCC       VIR
+344         ---  --------     ------    ------
+345          17 -0.998701         6  ->     7
+346
+347      Summary table
+348
+349  State      Energy       Excitation   Excitation(eV)  <S^2>      Transition dipole moment, A.U.   Oscillator
+350            Hartree           eV          rel. GS                  X        Y        Z      Abs.    strength
+351    1    -76.3609472818    -7.714758     0.000000      0.000    0.0000   0.0000   0.0000   0.0000    0.0000
+352    0    -76.0774351214     0.000000     7.714758        (ROHF/UHF Reference state)
+353    2    -76.0321362505     1.232645     8.947403      0.000   -0.1790  -0.1790  -0.0000   0.2532    0.0140
+354    3    -75.9738695106     2.818164    10.532922      0.000    0.0000   0.0000   0.0000   0.0000    0.0000
+355
+356    Step  CPU time in seconds =       14.0      wall time in seconds =       0.2
+357    Total CPU time in seconds =       50.6      wall time in seconds =       0.7
+
+```
+- **State #1, #2, and #3**: These entries detail the energies and properties of the first three excited states resulting from spin-flip transitions. Each state's energy is provided in electron volts (eV), and the expectation value of the squared spin operator, <S^2>, is given, indicating the spin purity of the state. In this case, all states have <S^2> = 0.0000, suggesting they are pure singlet states.
+- **DRF (Dominant Response Functions), Coefficients, OCC (Occupied), and VIR (Virtual)**: This part lists the most significant contributions to each excited state in terms of single-electron transitions between occupied (OCC) and virtual (VIR) molecular orbitals. The coefficients indicate the magnitude and sign of each contribution. For example, for State #1, a significant transition is observed from orbital 6 to orbital 5 with a coefficient of 0.992805, denoting a major contributor to this excitation.
+
 
 
 
