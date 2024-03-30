@@ -2,7 +2,7 @@ This page contains the developer guides, which serve as a comprehensive resource
 
 ## Contents
 
-- [Code Examples](howtos)
+- [Code Examples](Code Examples)
 - [Structure of OQP](Structure%20of%20OQP)
 - [The Modules of OQP](/open-quantum-package/modules/-/wikis/The%20Modules%20of%20OQP)
 - [Tagarray](Tagarray)
