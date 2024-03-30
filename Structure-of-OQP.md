@@ -1,4 +1,4 @@
-Open Quantum Platform (aka Oqua) is composed of three layers as shown below. Nearly every computer language can be interfaced through C. Important units of quantum calculations such as SCF (Self-Consistent Field) process have been modulized. A list of modules is provided in [modules of OQP](modules of OQP).
+Open Quantum Platform (aka Oqua) is composed of three layers as shown below. Nearly every computer language can be interfaced through C. Important units of quantum calculations such as SCF (Self-Consistent Field) process have been modulized. A list of modules of OQP is provided in [modules of OQP](modules%20of%20OQP). The modules are mostly written in the modern format of Fortran, which comes with its own C API. 
 
 ![interoperability](uploads/be395ea66c02ba8ebccccc30dea8beee/interoperability.png)
 
@@ -12,7 +12,7 @@ Open Quantum Platform (aka Oqua) is composed of three layers as shown below. Nea
 
 - [**Modules**](Modules%20of%20OQP) that can be interfaced/accessed from Python or external programs
 
-### Oqua Python Wrapper Layer ([pyOQP](Input File System with pyOQP))
+### Oqua Python Wrapper Layer ([pyOQP](Input%20File%20System%20with%20pyOQP))
 
 - Accessing the [**Modules**](Modules%20of%20OQP) of OQP C API Layer
 - Layer for easy interfacing with external programs
