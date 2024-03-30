@@ -35,5 +35,9 @@ typedef struct oqp_handle_t {
 } oqp_handle_t;
 ```
 
+Most of the data are small, which can be defined as static memory. However, various important intermediate quantities such as Fock matrix need to be dynamically allocated. In addition, the allocated data should be transparently accessible from any layers of OQP bidirectionally. The allocated data in Python should be accessible from Fortran. And vice versa. 
+
+To achieve this goal, a separate tool, **tagarray** has been created.
+
 
 [Going back to Developer Documentation](Developer's Documentation)
