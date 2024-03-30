@@ -17,3 +17,20 @@ Quantum Quantum Platform (aka Oqua) has a single derived data type (information)
     procedure, pass :: set_atoms_atm => info_set_atoms_atm
   end type information
 ```
+
+Some components of the derived type **information** are passed to C API as
+
+```
+typedef struct oqp_handle_t {
+    void *inf;
+    xyz_t * xyz;
+    double *qn;
+    double *mass;
+    xyz_t * grad;
+    struct molecule *mol_prop;
+    struct energy_results *mol_energy;
+    struct dft_parameters *dft;
+    struct tddft_parameters *tddft;
+    struct control_parameters *control;
+} oqp_handle_t;
+```
