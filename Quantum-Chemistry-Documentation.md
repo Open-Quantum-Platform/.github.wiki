@@ -2,19 +2,14 @@
 
 In the following sections, you will discover a diverse range of calculations spanning various theories. For each OQP input file keyword, we provide detailed explanations, offering an insightful exploration into the scientific principles underlying each theory, basis-set, and functional. At the end of each tutorial, you can find the log file for given input with a comprehensive explanation. 
 
-[MRSF-TDDFT Examples](MRSF-TDDFT Examples)
+## Contents
 
-[SF-TDDFT Examples](SF-TDDFT Examples)
-
-[TDDFT Examples](TDDFT Examples)
-
-[DFT Examples](DFT Examples)
-
-[Hessian Examples](Hessian Examples)
-
-[Optimization Examples](Optimization Examples)
-
-[TDHF Examples](TDHF Examples)
-
+- [MRSF-TDDFT Examples](MRSF-TDDFT Examples)
+- [SF-TDDFT Examples](SF-TDDFT Examples)
+- [TDDFT Examples](TDDFT Examples)
+- [DFT Examples](DFT Examples)
+- [Hessian Examples](Hessian Examples)
+- [Optimization Examples](Optimization Examples)
+- [TDHF Examples](TDHF Examples)
 
 [Going back to Main](Home)
