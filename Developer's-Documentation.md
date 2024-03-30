@@ -6,7 +6,7 @@ One of the main philosophies behind OQP is to maximize "interoperability" as ill
 ## Contents
 
 - [Structure of OQP](Structure%20of%20OQP)
-- [Modules of OQP](0Modules%20of%20OQP)
+- [Modules of OQP](Modules%20of%20OQP)
 - [Tagarray](Tagarray)
 - [cmake options](cmake options)
 - [Code Examples](Code Examples)
