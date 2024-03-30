@@ -1,6 +1,6 @@
 Open Quantum Platform (aka Oqua) is composed of three layers as shown below.
 
-![oqp_3layers](uploads/c3aba66fd5c0127a20c2ce3f0917b5aa/oqp_3layers.png)
+![interoperability](uploads/fe2a859c3055d72b2f7681c8b5a5f6b8/interoperability.png)
 
 ### Oqua Base Layer
 
