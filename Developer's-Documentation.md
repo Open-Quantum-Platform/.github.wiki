@@ -8,6 +8,7 @@ One of the main philosophies behind OQP is to maximize "interoperability" as ill
 - [Structure of OQP](Structure%20of%20OQP)
 - [The Modules of OQP](/open-quantum-package/modules/-/wikis/The%20Modules%20of%20OQP)
 - [Tagarray](Tagarray)
+- [cmake options](cmake options)
 - [Code Examples](Code Examples)
 - [Directory Structure of OQP](Directory Structure%20of%20OQP)
 - [C API Structure](C%20API%20Structure)
