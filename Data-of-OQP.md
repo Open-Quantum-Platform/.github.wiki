@@ -18,7 +18,7 @@ Quantum Quantum Platform (aka Oqua) has a single derived data type (information)
   end type information
 ```
 
-Some components of the derived type **information** are passed to C API as
+Some components of the derived type **information** are passed to C API by the name of **oqp_handle_t**, which is defined in include/oqp.h as 
 
 ```
 typedef struct oqp_handle_t {
