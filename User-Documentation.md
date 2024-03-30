@@ -1,6 +1,6 @@
 ## pyOQP
 
-pyOQP is the main wrapper of OQP being developed by Prof. Jingbai Li at Hoffmann Institute of Advanced Materials, Shenzhen, China. Based on the energy and gradient information of OQP, pyOQP is capable of the following tasks:
+pyOQP is the main wrapper of Open Quantum Platform (aka Oqua) being developed by Prof. Jingbai Li at Hoffmann Institute of Advanced Materials, Shenzhen, China. Based on the energy and gradient information of Oqua, pyOQP is capable of the following tasks:
 
 - Conducting geometry optimization for any electronic state.
 - Performing transition state searches for any electronic state.
