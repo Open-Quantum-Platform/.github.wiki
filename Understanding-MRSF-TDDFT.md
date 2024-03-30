@@ -18,7 +18,7 @@ Researchers and scientists should be aware of these limitations when applying LR
 
 Spin-Flip Time-Dependent Density Functional Theory (SF-TDDFT) offers an efficient solution to several drawbacks associated with the Linear-Response (LR)-TDDFT method. SF-TDDFT takes a different approach by considering an open-shell high-spin triplet state (e.g., Restricted Open-Shell Hartree-Fock or ROHF) as a reference, in contrast to the closed-shell reference used in LR-TDDFT.
 
-However, a limitation of the conventional formulation of SF-TDDFT is that it selects only one component with $M_S$ = +1 from the triplet reference (as shown in the figure below). This limitation results in significant "spin contamination" in the excited states. For example, in the case of the Be Atom example provided below, a state with `$\\braket{S^2}$` = 1.00 does not represent either a singlet or triplet state.
+However, a limitation of the conventional formulation of SF-TDDFT is that it selects only one component with $M_S$ = +1 from the triplet reference (as shown in the figure below). This limitation results in significant "spin contamination" in the excited states. For example, in the case of the Be Atom example provided below, a state with `$\\\\braket{S^2}$` = 1.00 does not represent either a singlet or triplet state.
 
 The primary source of this spin contamination stems from the exclusion of certain response configurations, denoted as the "red missing" responses (as shown in the red configurations below), leading to spin incompleteness. To address this issue, a fundamental solution is to include these "red missing" configurations in the response space of SF-TDDFT.
 
@@ -26,12 +26,11 @@ The primary source of this spin contamination stems from the exclusion of certai
 
 By incorporating these "red missing" configurations, SF-TDDFT aims to provide a more complete and accurate description of excited states, mitigating the spin contamination issue associated with the conventional approach.
 
-
 Yet another important but not much-appreciated source of spin contamination is from the **mismatched** contributions of **L** and **R** of **OO TYPE** (the blues). This is because they are coming from different orbitals' spin-flip transitions as shown below. The former and latter come from spin-flip of O1 and O2 orbitals, respectively. Sometimes, the **mismatched** contributions introduce a major spin contamination.
 
 ![figure](uploads/621d5b72df322b2584574b02bcd56fa1/oo_spin_contamination.png)
 
-## MRSF-TDDFT
+## [MRSF-TDDFT](https://doi.org/10.1021/acs.jpclett.3c02296)
 
 The **red missing** configurations can be added into response space by the $M_S$ = -1 component of ROHF. A _hypothetical_ single reference by combining $M_S$ = +1 and $M_S$ = -1 components of ROHF triplet can be constructed by a spinor-like transformation. See more [here](https://doi.org/10.1063/1.5044202). The resulting mixed-reference SF-TDDFT (MRSF-TDDFT) eliminates the spin contamination of SF-TDDFT, allowing automatic identification of the electronic states as singlets and triplets. It should be emphasized that MRSF-TDDFT produces not only **excited** but also **ground** electronic states. Therefore, open shell singlets such as diradicals, which cannot be studied by the Kohn-Sham DFT, can be naturally described by MRSF-TDDFT.
 
