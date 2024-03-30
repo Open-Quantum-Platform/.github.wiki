@@ -1,4 +1,4 @@
-General information for developers.
+This page contains the developer guides, which serve as a comprehensive resource aimed at assisting software developers in understanding and effectively utilizing OQP. The documentation encompasses detailed explanations, best practices, code samples, and reference material to streamline the development process.
 
 ### 1. [Code Examples](howtos)
 
