@@ -34,3 +34,6 @@ typedef struct oqp_handle_t {
     struct control_parameters *control;
 } oqp_handle_t;
 ```
+
+
+[Going back to Developer Documentation](Developer's Documentation)
