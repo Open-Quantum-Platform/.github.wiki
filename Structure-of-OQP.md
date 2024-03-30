@@ -1,15 +1,15 @@
-## OQP is composed of three layers as shown below.  
+Open Quantum Platform (aka Oqua) is composed of three layers as shown below.  
 ![oqp_3layers](uploads/c3aba66fd5c0127a20c2ce3f0917b5aa/oqp_3layers.png)
 
-### OQP Base Layer
+### Oqua Base Layer
 - Basic external libraries such as BLAS, LAPACK, nlOPT and libXC
 - Various fundamental routines such as two-electron integrals
 - Set of low-level primitives to build your own **modules**
 
-### OQP C API Layer
+### Oqua C API Layer
 - **Modules** that can be interfaced/accessed from Python or external programs
 
-### OQP Python Wrapper Layer
+### Oqua Python Wrapper Layer
 - Accessing the **Modules** of OQP C API Layer
 - Layer for easy interfacing with external programs
 
