@@ -1,6 +1,6 @@
 General information for developers.
 
-### 1. [Quick Howtos !](howtos)
+### 1. [Code Examples](howtos)
 
 ### 2. [Structure of OQP](Structure%20of%20OQP)
 
