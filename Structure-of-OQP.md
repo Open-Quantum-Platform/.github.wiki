@@ -12,7 +12,7 @@ Open Quantum Platform (aka Oqua) is composed of three layers as shown below.
 
 - **Modules** that can be interfaced/accessed from Python or external programs
 
-### Oqua Python Wrapper Layer
+### Oqua Python Wrapper Layer ([pyOQP](Input File System with pyOQP))
 
 - Accessing the **Modules** of OQP C API Layer
 - Layer for easy interfacing with external programs
