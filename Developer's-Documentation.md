@@ -1,4 +1,7 @@
-This page contains the developer guides, which serve as a comprehensive resource aimed at assisting software developers in understanding and effectively utilizing OQP. The documentation encompasses detailed explanations, best practices, code samples, and reference material to streamline the development process.
+This page contains the developer guides, which serve as a comprehensive resource aimed at assisting software developers in understanding and effectively utilizing the Open Quantum Platform (aka Oqua). The documentation encompasses detailed explanations, best practices, code samples, and reference material to streamline the development process.
+
+One of the main philosophies behind OQP is to maximize "interoperability" as illustrated by  
+![oqp_structure](uploads/a14951ad34ee5200837499c531525e3b/oqp_structure.png)
 
 ## Contents
 
