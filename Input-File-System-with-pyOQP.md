@@ -37,6 +37,7 @@ pyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
 [tdhf]
  type='rpa'
  maxit=50
+ maxdiis=7
  multiplicity=1
  conv=1.0e-6
  nstate=1
@@ -191,6 +192,11 @@ scf section handle the time-independent calculations
 
   ```
   30 (default)
+  ```
+- maxdiis // set the maximum number of dimensions of DIIS Converger
+
+  ```
+  7 (default)
   ```
 - multiplicity // set the multiplicity of the reference state
 
