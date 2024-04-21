@@ -26,6 +26,9 @@ pyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
  init_scf=no
  init_it=0
  save_molden=True
+ maxdiis=7
+ diis_reset_mod=10
+ diis_reset_conv=0.005
 
 [dftgrid]
  rad_type=mhl
@@ -197,6 +200,16 @@ scf section handle the time-independent calculations
 
   ```
   7 (default)
+  ```
+- diis_reset_mod // the number of every diis_reset_mod iteration before checking DIIS reset
+
+  ```
+  10 (default)
+  ```
+- diis_reset_conv // the threshold for DIIS reset
+
+  ```
+  0.005 (default)
   ```
 - multiplicity // set the multiplicity of the reference state
 
