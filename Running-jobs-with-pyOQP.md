@@ -4,7 +4,7 @@ pyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
 
 1. run oqp with command
 
-      oqp_runner input
+      oqua input
 
 2. run oqp with Python script
 
