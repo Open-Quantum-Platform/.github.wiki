@@ -59,7 +59,7 @@ bash pyoqp/patch.sh
 **Test**
 
         cd examples
-        oqp_test
+        oqua_test
         cat test_log.txt
  
 **More Examples**
