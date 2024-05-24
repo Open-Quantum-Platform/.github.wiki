@@ -1,4 +1,4 @@
-Quantum Quantum Platform (aka Oqua) has a single derived data type (information) of various derived data types. This structure allows for organizing various properties and parameters related to a molecular simulation or calculation. The derived **information** type is defined in source/types.F90 as
+Open Quantum Platform (aka Oqua) has a single derived data type (information) of various derived data types. This structure allows for organizing various properties and parameters related to a molecular simulation or calculation. The derived **information** type is defined in source/types.F90 as
 
 ```
   type, public :: information
