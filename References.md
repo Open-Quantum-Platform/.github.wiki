@@ -1,10 +1,29 @@
 ## Perspective of MRSF-TDDFT
 
 - Park, Woojin, Konstantin Komarov, Seunghoon Lee, and Cheol Ho Choi. "Mixed-Reference Spin-Flip Time-Dependent Density Functional Theory: Multireference Advantages with the Practicality of Linear Response Theory." The Journal of Physical Chemistry Letters, vol. 14, no. 39, 2023, pp. 8896-8908. American Chemical Society. DOI: 10.1021/acs.jpclett.3c02225.
+- Lee, Seunghoon, Woojin Park, Hiroya Nakata, Michael Filatov, and Cheol Ho Choi. "Mixed-reference spin-flip time-dependent density functional theory (MRSF-TDDFT) as a method of choice for nonadiabatic molecular dynamics." Time-Dependent Density Functional Theory, Jenny Stanford Publishing, 2022, pp. 101-139.
 
 ## Basic Formulation of MRSF-TDDFT
 
 - Lee, Seunghoon, Michael Filatov, Sangyoub Lee, and Cheol Ho Choi. "Eliminating spin-contamination of spin-flip time dependent density functional theory within linear response formalism by the use of zeroth-order mixed-reference (MR) reduced density matrix." *The Journal of Chemical Physics*, vol. 149, no. 10, 2018. 
 - Lee, Seunghoon, Emma Eunji Kim, Hiroya Nakata, Sangyoub Lee, and Cheol Ho Choi. "Efficient implementations of analytic energy gradient for mixed-reference spin-flip time-dependent density functional theory (MRSF-TDDFT)." The Journal of Chemical Physics, vol. 150, no. 18, 2019.
+
+## MRSF-TDDFT for X-Ray Absorption 
+
+- Park, Woojin, Marc Alías-Rodríguez, Daeheum Cho, Seunghoon Lee, Miquel Huix-Rotllant, and Cheol Ho Choi. "Mixed-reference spin-flip time-dependent density functional theory for accurate x-ray absorption spectroscopy." Journal of Chemical Theory and Computation, vol. 18, no. 10, 2022, pp. 6240-6250. American Chemical Society. DOI: 10.1021/acs.jctc.2c00656.
+- Alías-Rodríguez, Marc, Simone Bonfrate, Woojin Park, Nicolas Ferré, Cheol Ho Choi, and Miquel Huix-Rotllant. "Solvent Effects and pH Dependence of the X-ray Absorption Spectra of Proline from Electrostatic Embedding Quantum Mechanics/Molecular Mechanics and Mixed-Reference Spin-Flip Time-dependent Density-Functional Theory." The Journal of Physical Chemistry A, vol. 127, no. 49, 2023, pp. 10382-10392. American Chemical Society. DOI: 10.1021/acs.jpca.3c07250
+
+## New Exchange-Correlation Functional for MRSF-TDDFT
+
+- Park, Woojin, Alireza Lashkaripour, Konstantin Komarov, Seunghoon Lee, Miquel Huix-Rotllant, and Cheol Ho Choi. "Toward Consistent Predictions of Core/Valence Ionization Potentials and Valence Excitation Energies by MRSF-TDDFT." 2024 
+- Komarov, Konstantin, Woojin Park, Seunghoon Lee, Miquel Huix-Rotllant, and Cheol Ho Choi. "Doubly Tuned Exchange--Correlation Functionals for Mixed-Reference Spin-Flip Time-Dependent Density Functional Theory." Journal of Chemical Theory and Computation, vol. 19, no. 21, 2023, pp. 7671-7684. American Chemical Society. DOI: 10.1021/acs.jctc.3c00654.
+
+## Relativistic MRSF-TDDFT
+
+- Komarov, Konstantin, Woojin Park, Seunghoon Lee, Tao Zeng, and Cheol Ho Choi. "Accurate Spin--Orbit Coupling by Relativistic Mixed-Reference Spin-Flip-TDDFT." Journal of Chemical Theory and Computation, vol. 19, no. 3, 2023, pp. 953-964. American Chemical Society. DOI: 10.1021/acs.jctc.2c01017.
+
+## QM/MM for MRSF-TDDFT
+
+- Huix-Rotllant, Miquel, Karno Schwinn, Vladimir Pomogaev, Maryam Farmani, Nicolas Ferré, Seunghoon Lee, and Cheol Ho Choi. "Photochemistry of thymine in solution and DNA revealed by an electrostatic embedding QM/MM combined with mixed-reference spin-flip TDDFT." Journal of Chemical Theory and Computation, vol. 19, no. 1, 2022, pp. 147-156. American Chemical Society. DOI: 10.1021/acs.jctc.2c00553.
 
 [Going back to Main](Home)
