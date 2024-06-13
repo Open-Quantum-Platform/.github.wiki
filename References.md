@@ -1,17 +1,17 @@
 ## Perspective of MRSF-TDDFT
 
-- Park, Woojin, Konstantin Komarov, Seunghoon Lee, and Cheol Ho Choi. "Mixed-Reference Spin-Flip Time-Dependent Density Functional Theory: Multireference Advantages with the Practicality of Linear Response Theory." [The Journal of Physical Chemistry Letters, vol. 14, no. 39, 2023, pp. 8896-8908.](https://doi.org/10.1021/acs.jpclett.3c02225)
-- Lee, Seunghoon, Woojin Park, Hiroya Nakata, Michael Filatov, and Cheol Ho Choi. "Mixed-reference spin-flip time-dependent density functional theory (MRSF-TDDFT) as a method of choice for nonadiabatic molecular dynamics." Time-Dependent Density Functional Theory, Jenny Stanford Publishing, 2022, pp. 101-139.
+- Park, Woojin, Konstantin Komarov, Seunghoon Lee, and Cheol Ho Choi. "Mixed-Reference Spin-Flip Time-Dependent Density Functional Theory: Multireference Advantages with the Practicality of Linear Response Theory." [The Journal of Physical Chemistry Letters, vol. 14, no. 39, 2023, pp. 8896-8908.](https://doi.org/10.1021/acs.jpclett.3c02296)
+- Lee, Seunghoon, Woojin Park, Hiroya Nakata, Michael Filatov, and Cheol Ho Choi. "Mixed-reference spin-flip time-dependent density functional theory (MRSF-TDDFT) as a method of choice for nonadiabatic molecular dynamics." [Time-Dependent Density Functional Theory, Jenny Stanford Publishing, 2022, pp. 101-139.](https://www.taylorfrancis.com/chapters/edit/10.1201/9781003319214-4/mixed-reference-spin-flip-time-dependent-density-functional-theory-mrsf-tddft-method-choice-nonadiabatic-molecular-dynamics-seunghoon-lee-woojin-park-hiroya-nakata-michael-filatov-cheol-ho-choi)
 
 ## Basic Formulation of MRSF-TDDFT
 
-- Lee, Seunghoon, Michael Filatov, Sangyoub Lee, and Cheol Ho Choi. "Eliminating spin-contamination of spin-flip time dependent density functional theory within linear response formalism by the use of zeroth-order mixed-reference (MR) reduced density matrix." *The Journal of Chemical Physics*, vol. 149, no. 10, 2018. 
-- Lee, Seunghoon, Emma Eunji Kim, Hiroya Nakata, Sangyoub Lee, and Cheol Ho Choi. "Efficient implementations of analytic energy gradient for mixed-reference spin-flip time-dependent density functional theory (MRSF-TDDFT)." The Journal of Chemical Physics, vol. 150, no. 18, 2019.
+- Lee, Seunghoon, Michael Filatov, Sangyoub Lee, and Cheol Ho Choi. "Eliminating spin-contamination of spin-flip time dependent density functional theory within linear response formalism by the use of zeroth-order mixed-reference (MR) reduced density matrix." [The Journal of Chemical Physics, vol. 149, no. 10, 2018.](https://doi.org/10.1063/1.5044202) 
+- Lee, Seunghoon, Emma Eunji Kim, Hiroya Nakata, Sangyoub Lee, and Cheol Ho Choi. "Efficient implementations of analytic energy gradient for mixed-reference spin-flip time-dependent density functional theory (MRSF-TDDFT)." [The Journal of Chemical Physics, vol. 150, no. 18, 2019.](https://doi.org/10.1063/1.5086895)
 
 ## MRSF-TDDFT for X-Ray Absorption 
 
-- Park, Woojin, Marc Alías-Rodríguez, Daeheum Cho, Seunghoon Lee, Miquel Huix-Rotllant, and Cheol Ho Choi. "Mixed-reference spin-flip time-dependent density functional theory for accurate x-ray absorption spectroscopy." Journal of Chemical Theory and Computation, vol. 18, no. 10, 2022, pp. 6240-6250. American Chemical Society. DOI: 10.1021/acs.jctc.2c00656.
-- Alías-Rodríguez, Marc, Simone Bonfrate, Woojin Park, Nicolas Ferré, Cheol Ho Choi, and Miquel Huix-Rotllant. "Solvent Effects and pH Dependence of the X-ray Absorption Spectra of Proline from Electrostatic Embedding Quantum Mechanics/Molecular Mechanics and Mixed-Reference Spin-Flip Time-dependent Density-Functional Theory." The Journal of Physical Chemistry A, vol. 127, no. 49, 2023, pp. 10382-10392. American Chemical Society. DOI: 10.1021/acs.jpca.3c07250
+- Park, Woojin, Marc Alías-Rodríguez, Daeheum Cho, Seunghoon Lee, Miquel Huix-Rotllant, and Cheol Ho Choi. "Mixed-reference spin-flip time-dependent density functional theory for accurate x-ray absorption spectroscopy." [Journal of Chemical Theory and Computation, vol. 18, no. 10, 2022, pp. 6240-6250.](https://doi.org/10.1021/acs.jctc.2c00656)
+- Alías-Rodríguez, Marc, Simone Bonfrate, Woojin Park, Nicolas Ferré, Cheol Ho Choi, and Miquel Huix-Rotllant. "Solvent Effects and pH Dependence of the X-ray Absorption Spectra of Proline from Electrostatic Embedding Quantum Mechanics/Molecular Mechanics and Mixed-Reference Spin-Flip Time-dependent Density-Functional Theory." [The Journal of Physical Chemistry A, vol. 127, no. 49, 2023, pp. 10382-10392.](https://doi.org/10.1021/acs.jpca.3c07250)
 
 ## New Exchange-Correlation Functional for MRSF-TDDFT
 
