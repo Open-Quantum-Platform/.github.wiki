@@ -1,6 +1,6 @@
 ## Perspective of MRSF-TDDFT
 
-- Park, Woojin, Konstantin Komarov, Seunghoon Lee, and Cheol Ho Choi. "Mixed-Reference Spin-Flip Time-Dependent Density Functional Theory: Multireference Advantages with the Practicality of Linear Response Theory." The Journal of Physical Chemistry Letters, vol. 14, no. 39, 2023, pp. 8896-8908. American Chemical Society. DOI: 10.1021/acs.jpclett.3c02225.
+- Park, Woojin, Konstantin Komarov, Seunghoon Lee, and Cheol Ho Choi. "Mixed-Reference Spin-Flip Time-Dependent Density Functional Theory: Multireference Advantages with the Practicality of Linear Response Theory." [The Journal of Physical Chemistry Letters, vol. 14, no. 39, 2023, pp. 8896-8908.](https://doi.org:10.1021/acs.jpclett.3c02225)
 - Lee, Seunghoon, Woojin Park, Hiroya Nakata, Michael Filatov, and Cheol Ho Choi. "Mixed-reference spin-flip time-dependent density functional theory (MRSF-TDDFT) as a method of choice for nonadiabatic molecular dynamics." Time-Dependent Density Functional Theory, Jenny Stanford Publishing, 2022, pp. 101-139.
 
 ## Basic Formulation of MRSF-TDDFT
