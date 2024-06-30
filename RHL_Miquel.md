@@ -6,7 +6,7 @@ module load userspace/all intel-mkl/64/2018.3.222 gcc/13.2.0 openmpi/gcc132-5.0.
 python3/3.8.6
 ```
 
-###Step 1: install cmake/3.2.0###
+***Step 1: install cmake/3.2.0***
 ```bash
 wget https://github.com/Kitware/CMake/releases/download/v3.29.0/cmake-3.29.0.tar.gz
 tar xvvf cmake-3.29.0.tar.gz
@@ -17,7 +17,7 @@ make install
 export PATH=$PATH:PATH_TO_CMAKE
 ```
 
-###Step 2: install OQP prerequisites###
+***Step 2: install OQP prerequisites***
 Might need:
 ```bash
 pip3 install --user setuptools
@@ -30,7 +30,7 @@ pip3 install libdlfind --user
 pip3 install dftd4 —user
 ```
 
-###Step 3: install OQP###
+***Step 3: install OQP***
 ```bash
 git clone ssh://git@qchemlab.knu.ac.kr:21022/open-quantum-package/modules.git
 tar xvvf modules-main.tar.bz2
