@@ -35,3 +35,5 @@ brew install openblas
 ninja -C build install
 pip install pyoqp/.
 ```
+
+[Going back to Installation](Installation)
