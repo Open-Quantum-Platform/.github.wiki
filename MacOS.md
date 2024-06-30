@@ -23,7 +23,7 @@ Apple provides the [BLAS and LAPACK](https://developer.apple.com/documentation/a
 -- Found LAPACK: /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.5.sdk/System/Library/Frameworks/Accelerate.framework;-lm;-ldl
 ```
 
-If your macOS version < 15, you need to re-run cmake by installing BLAS such as
+If your macOS version too outdated, you need to re-run cmake by installing BLAS such as
 ```bash
 brew install openblas
 ```
