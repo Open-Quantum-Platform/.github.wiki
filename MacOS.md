@@ -18,6 +18,8 @@ cd to where OQP is installed
 cmake -B build -G Ninja -DUSE_LIBINT=OFF -DCMAKE_C_COMPILER=gcc-11 -DCMAKE_CXX_COMPILER=g++-11 -DCMAKE_Fortran_COMPILER=gfortran-11 -DCMAKE_INSTALL_PREFIX=. -DENABLE_OPENMP=ON -DLINALG_LIB_INT64=OFF
 ninja -C build install
 ```
+Apple provides the [BLAS and LAPACK](https://developer.apple.com/documentation/accelerate/blas) libraries under the Accelerate framework to be in line with LAPACK 3.9.1. Starting with iOS 18, iPadOS 18, macOS 15, tvOS 18, watchOS 18, and visionOS 2, the libraries are in line with LAPACK 3.11.0.
+
 5. Download OQP.
 ```bash
 git clone ssh://git@qchemlab.knu.ac.kr:21022/open-quantum-package/modules.git
