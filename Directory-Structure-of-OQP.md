@@ -34,14 +34,12 @@
   |
   |--pyoqp                                         pyOQP folder
   |   |--oqp                                       main python script folder 
-  |       |--library                               thermodynamics ensemble manager
-  |       |--molden                               thermodynamics ensemble manager
-  |       |--molecule                               thermodynamics ensemble manager
-  |       |--periodic_table                               thermodynamics ensemble manager
-  |        `-utils                               thermodynamics ensemble manager
+  |       |--library                               python wrapper folder of OQP_modules
+  |       |--molden                                molden interface folder
+  |       |--molecule                              input folder of OQP
+  |       |--periodic_table                        periodic table folder
+  |        `-utils                                 utility folder
   |      
-  |    --single_point.py                           single point calculation
-  |   |--hop_probability.py                        surface hopping probability calculation
   |--source                                      ab initio molecular dynamics code folder
   |   |--aimd.py                                   molecular dynamics class
   |   |--mixaimd.py                                ML-QC hybrid molecular dynamics class
