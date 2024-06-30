@@ -1,37 +1,69 @@
 <pre>
  File/Folder Name                                  Description
 ---------------------------------------------------------------------------------------------------
- pyrai2md.py                                       PyRAI2MD interface
- PyRAI2MD                                          source codes folder
-  |--variables.py                                  PyRAI2MD input reader
-  |--method.py                                     PyRAI2MD method manager
-  |--Molecule                                      atom, molecule, trajectory code folder
-  |   |--atom.py                                   atomic properties class
-  |   |--molecule.py                               molecular properties class
-  |   |--trajectory.py                             trajectory properties class
-  |   |--pbc_helper.py                             periodic boundary condition functions
-  |    `-qmmm_helper.py                            qmmm functions
+ OQP                                               source codes folder
+  |--CMakeLists.txt                                CMake list file
+  |--README.md                                     main README file
   |
-  |--Quantum_Chemistry                             quantum chemicial program interface folder
-  |   |--qc_molcas.py                              OpenMolcas interface
-  |   |--qc_bagel.py                               BAGEL interface
-  |    `-qc_molcas_tinker                          OpenMolcas/Tinker interface
+  |--basis_sets                                    basis set files  
   |
-  |--Machine_Learning                              machine learning library interface folder
-  |   |--training_data.py                          training data manager
-  |   |--model_NN.py                               neural network interface
-  |   |--hypernn.py                                hyperparameter manager
-  |   |--permutation.py                            data permutation functions
-  |   |--adaptive_sampling.py                      adaptive sampling class
-  |   |--grid_search.py                            grid search class
-  |   |--remote_train.py                           distribute remote training
-  |    `-pyNNsMD                                   neural network library
+  |--bin                                           special scripts
   |
-  |--Dynamics                                      ab initio molecular dynamics code folder
+  |--cmake                                         cmake settings
+  |
+  |--examples                                      example input files
+  |   |--DFT                                       examples of DFT calculations
+  |   |--HESS                                      examples of Hessian calculations
+  |   |--HF                                        examples of HF calculations
+  |   |--MRSF-TDDFT                                examples of MRSF-TDDFT calculations
+  |   |--OPT                                       examples of Geom. Opt. calculations
+  |   |--SF-TDDFT                                  examples of SF-TDDFT calculations
+  |   |--TDDFT                                     examples of TDDFT calculations
+  |   |--TDHF                                      examples of TDHF calculations
+  |    `-other                                     examples of quick test calculations
+  |                       
+  |--external                                      folders of external libraries
   |   |--aimd.py                                   molecular dynamics class
   |   |--mixaimd.py                                ML-QC hybrid molecular dynamics class
   |   |--single_point.py                           single point calculation
   |   |--hop_probability.py                        surface hopping probability calculation
+  |--include                                      ab initio molecular dynamics code folder
+  |   |--aimd.py                                   molecular dynamics class
+  |   |--mixaimd.py                                ML-QC hybrid molecular dynamics class
+  |   |--single_point.py                           single point calculation
+  |   |--hop_probability.py                        surface hopping probability calculation
+  |--lib                                      ab initio molecular dynamics code folder
+  |   |--aimd.py                                   molecular dynamics class
+  |   |--mixaimd.py                                ML-QC hybrid molecular dynamics class
+  |   |--single_point.py                           single point calculation
+  |   |--hop_probability.py                        surface hopping probability calculation
+  |--pyoqp                                      ab initio molecular dynamics code folder
+  |   |--aimd.py                                   molecular dynamics class
+  |   |--mixaimd.py                                ML-QC hybrid molecular dynamics class
+  |   |--single_point.py                           single point calculation
+  |   |--hop_probability.py                        surface hopping probability calculation
+  |--source                                      ab initio molecular dynamics code folder
+  |   |--aimd.py                                   molecular dynamics class
+  |   |--mixaimd.py                                ML-QC hybrid molecular dynamics class
+  |   |--single_point.py                           single point calculation
+  |   |--hop_probability.py                        surface hopping probability calculation
+
+  |--tests                                     ab initio molecular dynamics code folder
+  |   |--aimd.py                                   molecular dynamics class
+  |   |--mixaimd.py                                ML-QC hybrid molecular dynamics class
+  |   |--single_point.py                           single point calculation
+  |   |--hop_probability.py                        surface hopping probability calculation  
+  |--tools                                      ab initio molecular dynamics code folder
+  |   |--aimd.py                                   molecular dynamics class
+  |   |--mixaimd.py                                ML-QC hybrid molecular dynamics class
+  |   |--single_point.py                           single point calculation
+  |   |--hop_probability.py                        surface hopping probability calculation
+  |--lib                                      ab initio molecular dynamics code folder
+  |   |--aimd.py                                   molecular dynamics class
+  |   |--mixaimd.py                                ML-QC hybrid molecular dynamics class
+  |   |--single_point.py                           single point calculation
+  |   |--hop_probability.py                        surface hopping probability calculation
+
   |   |--reset_velocity.py                         velocity adjustment functions
   |   |--verlet.py                                 velocity verlet method
   |   |--Ensembles                                 thermodynamics control code folder
