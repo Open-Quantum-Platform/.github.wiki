@@ -1,6 +1,6 @@
-##OQP installation in rheticus##
+**OQP installation in rheticus**
 
-###Step 0: load libraries###
+***Step 0: load libraries***
 ```bash
 module load userspace/all intel-mkl/64/2018.3.222 gcc/13.2.0 openmpi/gcc132-5.0.2
 python3/3.8.6
