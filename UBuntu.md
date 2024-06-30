@@ -18,12 +18,12 @@ sudo pip install meson dftd4
 sudo snap install cmake 
 sudo ln -s /snap/bin/cmake /usr/bin/cmake
 ```
-3. Setting the PATH for cmake in .bashrc in the case of version 3.27.6.
+4. Setting the PATH for cmake in .bashrc in the case of version 3.27.6.
 ```bash
 export PATH=~/cmake-3.27.6-linux-x86_64/bin:$PATH
 ```
 
-4. Setting Intel Math Library, if you have installed it.
+5. Setting Intel Math Library, if you have installed it.
 ```bash
 source ~/intel/oneapi/setvars.sh
 ```
