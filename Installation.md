@@ -2,6 +2,8 @@
 
 OQP utilizes various external libraries, including tagarray, BLAS, LAPACK, nlOPT, and libXC. The compilation process specifically requires CMake version 3.25 or higher. Please note that OQP currently only supports the GCC compiler due to its unique features. Ninja is optional for compilation as OQP can be compiled without it.
 
+Specific installations of [MacOS](MacOS), [UBuntu](UBuntu) and [CentOS](CentOS) are also provided.
+
 Required libraries and tools:
 
 - **GCC**  (Version >= 8)
@@ -12,8 +14,6 @@ Required libraries and tools:
 - **cffi**
 - **ninja** (optional)
 - Python 3 with `cffi` package installed
-
-Specific installations of [MacOS](MacOS), [UBuntu](UBuntu) and [CentOS](CentOS).
 
 2. **Downloading OQP Source Files**
 
