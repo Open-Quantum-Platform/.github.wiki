@@ -23,10 +23,11 @@
   |    `-other                                     examples of quick test calculations
   |                       
   |--external                                      folders of external libraries
-  |   |--aimd.py                                   molecular dynamics class
-  |   |--mixaimd.py                                ML-QC hybrid molecular dynamics class
-  |   |--single_point.py                           single point calculation
-  |   |--hop_probability.py                        surface hopping probability calculation
+  |   |--fprettify                                 fprettify
+  |   |--libint                                    libint
+  |   |--libtagarray                               tagarray
+  |    `-libxc                                     libXC
+  |
   |--include                                      ab initio molecular dynamics code folder
   |   |--aimd.py                                   molecular dynamics class
   |   |--mixaimd.py                                ML-QC hybrid molecular dynamics class
@@ -86,3 +87,5 @@
       |--timing.py                                 timing functions
        `-logo.py                                   logo and credits
 </pre>
+
+[Going back to Developer Documentation](Developer's%20Documentation)
