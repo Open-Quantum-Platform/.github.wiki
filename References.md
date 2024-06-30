@@ -30,4 +30,39 @@
 
 - Pomogaev, Vladimir, Seunghoon Lee, Sason Shaik, Michael Filatov, and Cheol Ho Choi. "Exploring Dyson’s orbitals and their electron binding energies for conceptualizing excited states from response methodology." [The Journal of Physical Chemistry Letters, vol. 12, no. 40, 2021, pp. 9963-9972.](https://doi.org/10.1021/acs.jpclett.1c02494)
 
+## What is OQP?
+
+Open Quantum Platform (OQP) is a fully modularized software designed for conducting quantum mechanical calculations, offering innovative capabilities such as Mixed-Reference Spin-Flip (MRSF)-TDDFT. OQP currently provides support for calculating both the energy and gradient of the following quantum theories:
+
+- Hartree-Fock Theory
+- Density Functional Theory (DFT)
+- Time-Dependent Density Functional Theory (TDDFT)
+- Spin-Flip (SF)-TDDFT
+- Mixed-Reference Spin-Flip (MRSF)-TDDFT [^1] [^2]
+- Highly Versatile pyOQP Python Wrapper
+
+## Additional Features
+- ERI for supporting upto i angular momentum
+- Default ERI(Electron Repulsion Integral) by Rys Quadrature and optional libint support 
+- libXC for supporting nearly most of exchange-correlation functionals
+- Arbitrary basis set support system with  simple files
+- High performance multi-threading parallelism by OpenMP
+- Optimal utilization of BLAS and LAPACK
+
+These modules allow researchers and scientists to perform a wide range of quantum mechanical calculations using OQP's versatile capabilities.
+
+## Why OQP?
+
+The Open Quantum Platform (OQP) has been initiated with the aim of promoting the modularization of scientific software. This modularity serves several crucial purposes, including:
+
+- Enhancing interoperability between different software components.
+- Facilitating collaborative efforts among researchers and developers.
+- Lowering the steep learning curve for new users and contributors.
+- Reducing the overhead associated with software maintenance.
+- Enabling adaptation to future heterogeneous hardware architectures.
+- Above all, **eliminating the need for redundant code development**.
+
+This forward-looking approach represents a significant step toward streamlining and advancing computational methods in various scientific domains.
+
+
 [Going back to Main](Home)
