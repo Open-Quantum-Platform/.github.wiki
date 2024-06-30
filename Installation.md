@@ -6,7 +6,7 @@ However, the compilation specifically requires CMake version 3.25 or higher, whi
 
 Please note that OQP currently supports only the GCC compiler due to its unique features. While Ninja is optional, OQP can be compiled without it.
 
-Specific installations of [MacOS](MacOS), [UBuntu](UBuntu) and [CentOS](CentOS) are also provided.
+Specific installations of [MacOS](MacOS), [UBuntu](UBuntu) and [CentOS](CentOS) are also provided with **[Real Site Installation Examples](Site_examples)**.
 
 Required libraries and tools:
 
@@ -67,8 +67,7 @@ bash pyoqp/patch.sh
         cd examples
         oqua_test
         cat test_log.txt
- 
-**[Real Site Installation Examples](Site_examples)**
+
 
 
 [Going back to Main](Home)
