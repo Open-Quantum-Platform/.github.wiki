@@ -19,11 +19,12 @@ cmake -B build -G Ninja -DUSE_LIBINT=OFF -DCMAKE_C_COMPILER=gcc-11 -DCMAKE_CXX_C
 ninja -C build install
 ```
 Apple provides the [BLAS and LAPACK](https://developer.apple.com/documentation/accelerate/blas) libraries under the Accelerate framework to be in line with LAPACK 3.9.1. Starting with iOS 18, iPadOS 18, macOS 15, tvOS 18, watchOS 18, and visionOS 2, the libraries are in line with LAPACK 3.11.0. Therefore, cmake should find its intrinsic libraries such as 
+```bash
 -- Found BLAS: /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.5.sdk/System/Library/Frameworks/Accelerate.framework
 -- Looking for Fortran cheev
 -- Looking for Fortran cheev - found
 -- Found LAPACK: /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.5.sdk/System/Library/Frameworks/Accelerate.framework;-lm;-ldl
-
+```
 5. Download OQP.
 ```bash
 git clone ssh://git@qchemlab.knu.ac.kr:21022/open-quantum-package/modules.git
