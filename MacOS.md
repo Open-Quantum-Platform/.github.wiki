@@ -12,3 +12,17 @@ brew install cmake ninja
 ```bash
 git clone ssh://git@qchemlab.knu.ac.kr:21022/open-quantum-package/modules.git
 ```
+4. We should use gcc by Homebrew rather than the gcc provided by OSX. Typically, the gcc by Homebrew has a specific version number on its name like gcc-11. Assuming you have version 11 of gcc, the cmake script should be modified as
+```bash
+cd to where OQP is installed
+cmake -B build -G Ninja -DUSE_LIBINT=OFF -DCMAKE_C_COMPILER=gcc-11 -DCMAKE_CXX_COMPILER=g++-11 -DCMAKE_Fortran_COMPILER=gfortran-11 -DCMAKE_INSTALL_PREFIX=. -DENABLE_OPENMP=ON -DLINALG_LIB_INT64=OFF
+ninja -C build install
+```
+5. Download OQP.
+```bash
+git clone ssh://git@qchemlab.knu.ac.kr:21022/open-quantum-package/modules.git
+```
+6. Download OQP.
+```bash
+git clone ssh://git@qchemlab.knu.ac.kr:21022/open-quantum-package/modules.git
+```
