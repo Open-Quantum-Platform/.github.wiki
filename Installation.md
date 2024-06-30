@@ -13,6 +13,8 @@ Required libraries and tools:
 - **ninja** (optional)
 - Python 3 with `cffi` package installed
 
+Specific installations of [MacOS](MacOS), [UBuntu](UBuntu) and [CentOS](CentOS).
+
 2. **Downloading OQP Source Files**
 
 You can download the source files from the OQP repository using the following command:
