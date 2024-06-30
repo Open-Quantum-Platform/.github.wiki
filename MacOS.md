@@ -20,8 +20,6 @@ cmake -B build -G Ninja -DUSE_LIBINT=OFF -DCMAKE_C_COMPILER=gcc-11 -DCMAKE_CXX_C
 Apple provides the [BLAS and LAPACK](https://developer.apple.com/documentation/accelerate/blas) libraries under the Accelerate framework. Therefore, cmake should find its intrinsic libraries during cmake run such as 
 ```bash
 -- Found BLAS: /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.5.sdk/System/Library/Frameworks/Accelerate.framework
--- Looking for Fortran cheev
--- Looking for Fortran cheev - found
 -- Found LAPACK: /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.5.sdk/System/Library/Frameworks/Accelerate.framework;-lm;-ldl
 ```
 
