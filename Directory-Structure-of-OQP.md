@@ -34,55 +34,20 @@
   |
   |--pyoqp                                         pyOQP folder
   |   |--oqp                                       main python script folder 
-  |       |--library                               python wrapper folder of OQP_modules
+  |       |--library                               python wrapper folder of **OQP_modules**
   |       |--molden                                molden interface folder
   |       |--molecule                              input folder of OQP
   |       |--periodic_table                        periodic table folder
   |        `-utils                                 utility folder
   |      
-  |--source                                      ab initio molecular dynamics code folder
-  |   |--aimd.py                                   molecular dynamics class
-  |   |--mixaimd.py                                ML-QC hybrid molecular dynamics class
-  |   |--single_point.py                           single point calculation
-  |   |--hop_probability.py                        surface hopping probability calculation
-
-  |--tests                                     ab initio molecular dynamics code folder
-  |   |--aimd.py                                   molecular dynamics class
-  |   |--mixaimd.py                                ML-QC hybrid molecular dynamics class
-  |   |--single_point.py                           single point calculation
-  |   |--hop_probability.py                        surface hopping probability calculation  
-  |--tools                                      ab initio molecular dynamics code folder
-  |   |--aimd.py                                   molecular dynamics class
-  |   |--mixaimd.py                                ML-QC hybrid molecular dynamics class
-  |   |--single_point.py                           single point calculation
-  |   |--hop_probability.py                        surface hopping probability calculation
-  |--lib                                      ab initio molecular dynamics code folder
-  |   |--aimd.py                                   molecular dynamics class
-  |   |--mixaimd.py                                ML-QC hybrid molecular dynamics class
-  |   |--single_point.py                           single point calculation
-  |   |--hop_probability.py                        surface hopping probability calculation
-
-  |   |--reset_velocity.py                         velocity adjustment functions
-  |   |--verlet.py                                 velocity verlet method
-  |   |--Ensembles                                 thermodynamics control code folder
-  |   |   |--ensemble.py                           thermodynamics ensemble manager
-  |   |   |--microcanonical.py                     microcanonical ensemble
-  |   |    `-thermostat.py                         canonical ensemble
-  |   |
-  |    `-Propagators                               electronic propagation code folder
-  |       |--surface_hopping.py                    surface hopping manager
-  |       |--fssh.pyx                              fewest switches surface hopping method
-  |       |--gsh.py                                generalized surface hopping method
-  |        `-tsh_helper.py                         trajectory surface hopping tools
-  |
-   `-Utils                                         utility folder
-      |--aligngeom.py                              geometry aligment and comparison functions
-      |--coordinates.py                            coordinates writing functions
-      |--read_tools.py                             index reader
-      |--bonds.py                                  bond length library
-      |--sampling.py                               initial condition sampling functions
-      |--timing.py                                 timing functions
-       `-logo.py                                   logo and credits
+  |--source                                        main source folder
+  |   |--io                                        io runtine folder 
+  |   |--mathlib                                   BLAS/LAPACK API folder
+  |    `-oqp.modules                               **OQP_modules** folder
+  |   
+  |--tests                                         test folder of basic function
+  | 
+   `-tools                                         tool folder of basic operation
 </pre>
 
 [Going back to Developer Documentation](Developer's%20Documentation)
