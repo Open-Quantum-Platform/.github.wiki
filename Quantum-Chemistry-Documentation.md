@@ -12,6 +12,6 @@ In the following sections, you will discover a diverse range of calculations spa
 - [Optimization Examples](Optimization Examples)
 - [TDHF Examples](TDHF Examples)
 - [NACME Examples](NACME Examples)
-- [DTCAMFunctionals](DTCAMFunctionals)
+- [DTCAMFunctionals](DTCAM- Functionals)
 
 [Going back to Main](Home)
