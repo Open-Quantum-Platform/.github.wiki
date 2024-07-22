@@ -108,14 +108,14 @@ input section handle the basic information of molecular system
   ```
 - functional // set the functional
 
+  DTCAM-TUNE     for tuning and optimizing the functionls.
+                 For more details, visit the  [DTCAM- Functionals](DTCAM-Functionals) page.
+                 (Special functionals like DTCAM-VEE, DTCAM-AEE,
+                 DTCAM-XI, DTCAM-XIV, DTCAM-VAEE are available).
   ```
   check options in libxc list
   default is empty, which will do Hartree-Fork.
 
-  DTCAM-TUNE     for tuning and optimizing the functionls.
-                 For more details, visit the  [DTCAM- Functionals](DTCAM- Functionals) page.
-                 Special functionals like DTCAM-VEE, DTCAM-AEE,
-                 DTCAM-XI, DTCAM-XIV, DTCAM-VAEE are available, 
   ```
 - method // choose the type of HF/DFT calculation
 
