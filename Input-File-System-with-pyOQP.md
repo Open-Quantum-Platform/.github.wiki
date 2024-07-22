@@ -124,7 +124,8 @@ input section handle the basic information of molecular system
   energy     single-point energy (default)
   grad       single-point energy and gradients
   hess       frequency calculation 
-  nac        non-adiabatic coupling (not available yet)
+  nac        non-adiabatic coupling
+  nacme      computes NAC along the distortion dt 
   soc        spin-orbit coupling (not available yet)
   optimize   local minimum geometry optimization
   meci       minimum energy conical intersection optimization
@@ -544,6 +545,18 @@ hess section handle hessian and frequence calculations
 - restart // restart hessian calculation
   ```
   False        read the strach data in _num_hess folder to continue the calculation
+  ```
+
+### \[nac\]
+
+nac section handles Non-Adiabatic coupling calculations
+
+- dt // set the distorsion
+  ```
+  ```
+
+- states // Specifies the combination of states for each NAC calculation.
+  ```
   ```
 
 [Going back to Users' Guides](User%20Documentation)
