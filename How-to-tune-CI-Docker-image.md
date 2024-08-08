@@ -38,7 +38,7 @@ To do this one needs to follow the steps:
 - Install docker to your computer if it is not installed
 - Create a new empty folder and switch to it in your shell
 - Put in a folder a single file named `Dockerfile`, which contains relevant commands
-- Log in to the registry (should be done only once): `docker login qchemlab.knu.ac.kr:5050`
+- Log in to the registry (should be done only once): `docker login qchemlab.knu.ac.kr:5050`. You need to use website credentials here
 - Optionally, you can update the existing Ubuntu image on your computer by running `docker pull <image>`, where `<image>` can be e.g. `ubuntu:20.04`
 - Run\
   `docker build -t qchemlab.knu.ac.kr:5050/open-quantum-package/modules/ci-ubuntu:<version> .`\
