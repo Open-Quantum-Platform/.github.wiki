@@ -12,7 +12,7 @@ Please refer to the provided keywords and examples for more details.
 ## Contents
 
 - [Running Jobs with PyOQP](Running jobs with pyOQP) 
-- [Input File System with PyOQP](Input File System with pyOQP)
+- [Input File System with PyOQP](Input File System with PyOQP)
 - [Original Input File System (deprecated)](Original Input File System) 
 - [Example Input Files](Example Input Files) 
 
