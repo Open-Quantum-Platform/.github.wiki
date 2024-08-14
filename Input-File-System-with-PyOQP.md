@@ -556,17 +556,17 @@ hess section handle hessian and frequence calculations
 ### \[nac\]
 
 nac section handles Non-Adiabatic coupling calculations
-
+  ```
 - dt // set the distortion for runtype=nacme, computes all combination of states of nstate of [tdhf]
   ```
   ```
 - dx // set the distortion for runtype=nac (Bohr)
   ```
-  ```
 
+  ```
 - states // Specifies the combination of states for each NAC calculation.
   ```
-  ```
+
 
 [Going back to Users' Guides](User%20Documentation)
 
