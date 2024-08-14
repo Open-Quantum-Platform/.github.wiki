@@ -1,4 +1,4 @@
-## The C API is done using an OQP handle as shown below in the example between C and Fortran.
+## The C API is done using an OpenQP handle as shown below in the example between C and Fortran.
 
 **C Side**
 
