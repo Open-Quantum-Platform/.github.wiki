@@ -6,7 +6,7 @@ One of the main philosophies behind OpenQP is to maximize "interoperability," as
 
 ## Contents
 
-- [Structure of OpenQP](Structure%20of%20OQP)
+- [Structure of OpenQP](Structure%20of%20OpenQP)
 - [Modules of OpenQP](Modules%20of%20OQP)
 - [Data of OpenQP](Data%20of%20OQP)
 - [Tagarray](Tagarray)
