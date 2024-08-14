@@ -14,7 +14,7 @@ Open Quantum Platform (aka OpenQP) is composed of three layers as shown below. N
 
 ### OpenQP Python Wrapper Layer ([pyOQP](Input%20File%20System%20with%20pyOQP))
 
-- Accessing the [**Modules**](Modules%20of%20OQP) of OQP C API Layer
+- Accessing the [**Modules**](Modules%20of%20OQP) of OpenQP C API Layer
 - Layer for easy interfacing with external programs
 
 [Going back to Developer Documentation](Developer's%20Documentation)
