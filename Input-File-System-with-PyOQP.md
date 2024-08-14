@@ -108,7 +108,7 @@ input section handle the basic information of molecular system
   ```
 - functional // set the functional
 
-  DTCAM-TUNE     for tuning and optimizing the functionls.
+  DTCAM-TUNE     for tuning and optimizing the functionals.
                  For more details, visit the  [DTCAM- Functionals](DTCAM-Functionals) page.
                  (Special functionals like DTCAM-VEE, DTCAM-AEE,
                  DTCAM-XI, DTCAM-XIV, DTCAM-VAEE are available).
@@ -136,7 +136,7 @@ input section handle the basic information of molecular system
   meci       minimum energy conical intersection optimization
   mep        minimum energy path calculation
   ts         transition state optimization
-  neb        nudge elasted band calculation (not avaialble yet)
+  neb        nudge elastic band calculation (not available yet)
   ```
 - system // specify molecular structure or xyz file
 
@@ -333,7 +333,7 @@ tdhf section handle the time-dependent calculations
 
 ### \[properties\]
 
-properties section handel the property calculation
+properties section handle the property calculation
 
 - scf_prop // compute reference state properties
 
@@ -341,7 +341,7 @@ properties section handel the property calculation
   el_mom     electronic momentum
   mulliken   mulliken charges
   
-  scf_prop=el_mom,mulliken will compute both (default)
+  scf_prop=el_mom,Mulliken will compute both (default)
   ```
 - td_prop // compute response state properties
 
@@ -456,9 +456,9 @@ optimize section handle the geometry optimization
 - meci-search // choose the algorithm for conical intersection optimization
 
   ```
-  penalty    use the modified pentaly method (default)
+  penalty    use the modified penalty method (default)
   ubp        use the update branching plane method
-  hybrid     use the penalty function then swith to ubp after energy gap is lower than the threshold
+  hybrid     use the penalty function then switch to ubp after energy gap is lower than the threshold
   ```
 - pen_sigma // set the sigma in the penalty function
 
@@ -525,7 +525,7 @@ hess section handle hessian and frequence calculations
 
 - type // set the type of hessian
   ```
-  numerical   compute hessian numerically by evaluating the gradient with a small displacemet(default)
+  numerical   compute hessian numerically by evaluating the gradient with a small displacement(default)
   ```
 
 - state // set the state for frequency calculation
@@ -535,7 +535,7 @@ hess section handle hessian and frequence calculations
 
 - dx // set a small displacement for numerical hessian
   ```
-  0.01 (default) move each coordiante forward and backward with the displacement. The unit is in Bohr
+  0.01 (default) move each coordinate forward and backward with the displacement. The unit is in Bohr
   ```
     
 - nproc // set the number of subprocess for numerical hessian
@@ -545,19 +545,22 @@ hess section handle hessian and frequence calculations
     
 - read // read computed hessian data
   ```
-  False        read the .hess.json file to retreive the computed frequency data
+  False        read the .hess.json file to retrieve the computed frequency data
   ```
     
 - restart // restart hessian calculation
   ```
-  False        read the strach data in _num_hess folder to continue the calculation
+  False        read the stretch data in _num_hess folder to continue the calculation
   ```
 
 ### \[nac\]
 
 nac section handles Non-Adiabatic coupling calculations
 
-- dt // set the distorsion
+- dt // set the distortion for runtype=nacme, computes all combination of states of nstate of [tdhf]
+  ```
+  ```
+- dx // set the distortion for runtype=nac (Bohr)
   ```
   ```
 
