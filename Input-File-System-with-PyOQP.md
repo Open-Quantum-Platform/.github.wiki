@@ -268,12 +268,12 @@ dftgrid section handle the accuracy of the DFT calculations
 - rad_npts // set the number of radial point for electronic integrals
 
   ```
-  96 (default)
+  50 (default)
   ```
 - ang_npts // set the number of angular point for electronic integrals
 
   ```
-  302 (default)
+  194 (default)
   ```
 - partfun // choose the partition function for electronic integrals
 
@@ -283,8 +283,9 @@ dftgrid section handle the accuracy of the DFT calculations
 - pruned // choose orbital prune method for electronic integrals
 
   ```
-  empty      no prune (default)
-  ao         prune atomic orbital with SG1 scheme
+  empty      no prune
+  sg1        SG-1 prune (default)
+  ao         prune atomic orbital
   ```
 
 ### \[tdhf\]
