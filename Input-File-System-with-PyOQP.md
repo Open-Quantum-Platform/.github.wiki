@@ -496,7 +496,7 @@ dlfind section handle the DL-FIND library for geometry optimization
   0          Cartesian
   1          hybrid delocalized internal coordinates, primitive internal coordinate scheme
   2          hybrid delocalized internal coordinates, total connection scheme
-  3          delocalized internal coordinates, primitive internal coordinate scheme
+  3          delocalized internal coordinates, primitive internal coordinate scheme (default)
   4          delocalized internal coordinates, total connection scheme
   10–14      Lagrange–Newton conical intersection search, with 2nd digit referring to above options
   ```
