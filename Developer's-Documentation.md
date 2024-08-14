@@ -8,7 +8,7 @@ One of the main philosophies behind OpenQP is to maximize "interoperability," as
 
 - [Structure of OpenQP](Structure%20of%20OpenQP)
 - [Modules of OpenQP](Modules%20of%20OpenQP)
-- [Data of OpenQP](Data%20of%20OQP)
+- [Data of OpenQP](Data%20of%20OpenQP)
 - [Tagarray](Tagarray)
 - [Code Examples](Code%20Examples)
 - [CMake Options](Cmake%20Options)
