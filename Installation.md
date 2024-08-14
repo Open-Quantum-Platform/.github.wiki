@@ -1,10 +1,10 @@
-1. **Required Libraries for OQP Compilation**
+1. **Required Libraries for OpenQP Compilation**
 
-OQP uses several external libraries, including tagarray, BLAS, LAPACK, nlOPT, libXC, SciPy, NumPy, libDLfind, and cffi. These libraries are automatically downloaded and installed during the compilation and installation process, requiring a network connection. 
+OpenQP uses several external libraries, including tagarray, BLAS, LAPACK, nlOPT, libXC, SciPy, NumPy, libDLfind, and cffi. These libraries are automatically downloaded and installed during the compilation and installation process, requiring a network connection. 
 
 However, the compilation specifically requires CMake version 3.25 or higher, which must be installed beforehand. Additionally, the appropriate variants of BLAS/LAPACK should be pre-installed to ensure the use of your preferred libraries. 
 
-Please note that OQP currently supports only the GCC compiler due to its unique features. While Ninja is optional, OQP can be compiled without it.
+Please note that OpenQP currently supports only the GCC compiler due to its unique features. While Ninja is optional, OpenQP can be compiled without it.
 
 Specific installations of [MacOS](MacOS), [UBuntu](UBuntu) and [CentOS](CentOS) are also provided with **[Real Site Installation Examples](Site_examples)**.
 
@@ -29,7 +29,7 @@ git clone ssh://git@qchemlab.knu.ac.kr:21022/open-quantum-package/modules.git
 
 3. **Compilation with Ninja and OpenMP Support**
 
-To compile OQP with Ninja and enable OpenMP parallelization, follow these steps:
+To compile OpenQP with Ninja and enable OpenMP parallelization, follow these steps:
 
 ```bash
 cd modules
@@ -41,7 +41,7 @@ bash pyoqp/patch.sh
 
 4. **Compilation without Ninja and OpenMP Support**
 
-To compile OQP without Ninja and OpenMP support, use the following commands:
+To compile OpenQP without Ninja and OpenMP support, use the following commands:
 
 ```bash
 cd modules
@@ -53,20 +53,20 @@ bash pyoqp/patch.sh
 
 **Options**
 
-- If you want to run OQP sequentially without OpenMP, you can use the option `-DENABLE_OPENMP=OFF` in the CMake command.
+- If you want to run OpenQP sequentially without OpenMP, you can use the option `-DENABLE_OPENMP=OFF` in the CMake command.
 - -DUSE_LIBINT=ON will replace the default ERI based on Rys Quadrature with libint.
 
 **Environmental Settings**
 
-        export OQP_ROOT=/path/to/oqp
+        export OQP_ROOT=/path/to/openqp
         export OMP_NUM_THREADS=4
-        export LD_LIBRARY_PATH=$OQP_ROOT/lib:$LD_LIBRARY_PATH
+        export LD_LIBRARY_PATH=$OPENQP_ROOT/lib:$LD_LIBRARY_PATH
 
 **Test**
 
-        cd examples
-        oqua_test
-        cat test_log.txt
+        openqp --run-tests other: Run tests from the 'other' folder in examples
+        openqp --run-tests all: Run all tests from all folders in examples
+        openqp --run-tests path_to_folder: Run tests from a specific folder
 
 
 
