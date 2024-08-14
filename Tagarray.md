@@ -1,6 +1,6 @@
 Tagarray is entirely written by Igor Gerasimov for simple data interoperability among computer languages. Some [examples](Create a tagarray) of its utilization are provided.
 
-Here we provide the tagarrays for OQP as defined in source/tagarray_driver.F90.
+Here we provide the tagarrays for OpenQP as defined in source/tagarray_driver.F90.
 
 ```
   character(len=*), parameter, public :: OQP_prefix = "OQP::"
