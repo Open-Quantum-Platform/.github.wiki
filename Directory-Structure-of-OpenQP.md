@@ -1,7 +1,7 @@
 <pre>
  File/Folder Name                                  Description
 ---------------------------------------------------------------------------------------------------
- OQP                                               source codes folder
+ OpenQP                                               source codes folder
   |--CMakeLists.txt                                CMake list file
   |--README.md                                     main README file
   |
@@ -32,18 +32,18 @@
   |
   |--lib                                           folder of oqp library
   |
-  |--pyoqp                                         pyOQP folder
+  |--pyoqp                                         PyOQP folder
   |   |--oqp                                       main python script folder 
   |       |--library                               python wrapper folder of **OQP_modules**
   |       |--molden                                molden interface folder
-  |       |--molecule                              input folder of OQP
+  |       |--molecule                              input folder of OpenQP
   |       |--periodic_table                        periodic table folder
   |        `-utils                                 utility folder
   |      
   |--source                                        main source folder
   |   |--io                                        io runtine folder 
   |   |--mathlib                                   BLAS/LAPACK API folder
-  |    `-oqp.modules                               **OQP_modules** folder
+  |    `-modules                                   **OpenQP_modules** folder
   |   
   |--tests                                         test folder of basic function
   | 
