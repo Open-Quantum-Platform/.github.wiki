@@ -12,7 +12,7 @@ One of the main philosophies behind OpenQP is to maximize "interoperability," as
 - [Tagarray](Tagarray)
 - [Code Examples](Code%20Examples)
 - [CMake Options](Cmake%20Options)
-- [Directory Structure of OpenQP](Directory%20Structure%20of%20OQP)
+- [Directory Structure of OpenQP](Directory%20Structure%20of%20OpenQP)
 - [C API Structure](C%20API%20Structure)
 - [Running Modules from Python](Running%20Modules%20from%20Python)
 - [External Libraries](External%20Libraries)
