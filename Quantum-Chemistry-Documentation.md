@@ -1,6 +1,6 @@
-## pyOQP Examples for Different Theories 
+## PyOQP Examples for Different Theories 
 
-In the following sections, you will discover a diverse range of calculations spanning various theories. For each OQP input file keyword, we provide detailed explanations, offering an insightful exploration into the scientific principles underlying each theory, basis-set, and functional. At the end of each tutorial, you can find the log file for given input with a comprehensive explanation. 
+In the following sections, you will discover a diverse range of calculations spanning various theories. For each OQP input file keyword, we provide detailed explanations, offering an insightful exploration into the scientific principles underlying each theory, basis-set, and functional. At the end of each tutorial, you can find the log file for the given input with a comprehensive explanation. 
 
 ## Contents
 
