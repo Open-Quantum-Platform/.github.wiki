@@ -2,7 +2,7 @@ This page contains the developer guides, which serve as a comprehensive resource
 
 One of the main philosophies behind OpenQP is to maximize "interoperability," as illustrated below:
 
-![oqp_structure](uploads/a14951ad34ee5200837499c531525e3b/oqp_structure.png)
+![OQP_Framework](uploads/b37672fd7275979baffc23d63e25b9dd/OQP_Framework.png)
 
 ## Contents
 
