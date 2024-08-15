@@ -32,10 +32,10 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
 
 [dftgrid]
  rad_type=mhl
- rad_npts=96
- ang_npts=302
+ rad_npts=50
+ ang_npts=194
  partfun=ssf
- pruned=''
+ pruned=sg1
 
 [tdhf]
  type='rpa'
@@ -76,7 +76,7 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
 
 [dlfind]
  printl=2
- icoord=0
+ icoord=3
  iopt=3
  ims=0
 
