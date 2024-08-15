@@ -557,7 +557,7 @@ hess section handle hessian and frequence calculations
 
 nac section handles Non-Adiabatic coupling calculations
   ```
-- dt           set the distortion time in a.u. (1 au = 0.02418884254 fs) for runtype=NACME 
+- dt          set the distortion time in a.u. (1 au = 0.02418884254 fs) for runtype=NACME 
                (If dt=1, the NACME value is just state overlap difference, which can be divided
                either by time or geometric distortion)
                computes all combinations of states of nstate of [tdhf]
