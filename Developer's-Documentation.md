@@ -1,6 +1,11 @@
-This page contains the developer guides, which serve as a comprehensive resource aimed at assisting software developers in understanding and effectively utilizing the Open Quantum Platform (OpenQP). The documentation includes detailed explanations, best practices, code samples, and reference material to streamline the development process.
+This page offers **developer guides**—a comprehensive resource designed to help software developers understand and efficiently use the **Open Quantum Platform (OpenQP)**. The documentation provides:
 
-One of the main philosophies behind OpenQP is to maximize "interoperability," as illustrated below:
+- **Detailed Explanations**: In-depth descriptions of key concepts and components.
+- **Best Practices**: Recommended approaches for optimal development.
+- **Code Samples**: Practical examples to illustrate usage and implementation.
+- **Reference Material**: Essential information to support your development process.
+
+A core philosophy of OpenQP is to maximize **interoperability**, ensuring that the platform can seamlessly integrate with other tools and systems, as demonstrated below:
 
 ![OQP_Framework](uploads/b37672fd7275979baffc23d63e25b9dd/OQP_Framework.png)
 
