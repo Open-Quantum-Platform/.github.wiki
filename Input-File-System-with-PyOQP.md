@@ -2,6 +2,140 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
 
 ## Full input sections and keywords
 
+Here’s a revised version of your manual with improved readability:
+
+---
+
+### General Keywords
+
+| **Keyword** | **Default** | **Description** |
+|-------------|-------------|-----------------|
+| **charge**  | 0           | Specifies the molecular charge. |
+| **basis**   | (none)      | Defines the basis set. |
+| **functional** | (none)  | Specifies the exchange-correlation functional. |
+| **method**  | hf          | Defines the quantum mechanical method. |
+| **runtype** | energy      | Indicates the type of calculation to perform. |
+| **system**  | (none)      | Defines the molecular geometry, which can be provided as coordinates or an external XYZ file. |
+| **system2** | (none)      | Specifies a second molecular geometry, if needed. |
+| **d4**      | False       | Enables or disables DFT-D4 correction. |
+
+### Initial Guess Settings
+
+| **Keyword**      | **Default** | **Description** |
+|------------------|-------------|-----------------|
+| **type**         | huckel      | Method for generating the initial guess. |
+| **file**         | (none)      | Name of the JSON checkpoint file. |
+| **file2**        | (none)      | Name of the second JSON checkpoint file. |
+| **save_mol**     | False       | Option to save a JSON file after the job is completed. |
+| **continue_geom** | False      | Specifies whether to use molecular geometry from a JSON file. |
+
+### Self-Consistent Field (SCF) Options
+
+| **Keyword**        | **Default** | **Description** |
+|--------------------|-------------|-----------------|
+| **type**           | rhf         | Type of SCF calculation. |
+| **maxit**          | 30          | Maximum number of SCF iterations. |
+| **maxdiis**        | 7           | Maximum size of the DIIS matrix. |
+| **diis_reset_mod** | 10          | Number of iterations before DIIS reset. |
+| **diis_reset_conv** | 0.005      | DIIS reset criteria based on error threshold. |
+| **diis_method_threshold** | 2.0 | Threshold for switching between DIIS methods. |
+| **diis_type**      | cdiis       | Default DIIS method. |
+| **vdiis_cdiis_switch** | 0.3     | Threshold for selecting cDIIS. |
+| **vdiis_vshift_switch** | 0.003  | Threshold for applying vshift. |
+| **vshift_cdiis_switch** | 0.3    | Threshold for cDIIS with vshift. |
+| **vshift**         | 0.0         | VSHIFT value. |
+| **mom**            | False       | Enables the Maximum Overlap Method (MOM). |
+| **mom_switch**     | 0.003       | MOM activation threshold based on DIIS error. |
+| **multiplicity**   | 1           | Specifies the multiplicity for SCF. |
+| **conv**           | 1.0e-6      | Convergence criteria for DIIS. |
+| **incremental**    | True        | Enables incremental Fock build. |
+| **init_scf**       | no          | Initial SCF setting. |
+| **init_it**        | 0           | Initial iteration count. |
+| **save_molden**    | True        | Option to save a Molden file. |
+
+### DFT Grid Settings
+
+| **Keyword**      | **Default** | **Description** |
+|------------------|-------------|-----------------|
+| **hfscale**      | -1.0        | Exact exchange scale factor. |
+| **cam_flag**     | False       | Enables CAM functional. |
+| **cam_alpha**    | -1.0        | Alpha parameter for CAM. |
+| **cam_beta**     | -1.0        | Beta parameter for CAM. |
+| **cam_mu**       | -1.0        | Mu parameter for CAM. |
+| **rad_type**     | mhl         | Type of radial grid. |
+| **rad_npts**     | 50          | Number of radial grid points. |
+| **ang_npts**     | 194         | Number of angular grid points. |
+| **partfun**      | ssf         | Partition function type in grid-based DFT. |
+| **pruned**       | sg1         | Pruning method. |
+| **grid_ao_pruned** | True      | Enables AO-based pruning. |
+| **grid_ao_threshold** | 1.0e-15 | Threshold for AO pruning. |
+| **grid_ao_sparsity_ratio** | 0.9 | Sparsity ratio for AO pruning. |
+
+### Time-Dependent Hartree-Fock (TDHF) Options
+
+| **Keyword**        | **Default** | **Description** |
+|--------------------|-------------|-----------------|
+| **type**           | rpa         | Type of TDHF calculation. |
+| **maxit**          | 50          | Maximum number of Davidson iterations. |
+| **maxit_zv**       | 50          | Maximum number of Z-vector iterations. |
+| **multiplicity**   | 1           | Spin multiplicity. |
+| **conv**           | 1.0e-6      | Convergence criteria for Davidson. |
+| **nstate**         | 1           | Number of states to compute. |
+| **zvconv**         | 1.0e-6      | Convergence criteria for Z-vector. |
+| **nvdav**          | 50          | Number of Davidson vectors. |
+| **tlf**            | 2           | TLF method. |
+| **hfscale**        | -1.0        | Exact exchange scale factor. |
+| **cam_flag**       | False       | Enables CAM functional. |
+| **cam_alpha**      | -1.0        | Alpha parameter for CAM. |
+| **cam_beta**       | -1.0        | Beta parameter for CAM. |
+| **cam_mu**         | -1.0        | Mu parameter for CAM. |
+| **spc_coco**       | 1.0         | Spin-pair coupling parameter for closed and open virtual MOs (MRSF). |
+| **spc_ovov**       | -1.0        | Spin-pair coupling parameter for open virtual MOs (MRSF). |
+| **spc_coov**       | -1.0        | Spin-pair coupling parameter for closed and open virtual MOs (MRSF). |
+| **conf_threshold** | 5.0e-2      | Threshold for printing important configurations. |
+
+### Properties Calculation
+
+| **Keyword**      | **Default** | **Description** |
+|------------------|-------------|-----------------|
+| **scf_prop**     | el_mom,mulliken | Properties to calculate for the reference SCF. |
+| **td_prop**      | False       | Properties related to response theory. |
+| **grad**         | 0           | Specifies the state for gradient calculation. |
+| **nac**          | (none)      | States between which NAC is computed. |
+| **soc**          | (none)      | States between which SOC is computed (TBA). |
+| **export**       | False       | Export option. |
+| **title**        | (none)      | Title for the output. |
+| **back_door**    | False       | Enables backdoor settings. |
+
+### Optimization Options
+
+| **Keyword**        | **Default** | **Description** |
+|--------------------|-------------|-----------------|
+| **lib**            | scipy       | Optimization engine. |
+| **optimizer**      | bfgs        | Optimization algorithm. |
+| **step_size**      | 0.1         | Step size for optimization. |
+| **step_tol**       | 1e-2        | Tolerance for step size. |
+| **maxit**          | 30          | Maximum number of optimization iterations. |
+| **mep_maxit**      | 10          | Maximum iterations for MEP optimization. |
+| **rmsd_grad**      | 1e-4        | RMSD criteria for gradients. |
+| **rmsd_step**      | 1e-3        | RMSD criteria for step size. |
+| **max_grad**       | 3e-4        | Maximum gradient criteria. |
+| **max_step**       | 2e-3        | Maximum step size criteria. |
+| **istate**         | 0           | First state for optimization. |
+| **jstate**         | 1           | Second state for optimization. |
+| **energy_shift**   | 1e-6        | Energy shift criteria. |
+| **energy_gap**     | 1e-5        | Energy gap criteria. |
+| **meci_search**    | penalty     | Method for MECI searching. |
+| **pen_sigma**      | 1.0         | Sigma value for penalty method. |
+| **pen_alpha**      | 0.0         | Alpha value for penalty method. |
+| **pen_incre**      | 1.0         | Increment for penalty method. |
+| **gap_weight**     | 1.0         | Weight for energy gap in optimization. |
+| **init_scf**       | False       | Initial SCF option. |
+
+### DLFIND Options
+
+| **Keyword**        | **Default**
+
 [input] 
 | Keyword | Default | Description | 
 |---------|---------|-------------| 
