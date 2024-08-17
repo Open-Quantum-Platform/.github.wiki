@@ -1,28 +1,31 @@
-## The modules
-The **modules** are special subroutines that can perform certain tasks of quantum mechanical calculations. And the **modules** can be accessed from Python, C, C++ through C API interface. The following table lists all the **modules** of OpenQP.
+## The Modules
 
-| Fortran | Python | Description |
-| ------ | ------ | ------ |
-| apply_basis | oqp.apply_basis |  It sets up the basis sets for entire calculations. The data of basis sets are located under the basis_sets subdirectory. Each basis sets is its own file with the file extension of .bas. |
-| electric_moments | oqp.electric_moments |  It Computes electric moments of any electronic state. |
-| guess_hcore | oqp.guess_hcore |  It produces an initial guess on the basis of H core. |
-| guess_huckel | oqp.guess_huckel |  It produces an initial guess with Huckel. |
-| hf_dft_energy | oqp.hf_dft_energy | It is the main SCF driver for both HF and DFT. |
-| hf_dft_gradient | oqp.hf_dft_gradient |  It computes the gradient for both HF and DFT. |
-| tdhf_energy | oqp.tdhf_energy |  It is the main driver for the energy of TDDFT. |
-| sf_tdhf_energy | oqp.sf_tdhf_energy |  It is the main driver for the energy of SF-TDDFT. |
-| mrsf_tdhf_energy | oqp.mrsf_tdhf_energy |  It is the main driver for the energy of MRSF-TDDFT. |
-| tdhf_grad | oqp.tdhf_grad |  It computes the gradient of TDDFT. |
-| sf_grad | oqp.tdhf_grad |  It computes the gradient of SF-TDDFT. |
-| mrsf_grad | oqp.tdhf_grad |  It computes the gradient of MRSF-TDDFT. |
-| tdhf_z_vector | oqp.tdhf_z_vector |  It solves Z-Vector for TDDFT. |
-| sf_tdhf_z_vector | oqp.tdhf_z_vector |  It solves Z-Vector for SF-TDDFT. |
-| mrsf_tdhf_z_vector | oqp.tdhf_z_vector |  It solves Z-Vector for MRSF-TDDFT. |
-| population_analysis | oqp.population_analysis |  Mulliken and Lodin Population Analysis |
-| resp | oqp.resp | It computes ESP charges fitted by the modified Merz-Kollman method. |
+The **modules** in OpenQP are specialized subroutines designed to perform specific tasks related to quantum mechanical calculations. These modules can be accessed via Python, C, or C++ through a C API interface, making them highly versatile. The table below lists all the available **modules** in OpenQP, along with their corresponding Fortran and Python interfaces.
+
+| Fortran              | Python                | Description |
+|----------------------|-----------------------|-------------|
+| **apply_basis**      | oqp.apply_basis       | Sets up the basis sets for all calculations. The basis set data are located in the `basis_sets` subdirectory, with each set in its own `.bas` file. |
+| **electric_moments** | oqp.electric_moments  | Computes electric moments for any electronic state. |
+| **guess_hcore**      | oqp.guess_hcore       | Generates an initial guess based on the H core. |
+| **guess_huckel**     | oqp.guess_huckel      | Generates an initial guess using the Huckel method. |
+| **hf_dft_energy**    | oqp.hf_dft_energy     | The main SCF driver for both Hartree-Fock (HF) and Density Functional Theory (DFT) calculations. |
+| **hf_dft_gradient**  | oqp.hf_dft_gradient   | Computes the gradient for both HF and DFT calculations. |
+| **tdhf_energy**      | oqp.tdhf_energy       | The main driver for the energy calculations of Time-Dependent DFT (TDDFT). |
+| **sf_tdhf_energy**   | oqp.sf_tdhf_energy    | The main driver for the energy calculations of Spin-Flip TDDFT (SF-TDDFT). |
+| **mrsf_tdhf_energy** | oqp.mrsf_tdhf_energy  | The main driver for the energy calculations of Mixed-Reference SF-TDDFT (MRSF-TDDFT). |
+| **tdhf_grad**        | oqp.tdhf_grad         | Computes the gradient for TDDFT. |
+| **sf_grad**          | oqp.sf_grad           | Computes the gradient for SF-TDDFT. |
+| **mrsf_grad**        | oqp.mrsf_grad         | Computes the gradient for MRSF-TDDFT. |
+| **tdhf_z_vector**    | oqp.tdhf_z_vector     | Solves the Z-Vector equations for TDDFT. |
+| **sf_tdhf_z_vector** | oqp.sf_tdhf_z_vector  | Solves the Z-Vector equations for SF-TDDFT. |
+| **mrsf_tdhf_z_vector** | oqp.mrsf_tdhf_z_vector | Solves the Z-Vector equations for MRSF-TDDFT. |
+| **population_analysis** | oqp.population_analysis | Performs Mulliken and Löwdin population analysis. |
+| **resp**             | oqp.resp              | Computes ESP charges using the modified Merz-Kollman method. |
+
+## Polymorphism of Modules
+
+The **modules** in OpenQP exhibit polymorphism, meaning they can serve as subroutines in external programs written in various languages, including Python, Fortran, C, and C++. This versatility is made possible through the standalone library `liboqp.so`, enabling seamless integration into diverse computational workflows.
 
 
-## Polymorphism of modules
-The **modules** can be subroutines of external programs written in Python, Fortran, C, C++, etc via the standalone library of liboqp.so.
 
 [Going back to Developer Documentation](Developer's Documentation)
