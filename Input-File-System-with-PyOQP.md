@@ -88,11 +88,11 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
 [properties]
 | Keyword | Default | Description | 
 |---------|---------|-------------| 
-|scf_prop|el_mom,mulliken|| 
-|td_prop|False|| 
-|grad|0|| 
-|nac|''|| 
-|soc|''|| 
+|scf_prop|el_mom,mulliken|Properties of Reference SCF| 
+|td_prop|False|Properties of Response Theory | 
+|grad|0|The state that Gradient is computed.| 
+|nac|''|The states between the NAC is computed.| 
+|soc|''|The states between the SOC is computed. (TBA)| 
 |export|False|| 
 |title|''|| 
 |back_door|False|| 
@@ -100,21 +100,21 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
 [optimize] 
 | Keyword | Default | Description | 
 |---------|---------|-------------| 
-|lib|scipy|| 
-|optimizer|bfgs|| 
-|step_size|0.1|| 
-|step_tol|1e-2|| 
-|maxit|30|| 
-|mep_maxit|10|| 
-|rmsd_grad|1e-4|| 
-|rmsd_step|1e-3|| 
-|max_grad|3e-4|| 
-|max_step|2e-3|| 
-|istate|0|| 
-|jstate|1|| 
+|lib|scipy|Optimization Engine| 
+|optimizer|bfgs|Optimizer| 
+|step_size|0.1|Step Size| 
+|step_tol|1e-2|Step Tolerence| 
+|maxit|30|Maximum Iteration of Optimization| 
+|mep_maxit|10|Maximum iteration of MEP optimization| 
+|rmsd_grad|1e-4|Criteria of Gradient RMSD| 
+|rmsd_step|1e-3|Criteria of Gradient STEP| 
+|max_grad|3e-4|Criteria of Maximum Gradient| 
+|max_step|2e-3|Criteria of Gradient Step| 
+|istate|0|First State| 
+|jstate|1|Second State| 
 |energy_shift|1e-6|| 
 |energy_gap|1e-5|| 
-|meci_search|penalty|| 
+|meci_search|penalty|MECI Searching Method| 
 |pen_sigma|1.0|| 
 |pen_alpha|0.0|| 
 |pen_incre|1.0|| 
@@ -125,17 +125,17 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
 
 | Keyword | Default | Description | 
 |---------|---------|-------------| 
-|printl|2|| 
-|icoord|3||
-|opt|3|| 
+|printl|2|DLFIND Print Option Level| 
+|icoord|3|Geometry System during Optimization|
+|opt|3|Optimization Method| 
 |ims|0|| 
 
 [hess]
 | Keyword | Default | Description | 
 |---------|---------|-------------| 
-|type|numerical|| 
-|state|0||
-|dx|0.01|| 
+|type|numerical|Hessian Calculation Method| 
+|state|0|State|
+|dx|0.01|Numerical Difference| 
 |nproc|1|| 
 |read|False|| 
 |restart|False|| 
@@ -145,15 +145,15 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
 [nac]
 | Keyword | Default | Description | 
 |---------|---------|-------------| 
-|type|numerical|| 
-|dt|1|| 
-|dx|0.0001|| 
+|type|numerical|NAC Calculation Method| 
+|dt|1|Delta Time| 
+|dx|0.0001|Delta Length| 
 |bp|False|| 
 |nproc|1|| 
 |restart|False|| 
 |clean|False|| 
-|states|1 2|| 
-|alignreorder||
+|states|1 2|States Between NAC is computed.| 
+|alignreorder|MO and X Roroder Option|
 
 ## Details for keywords \\\*\\\*
 
