@@ -1,6 +1,6 @@
-## Below is the main Python script of a given input file.
+## Below is an Example Python script of a given input file.
 
-```
+```python
 #!/usr/bin/env python3
 '''OQP mini-app'''
 
