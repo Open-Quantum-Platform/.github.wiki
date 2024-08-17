@@ -6,7 +6,7 @@ Here’s a revised version of your manual with improved readability:
 
 ---
 
-### General Keywords
+### General Keywords [SYSTEM]
 
 | **Keyword** | **Default** | **Description** |
 |-------------|-------------|-----------------|
@@ -19,7 +19,7 @@ Here’s a revised version of your manual with improved readability:
 | **system2** | (none)      | Specifies a second molecular geometry, if needed. |
 | **d4**      | False       | Enables or disables DFT-D4 correction. |
 
-### Initial Guess Settings
+### Initial Guess Settings [GUESS]
 
 | **Keyword**      | **Default** | **Description** |
 |------------------|-------------|-----------------|
@@ -29,7 +29,7 @@ Here’s a revised version of your manual with improved readability:
 | **save_mol**     | False       | Option to save a JSON file after the job is completed. |
 | **continue_geom** | False      | Specifies whether to use molecular geometry from a JSON file. |
 
-### Self-Consistent Field (SCF) Options
+### Self-Consistent Field (SCF) Options [SCF]
 
 | **Keyword**        | **Default** | **Description** |
 |--------------------|-------------|-----------------|
@@ -53,7 +53,7 @@ Here’s a revised version of your manual with improved readability:
 | **init_it**        | 0           | Initial iteration count. |
 | **save_molden**    | True        | Option to save a Molden file. |
 
-### DFT Grid Settings
+### DFT Grid Settings [DFTGRID]
 
 | **Keyword**      | **Default** | **Description** |
 |------------------|-------------|-----------------|
@@ -71,7 +71,7 @@ Here’s a revised version of your manual with improved readability:
 | **grid_ao_threshold** | 1.0e-15 | Threshold for AO pruning. |
 | **grid_ao_sparsity_ratio** | 0.9 | Sparsity ratio for AO pruning. |
 
-### Time-Dependent Hartree-Fock (TDHF) Options
+### Time-Dependent Hartree-Fock (TDHF) Options [TDHF]
 
 | **Keyword**        | **Default** | **Description** |
 |--------------------|-------------|-----------------|
@@ -94,7 +94,7 @@ Here’s a revised version of your manual with improved readability:
 | **spc_coov**       | -1.0        | Spin-pair coupling parameter for closed and open virtual MOs (MRSF). |
 | **conf_threshold** | 5.0e-2      | Threshold for printing important configurations. |
 
-### Properties Calculation
+### Properties Calculation [Properties]
 
 | **Keyword**      | **Default** | **Description** |
 |------------------|-------------|-----------------|
@@ -107,7 +107,7 @@ Here’s a revised version of your manual with improved readability:
 | **title**        | (none)      | Title for the output. |
 | **back_door**    | False       | Enables backdoor settings. |
 
-### Optimization Options
+### Optimization Options [OPTIMIZE]
 
 | **Keyword**        | **Default** | **Description** |
 |--------------------|-------------|-----------------|
@@ -132,162 +132,43 @@ Here’s a revised version of your manual with improved readability:
 | **gap_weight**     | 1.0         | Weight for energy gap in optimization. |
 | **init_scf**       | False       | Initial SCF option. |
 
-### DLFIND Options
+### DLFIND Options [DLFIND]
 
-| **Keyword**        | **Default**
+| **Keyword** | **Default** | **Description** |
+|-------------|-------------|-----------------|
+| **printl**  | 2           | Level of detail in DLFIND output. |
+| **icoord**  | 3           | Coordinate system used during optimization. |
+| **opt**     | 3           | Optimization method selection. |
+| **ims**     | 0           | (No description provided) |
 
-[input] 
-| Keyword | Default | Description | 
-|---------|---------|-------------| 
-|charge| 0|Molecular Charge|
-|basis=||Basis Set|
-|functional||Exchange-Correlation Functional|
-|method|hf|Quantum Mechanical Method|
-|runtype|energy|Calculation Type| 
-|system||Molecular Geometry: It can be either a coordinate or external xyz file.|
-|system2||Molecular Geometry 2| 
-|d4|False|DFT-D4 Correction|
+### Hessian Calculation Options [HESS]
 
-[guess] 
-| Keyword | Default | Description | 
-|---------|---------|-------------| 
-|type|huckel|Initial Guess Method| 
-|file||Json File Name of Checkpoint File| 
-|file2||Second Json File Name of Checkpoint File| 
-|save_mol|False|Saving a Json File After Job Done|
-|continue_geom|False|Use Molecular Geometry from Json File| 
+| **Keyword**   | **Default** | **Description** |
+|---------------|-------------|-----------------|
+| **type**      | numerical   | Method for Hessian calculation. |
+| **state**     | 0           | Specifies the state for the calculation. |
+| **dx**        | 0.01        | Step size for numerical differentiation. |
+| **nproc**     | 1           | Number of processors to use. |
+| **read**      | False       | Option to read Hessian from a file. |
+| **restart**   | False       | Option to restart from a previous Hessian calculation. |
+| **temperature** | 298.15    | Temperature for thermodynamic calculations. |
+| **clean**     | False       | Option to clean up intermediate files. |
 
-[scf]
-| Keyword | Default | Description | 
-|---------|---------|-------------| 
-|type|rhf|SCF Type|
-|maxit|30|Maximum Iteration|
-|maxdiis|7|Maximum DIIS Matrix Size|
-|diis_reset_mod|10|DIIS Reset for Every MOD Iteration.|
-|diis_reset_conv|0.005|DIIS Reset will be performed if DIIS Error is not below this criteria.|
-|diis_method_threshold|2.0|Switching threshold between DIIS methods|
-|diis_type|cdiis|Default DIIS method|
-|vdiis_cdiis_switch|0.3|The threshold for selecting cDIIS |
-|vdiis_vshift_switch|0.003|The threshold for setting vshift|
-|vshift_cdiis_switch|0.3|The threshold for selecting cDIIS for vshift|
-|vshift|0.0|VSHIFT value|
-|mom|False|Maximum Overlap Method|
-|mom_switch|0.003|MOM turnon switch if DIIS error is below it.|
-|multiplicity|1|Multiplicity of SCF|
-|conv|1.0e-6|DIIS convergency criteria|
-|incremental|True|Incremental Fock Build|
-|init_scf|no||
-|init_it|0||
-|save_molden|True|Molden File Saving Option|
- 
-[dftgrid]
-| Keyword | Default | Description | 
-|---------|---------|-------------| 
-|hfscale|-1.0|Exact Exchange Scale| 
-|cam_flag|False|CAM Functional|
-|cam_alpha|-1.0|Alpha of CAM| 
-|cam_beta|-1.0|Beta of CAM| 
-|cam_mu-1.0|Mu of CAM| 
-|rad_type|mhl|Radial Grid Type| 
-|rad_npts|50|Radial Grid points| 
-|ang_npts|194|Angular Grid Points| 
-|partfun |ssf|partition function type in grid-based DFT| 
-|pruned|sg1|Pruning Method|
-|grid_ao_pruned|True|AO based Pruning| 
-|grid_ao_threshold|1.0e-15|AO Pruning Threshold|
-|grid_ao_sparsity_ratio|0.9|Sparsity Ratio of AO Pruning| 
+### Non-Adiabatic Coupling (NAC) Options [NAC]
 
-[tdhf] 
-| Keyword | Default | Description | 
-|---------|---------|-------------| 
-|type|rpa|Types of TDHF| 
-|maxit|50|Maximum Iteration of Davidson| 
-|maxit_zv|50|Maximum Iteration of Z-Vector| 
-|multiplicity|1|Spin Multiplicity| 
-|conv|1.0e-6|Convergency Critetia of Davidson| 
-|nstate|1|Number of States to be computed.| 
-|zvconv|1.0e-6|Sonvergency Criteria of Z-Vector| 
-|nvdav|50|| 
-|tlf|2|TLF Method| 
-|hfscale|-1.0|Exact Exchange Scale| 
-|cam_flag|False|CAM Functional|
-|cam_alpha|-1.0|Alpha of CAM| 
-|cam_beta|-1.0|Beta of CAM| 
-|cam_mu-1.0|Mu of CAM| 
-|spc_coco|1.0|Spin-pair coupling parameter MRSF (C=closed, O=open, V=virtual MOs)|
-|spc_ovov|-1.0|Spin-pair coupling parameter MRSF (C=closed, O=open, V=virtual MOs)| 
-|spc_coov|-1.0|Spin-pair coupling parameter MRSF (C=closed, O=open, V=virtual MOs)| 
-|conf_threshold|5.0e-2|Printout Criteria of Important Configuration| 
+| **Keyword**   | **Default** | **Description** |
+|---------------|-------------|-----------------|
+| **type**      | numerical   | Method for NAC calculation. |
+| **dt**        | 1           | Time step for NAC calculation. |
+| **dx**        | 0.0001      | Step size for coordinate displacement. |
+| **bp**        | False       | (No description provided) |
+| **nproc**     | 1           | Number of processors to use. |
+| **restart**   | False       | Option to restart NAC calculation. |
+| **clean**     | False       | Option to clean up intermediate files. |
+| **states**    | 1 2         | Specifies the states between which NAC is computed. |
+| **alignreorder** | (none)   | Option to reorder molecular orbitals (MO) and X components. |
 
-[properties]
-| Keyword | Default | Description | 
-|---------|---------|-------------| 
-|scf_prop|el_mom,mulliken|Properties of Reference SCF| 
-|td_prop|False|Properties of Response Theory | 
-|grad|0|The state that Gradient is computed.| 
-|nac|''|The states between the NAC is computed.| 
-|soc|''|The states between the SOC is computed. (TBA)| 
-|export|False|| 
-|title|''|| 
-|back_door|False|| 
 
-[optimize] 
-| Keyword | Default | Description | 
-|---------|---------|-------------| 
-|lib|scipy|Optimization Engine| 
-|optimizer|bfgs|Optimizer| 
-|step_size|0.1|Step Size| 
-|step_tol|1e-2|Step Tolerence| 
-|maxit|30|Maximum Iteration of Optimization| 
-|mep_maxit|10|Maximum iteration of MEP optimization| 
-|rmsd_grad|1e-4|Criteria of Gradient RMSD| 
-|rmsd_step|1e-3|Criteria of Gradient STEP| 
-|max_grad|3e-4|Criteria of Maximum Gradient| 
-|max_step|2e-3|Criteria of Gradient Step| 
-|istate|0|First State| 
-|jstate|1|Second State| 
-|energy_shift|1e-6|| 
-|energy_gap|1e-5|| 
-|meci_search|penalty|MECI Searching Method| 
-|pen_sigma|1.0|| 
-|pen_alpha|0.0|| 
-|pen_incre|1.0|| 
-|gap_weight|1.0|| 
-|init_scf|False|| 
-
-[dlfind] 
-
-| Keyword | Default | Description | 
-|---------|---------|-------------| 
-|printl|2|DLFIND Print Option Level| 
-|icoord|3|Geometry System during Optimization|
-|opt|3|Optimization Method| 
-|ims|0|| 
-
-[hess]
-| Keyword | Default | Description | 
-|---------|---------|-------------| 
-|type|numerical|Hessian Calculation Method| 
-|state|0|State|
-|dx|0.01|Numerical Difference| 
-|nproc|1|| 
-|read|False|| 
-|restart|False|| 
-|temperature|298.15|| 
-|clean|False|| 
-
-[nac]
-| Keyword | Default | Description | 
-|---------|---------|-------------| 
-|type|numerical|NAC Calculation Method| 
-|dt|1|Delta Time| 
-|dx|0.0001|Delta Length| 
-|bp|False|| 
-|nproc|1|| 
-|restart|False|| 
-|clean|False|| 
-|states|1 2|States Between NAC is computed.| 
-|alignreorder|MO and X Roroder Option|
 
 ## Details for keywords \\\*\\\*
 
