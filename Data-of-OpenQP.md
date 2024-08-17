@@ -2,7 +2,7 @@ Combining high-performance compiled languages with the flexible Python environme
 
 To tackle this challenge, we first define a structured data type, **information**, which encompasses all the fundamental *scalar* data needed by **OpenQP**. The Fortran definition of **information** is shown below, where each element is also a structured data type. This **information** is initially allocated in the Python layer as **mol**, as depicted in Fig. below. Instead of passing individual data through arguments, its handler is passed to Fortran via the C API. By using a single structured data type, **mol**, the complexities of data exchange are minimized, thereby simplifying workflow extension. With this handler, the Fortran layer can directly read from and write to **mol**. Consequently, the calculation results from Fortran modules are saved in **mol**, making them immediately accessible from the Python environment without needing to pass data through a sequence of arguments.
 
-![sharing_dynamic_memory](uploads/4517fd8792d0e7af2b5cfb56b6495e9b/sharing_dynamic_memory.png)
+![sharing_memory](uploads/a0c7c2dacf4bf21f392ac0b2ce3e6d28/sharing_memory.png)
 
 The derived `information` type is defined in `source/types.F90` as follows:
 
