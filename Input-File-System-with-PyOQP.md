@@ -42,6 +42,11 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
  save_molden=True
 
 [dftgrid]
+ hfscale=-1.0
+ cam_flag=False
+ cam_alpha=-1.0
+ cam_beta=-1.0
+ cam_mu=-1.0
  rad_type=mhl
  rad_npts=50
  ang_npts=194
@@ -54,14 +59,21 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
 [tdhf]
  type='rpa'
  maxit=50
- maxit+zv=50
- maxdiis=7
+ maxit_zv=50
  multiplicity=1
  conv=1.0e-6
  nstate=1
  zvconv=1.0e-10
  nvdav=50 
  tlf=2
+ hfscale=-1.0
+ cam_alpha=-1.0
+ cam_beta=-1.0
+ cam_mu=-1.0
+ spc_coco=-1.0
+ spc_ovov=-1.0
+ spc_coov=-1.0
+ conf_threshold=5.0e-2
 
 [properties]
  scf_prop='el_mom,mulliken'
@@ -71,6 +83,7 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
  soc=''
  export=False 
  title=''
+ back_door=False
 
 [optimize]
  lib=scipy
@@ -107,6 +120,20 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
  nproc=1
  read=False
  restart=False
+ temperature=298.15
+ clean=False
+
+[nac]
+ type=numerical
+ dt=1
+ dx=0.0001
+ bp=False
+ nproc=1
+ restart=False
+ clean=False
+ states=1 2
+ align=reorder
+
 </pre>
 
 ## Details for keywords **
