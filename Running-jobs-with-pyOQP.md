@@ -6,11 +6,8 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
 
       openqp input
 
-2. run oqp with Python script
 
-      $OPENQP_ROOT/bin/oqp_runner.py input
-
-3. import in Python
+2. import in Python
 
       ```
       from oqp.oqp import QOP
