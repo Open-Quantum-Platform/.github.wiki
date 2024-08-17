@@ -2,9 +2,6 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
 
 ## Full input sections and keywords
 
-Here’s a revised version of your manual with improved readability:
-
----
 
 ### General Keywords [SYSTEM]
 
