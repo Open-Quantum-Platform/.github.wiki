@@ -167,70 +167,59 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
 
 
 
-## Details for keywords \\\*\\\*
+## Details for keywords
 
 ### \[input\]
 
-input section handle the basic information of molecular system
+The **input** section manages the fundamental information about the molecular system.
 
-- charge // set the total charge
+- **charge**: Specifies the total molecular charge.
+  - **Default**: `0`
 
-  ```
-  default is 0
-  ```
-- basis // set the basis set
+- **basis**: Sets the basis set for the calculation.
+  - **Details**: Check available options in the `opq/share/basis_sets` directory.
+  - **Default**: *None* (no default value)
 
-  ```
-  check options in opq/share/basis_sets
-  no default value
-  ```
-- functional // set the functional
+- **functional**: Defines the functional to be used.
+  - **Details**: Use DTCAM-TUNE for tuning and optimizing the functionals. For more information, visit the [DTCAM-Functionals](DTCAM-Functionals) page. Special functionals like DTCAM-VEE, DTCAM-AEE, DTCAM-XI, DTCAM-XIV, DTCAM-VAEE are available.
+  - **Default**: *None* (will default to Hartree-Fock if not set)
 
-  DTCAM-TUNE for tuning and optimizing the functionals. For more details, visit the [DTCAM- Functionals](DTCAM-Functionals) page. (Special functionals like DTCAM-VEE, DTCAM-AEE, DTCAM-XI, DTCAM-XIV, DTCAM-VAEE are available).
+- **method**: Specifies the type of HF/DFT calculation to perform.
+  - **Options**:
+    - `hf`: Time-independent calculations, including HF and DFT. *(Default)*
+    - `tdhf`: Time-dependent calculations, including TDDFT and MRSF-TDDFT.
 
-  ```
-  check options in libxc list
-  default is empty, which will do Hartree-Fork.
-  
-  ```
-- method // choose the type of HF/DFT calculation
+- **runtype**: Selects the type of OQP calculation to perform.
+  - **Options**:
+    - `energy`: Single-point energy calculation. *(Default)*
+    - `grad`: Single-point energy calculation along with gradients.
+    - `hess`: Frequency calculation.
+    - `nac`: Non-adiabatic coupling calculation.
+    - `nacme`: Computes NAC along the distortion `dt`.
+    - `soc`: Spin-orbit coupling calculation. *(Not available yet)*
+    - `optimize`: Local minimum geometry optimization.
+    - `meci`: Minimum energy conical intersection optimization.
+    - `mep`: Minimum energy path calculation.
+    - `ts`: Transition state optimization.
+    - `neb`: Nudged elastic band calculation. *(Not available yet)*
 
-  ```
-  hf         time-independent calculations, HF, DFT (default)
-  tdhf       timd-dependent calculation, TDDFT, MRSF-TDDFT
-  ```
-- runtype // choose the type of oqp calculation
+- **system**: Specifies the molecular structure or the XYZ file containing it.
+  - **Options**:
+    - `system=filename.xyz`: Opens a specified XYZ file.
+    - Alternatively, you can input coordinates directly in the next lines as shown below:
+      ```
+      system=
+           O  -0.0000000000   0.0000000000  -0.0410615540
+           H  -0.5331943294   0.5331943294  -0.6144692230
+           H   0.5331943294  -0.5331943294  -0.6144692230
+      ```
 
-  ```
-  energy     single-point energy (default)
-  grad       single-point energy and gradients
-  hess       frequency calculation 
-  nac        non-adiabatic coupling
-  nacme      computes NAC along the distortion dt 
-  soc        spin-orbit coupling (not available yet)
-  optimize   local minimum geometry optimization
-  meci       minimum energy conical intersection optimization
-  mep        minimum energy path calculation
-  ts         transition state optimization
-  neb        nudge elastic band calculation (not available yet)
-  ```
-- system // specify molecular structure or xyz file
+- **d4**: Applies DFT-D4 dispersion correction.
+  - **Options**:
+    - `False`: Do not compute DFT-D4 corrections based on the functional. *(Default)*
+    - `True`: Compute DFT-D4 corrections for energy and gradients. Note that some functionals may not be supported.
 
-  ```
-  system=filename.xyz  open a xyz file
-  
-  or input coordinate in the next line as the following
-  system=
-       O  -0.0000000000   0.0000000000  -0.0410615540
-       H  -0.5331943294   0.5331943294  -0.6144692230
-       H   0.5331943294  -0.5331943294  -0.6144692230
-  ```
-- d4 // apply DFTD4 dispersion correction
 
-  ```
-      False      do not compute DFTD4 corrections according to functional (default)
-      True       compute DFTD4 corrections for energy and gradients. some functional might not be supported
-  ```
 
 ### \[guess\]
 
