@@ -1,6 +1,7 @@
 ## The Modules
 
-The **modules** in OpenQP are specialized subroutines designed to perform specific tasks related to quantum mechanical calculations. These modules can be accessed via Python, C, or C++ through a C API interface, making them highly versatile. The table below lists all the available **modules** in OpenQP, along with their corresponding Fortran and Python interfaces.
+Building on the **OpenQP** base library, specialized quantum chemistry functions, referred to as **modules** in this document, have been developed. These modules include energy and gradient calculations for HF, DFT, TDDFT, SF-TDDFT, and MRSF-TDDFT theories, along with their associated routines. Detailed descriptions of these representative **modules** can be found in the **OpenQP** manuals \[OQP\]. They are directly accessible through scripting languages, allowing for seamless integration with third-party modules and software with minimal customization.
+
 
 | Fortran              | Python                | Description |
 |----------------------|-----------------------|-------------|
