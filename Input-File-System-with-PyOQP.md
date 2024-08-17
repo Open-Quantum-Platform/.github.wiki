@@ -223,421 +223,307 @@ The **input** section manages the fundamental information about the molecular sy
 
 ### \[guess\]
 
-guess section handle the guess orbitals
+The **guess** section handles the guess orbitals.
 
-- type // choose the type of guess orbital
+- **type**: Choose the type of guess orbital.
+  - **Options**:
+    - `huckel`: Huckel guess. *(Default)*
+    - `hcore`: Hcore guess.
+    - `model`: Read orbitals from a Molden file.
+    - `json`: Load data from a JSON file.
 
-  ```
-  huckel     huckel guess (default)
-  hcore      hcore guess
-  model      read orbital from molden
-  json       load data from json
-  ```
-- file // set the guess orbital or data file
+- **file**: Specify the guess orbital or data file.
+  - **Details**: Provide the name or absolute path to the Molden or JSON file.
 
-  ```
-  filename   name or absolute path to molden or json file
-  ```
-- save_mol // save complete data to a json file
+- **save_mol**: Save complete data to a JSON file.
+  - **Options**:
+    - `True`: Save the complete calculation data to a JSON file.
+    - `False`: Do not save data. *(Default)*
 
-  ```
-  True       save complete calculation data to json file
-  False      do not save data (default)
-  ```
-- continue_geom // choose structure for calculations
-
-  ```
-  True       use the structure saved in the json file
-  False      use the input structure (default)
-  ```
+- **continue_geom**: Choose the structure for calculations.
+  - **Options**:
+    - `True`: Use the structure saved in the JSON file.
+    - `False`: Use the input structure. *(Default)*
 
 ### \[scf\]
 
-scf section handle the time-independent calculations
+The **scf** section handles time-independent calculations.
 
-- type // choose the type of wavefunction
+- **type**: Choose the type of wavefunction.
+  - **Options**:
+    - `rhf`: Restricted Hartree-Fock/Kohn-Sham. *(Default)*
+    - `uhf`: Unrestricted Hartree-Fock/Kohn-Sham.
+    - `rohf`: Restricted Open Hartree-Fock/Kohn-Sham.
 
-  ```
-  rhf        restricted Hartree-Fork/Kohn-Sham (default)
-  uhf        unrestricted Hartree-Fork/Kohn-Sham
-  rohf       restricted Hartree-Fork/Kohn-Sham
-  ```
-- maxit // set the maximum number of SCF iterations
+- **maxit**: Set the maximum number of SCF iterations.
+  - **Default**: `30`
 
-  ```
-  30 (default)
-  ```
-- maxdiis // set the maximum number of dimensions of DIIS Converger
+- **maxdiis**: Set the maximum number of dimensions for the DIIS converger.
+  - **Default**: `7`
 
-  ```
-  7 (default)
-  ```
-- diis_reset_mod // the number of every diis_reset_mod iteration before checking DIIS reset
+- **diis_reset_mod**: Specify the number of iterations before checking for a DIIS reset.
+  - **Default**: `10`
 
-  ```
-  10 (default)
-  ```
-- diis_reset_conv // the threshold for DIIS reset
+- **diis_reset_conv**: Set the threshold for the DIIS reset.
+  - **Default**: `0.005`
 
-  ```
-  0.005 (default)
-  ```
-- multiplicity // set the multiplicity of the reference state
+- **multiplicity**: Set the multiplicity of the reference state.
+  - **Default**: `1`
 
-  ```
-  1 (default)
-  ```
-- conv // set energy convergence
+- **conv**: Set the energy convergence criteria.
+  - **Default**: `1.0e-6`
 
-  ```
-  1.0e-6 (default)
-  ```
-- incremental // use incremental Fork method
+- **incremental**: Use the incremental Fock method.
+  - **Options**:
+    - `True`: Use the incremental method. *(Default)*
+    - `False`: Do not use the incremental method.
 
-  ```
-  True       use the incremental method (default)
-  False      do not use the incremental method
-  ```
-- init_scf // do initial SCF iteration to help convergence
+- **init_scf**: Perform an initial SCF iteration to aid convergence.
+  - **Options**:
+    - `rhf`: Perform an initial RHF-type HF calculation, regardless of the functional.
+    - `uhf`: Perform an initial UHF-type HF calculation, regardless of the functional.
+    - `rohf`: Perform an initial ROHF-type HF calculation, regardless of the functional.
+    - `rks`: Perform an initial RKS-type DFT calculation according to the functional.
+    - `uks`: Perform an initial UKS-type DFT calculation according to the functional.
+    - `roks`: Perform an initial ROKS-type DFT calculation according to the functional.
+    - `no`: Do not perform an initial SCF iteration. *(Default)*
 
-  ```
-  rhf        do initial RHF type HF calculation, regardless the functional
-  uhf        do initial UHF type HF calculation, regardless the functional
-  rohf       do initial ROHF type HF calculation, regardless the functional
-  rks        do initial RKS type DFT calculation according to the functional
-  uks        do initial UKS type DFT calculation according to the functional
-  roks       do initial ROKS type DFT calculation according to the functional
-  no         do not do initial SCF iteration (default)
-  ```
-- init_it // set the maximum number of initial SCF iteration
+- **init_it**: Set the maximum number of initial SCF iterations.
+  - **Default**: `0`
 
-  ```
-  0 (default)
-  ```
-- save_molden // save orbitals
-
-  ```
-  True       save orbitals to a molden file
-  False      do not save orbitals
-  ```
+- **save_molden**: Save orbitals.
+  - **Options**:
+    - `True`: Save orbitals to a Molden file.
+    - `False`: Do not save orbitals.
 
 ### \[dftgrid\]
 
-dftgrid section handle the accuracy of the DFT calculations
+The **dftgrid** section handles the accuracy of DFT calculations.
 
-- rad_type // choose the radial point sampling methods for electronic integrals
+- **rad_type**: Choose the radial point sampling method for electronic integrals.
+  - **Default**: `mhl`
 
-  ```
-  mhl (default)
-  ```
-- rad_npts // set the number of radial point for electronic integrals
+- **rad_npts**: Set the number of radial points for electronic integrals.
+  - **Default**: `50`
 
-  ```
-  50 (default)
-  ```
-- ang_npts // set the number of angular point for electronic integrals
+- **ang_npts**: Set the number of angular points for electronic integrals.
+  - **Default**: `194`
 
-  ```
-  194 (default)
-  ```
-- partfun // choose the partition function for electronic integrals
+- **partfun**: Choose the partition function for electronic integrals.
+  - **Default**: `ssf`
 
-  ```
-  ssf (default)
-  ```
-- pruned // choose orbital prune method for electronic integrals
-
-  ```
-  empty      no prune
-  sg1        SG-1 prune (default)
-  ao         prune atomic orbital
-  ```
+- **pruned**: Choose the orbital pruning method for electronic integrals.
+  - **Options**:
+    - `empty`: No pruning.
+    - `sg1`: SG-1 pruning. *(Default)*
+    - `ao`: Prune atomic orbitals.
 
 ### \[tdhf\]
 
-tdhf section handle the time-dependent calculations
+The **tdhf** section handles time-dependent calculations.
 
-- type // choose the type of time-dependent wavefunction
+- **type**: Choose the type of time-dependent wavefunction.
+  - **Options**:
+    - `rpa`: Use Random Phase Approximation. *(Default)*
+    - `tda`: Use Tam-Dancoff Approximation.
+    - `sf`: Use Spin-Flip.
+    - `mrsf`: Use Mixed-Reference Spin-Flip.
 
-  ```
-  rpa        use random phase approximation (default)
-  tda        use Tam-Dancoff  approximation
-  sf         use spin-flip
-  mrsf       use mixed-reference spin-flip
-  ```
-- maxit // set the maximum number CI iterations
+- **maxit**: Set the maximum number of CI iterations.
+  - **Default**: `50`
 
-  ```
-  50 (default)
-  ```
-- multiplicity // set the multiplicity of the response state
+- **multiplicity**: Set the multiplicity of the response state.
+  - **Default**: `1`
 
-  ```
-  1 (default)
-  ```
-- conv // set the energy convergence for the response state
+- **conv**: Set the energy convergence criteria for the response state.
+  - **Default**: `1.0e-6`
 
-  ```
-  1.0e-6 (default)
-  ```
-- nstate // set the number of response state
+- **nstate**: Set the number of response states to compute.
+  - **Default**: `1`
 
-  ```
-  1 (default)
-  ```
-- zvconv // set the convergence of Z-vector calculation
+- **zvconv**: Set the convergence criteria for Z-vector calculation.
+  - **Default**: `1.0e-10`
 
-  ```
-  1.0e-10 (default)
-  ```
-- nvdav // set the dimension of the Davidson subspace
-
-  ```
-  50 (default)
-  ```
+- **nvdav**: Set the dimension of the Davidson subspace.
+  - **Default**: `50`
 
 ### \[properties\]
 
-properties section handle the property calculation
+The **properties** section handles property calculations.
 
-- scf_prop // compute reference state properties
+- **scf_prop**: Compute properties of the reference state.
+  - **Options**:
+    - `el_mom`: Electronic momentum.
+    - `mulliken`: Mulliken charges.
+  - **Default**: `scf_prop=el_mom,Mulliken` (computes both)
 
-  ```
-  el_mom     electronic momentum
-  mulliken   mulliken charges
-  
-  scf_prop=el_mom,Mulliken will compute both (default)
-  ```
-- td_prop // compute response state properties
+- **td_prop**: Compute properties of the response state.
+  - **Options**:
+    - `True`: Compute electronic properties for the response state. *(Not available yet)*
+    - `False`: Do not compute electronic properties for the response state.
 
-  ```
-  True       compute the electronic properties for response state (not available yet)
-  False      do not compute the electronic properties for response state
-  ```
-- grad // compute the gradient for given states
+- **grad**: Compute the gradient for specified states.
+  - **Options**:
+    - `0`: The reference state. *(Default)*
+    - `1,2,3`: The first, second, and third response states.
+  - **Note**: Currently, time-dependent calculations (`[input]method=tdhf`) do not compute gradients for the reference state (`grad=0`).
 
-  ```
-  0           the reference state (default)
-  1,2,3       the first, second and third response states
-  
-  currently, time-dependent calculations ([input]method=tdhf) do not compute
-  the gradients for reference state (grad=0)
-  ```
-- nac // compute non-adiabatic coupling for two given states
+- **nac**: Compute non-adiabatic coupling for two specified states.
+  - **Note**: *(Not available yet)*
 
-  ```
-  not available yet
-  ```
-- soc // compute the spin-orbit coupling for two given states
+- **soc**: Compute spin-orbit coupling for two specified states.
+  - **Note**: *(Not available yet)*
 
-  ```
-  not available yet
-  ```
-- export // save the computed data to text files
-
-  ```
-  True        save the energies, gradients
-  False       do not save data
-  ```
+- **export**: Save the computed data to text files.
+  - **Options**:
+    - `True`: Save energies, gradients, etc.
+    - `False`: Do not save data.
 
 ### \[optimize\]
 
-optimize section handle the geometry optimization
+The **optimize** section handles geometry optimization.
 
-- lib // choose the optimization library
+- **lib**: Choose the optimization library.
+  - **Options**:
+    - `scipy`: Use the `scipy.optimize` library. *(Default)*
+    - `dlfind`: Use the DL-FIND library.
 
-  ```
-  scipy       use scipy.optimize library (default)
-  dlfind      use DL-FIND library
-  ```
-- optimizer // choose the scipy optimizer
+- **optimizer**: Choose the scipy optimizer.
+  - **Options**:
+    - `bfgs`: Use the BFGS method. *(Default)*
+    - `cg`: Use Conjugate Gradient.
+    - `l-bfgs-b`: Use L-BFGS-b method.
+    - `newton-cg`: Use Newton Conjugate Gradient.
 
-  ```
-  bfgs        use BFGS method (default)
-  cg          use conjugated gradient
-  l-bfgs-b    use L-BFGS-b method
-  newton-cg   use Netown conjugated gradient
-  ```
-- step_size // set the radius of the constraining hypersphere from the starting structure
+- **step_size**: Set the radius of the constraining hypersphere from the starting structure.
+  - **Default**: `0.1` (the largest distance between the mass-weighted coordinates)
 
-  ```
-  0.1         the largest distance between the mass-weighted coordinates (default)
-  ```
-- step_tol // set the threshold for the radius on a hypersphere from the starting structure
+- **step_tol**: Set the threshold for the radius on a hypersphere from the starting structure.
+  - **Default**: `1e-2` (the smallest distance between the mass-weighted coordinates)
 
-  ```
-  1e-2        the smallest distance between the mass-weighted coordinates (default)
-  ```
-- maxit // the maximum number of geometry optimization iterations
+- **maxit**: Set the maximum number of geometry optimization iterations.
+  - **Default**: `30`
 
-  ```
-  30 (defult)
-  ```
-- mep_maxit // the maximum number of mep steps
+- **mep_maxit**: Set the maximum number of MEP steps.
+  - **Default**: `10`
 
-  ```
-  10 (default)
-  ```
-- rmsd_grad // convergence threshold for rmsd of gradients
+- **rmsd_grad**: Set the convergence threshold for RMSD of gradients.
+  - **Default**: `1e-4`
 
-  ```
-  1e-4 (default)
-  ```
-- rmsd_step // convergence threshold for rmsd of structure changes
+- **rmsd_step**: Set the convergence threshold for RMSD of structure changes.
+  - **Default**: `1e-3`
 
-  ```
-  1e-3 (default)
-  ```
-- max_grad // convergence threshold for max of gradients
+- **max_grad**: Set the convergence threshold for the maximum gradient.
+  - **Default**: `3e-4`
 
-  ```
-  3e-4 (default)
-  ```
-- max_step // convergence threshold for max of structure changes
+- **max_step**: Set the convergence threshold for the maximum structure changes.
+  - **Default**: `2e-3`
 
-  ```
-  2e-3 (default)
-  ```
-- istate // choose the state for single state optimization
+- **istate**: Choose the state for single-state optimization.
+  - **Default**: `1`
 
-  ```
-  1 (default)
-  ```
-- jstate // choose the second state for conical intersection optimization
+- **jstate**: Choose the second state for conical intersection optimization.
+  - **Default**: `2`
 
-  ```
-  2 (default)
-  ```
-- energy_shift // convergence threshold for electronic energy changes
+- **energy_shift**: Set the convergence threshold for electronic energy changes.
+  - **Default**: `1e-6`
 
-  ```
-  1e-6 (default)
-  ```
-- energy_gap // convergence threshold for the energy gap changes
+- **energy_gap**: Set the convergence threshold for energy gap changes.
+  - **Default**: `1e-5`
 
-  ```
-  1e-5 (default)
-  ```
-- meci-search // choose the algorithm for conical intersection optimization
+- **meci-search**: Choose the algorithm for conical intersection optimization.
+  - **Options**:
+    - `penalty`: Use the modified penalty method. *(Default)*
+    - `ubp`: Use the Update Branching Plane method.
+    -
 
-  ```
-  penalty    use the modified penalty method (default)
-  ubp        use the update branching plane method
-  hybrid     use the penalty function then switch to ubp after energy gap is lower than the threshold
-  ```
-- pen_sigma // set the sigma in the penalty function
+ `hybrid`: Use the penalty function, then switch to `ubp` after the energy gap is below the threshold.
 
-  ```
-  1.0 (defaut)
-  ```
-- pen_alpha // set the alpha in the penalty function
+- **pen_sigma**: Set the sigma in the penalty function.
+  - **Default**: `1.0`
 
-  ```
-  0.0 (default)
-  ```
-- pen_incre // set the incremental factor in the penalty function
+- **pen_alpha**: Set the alpha in the penalty function.
+  - **Default**: `0.0`
 
-  ```
-  1.0 (default)
-  ```
-- init_scf // do initial SCF iteration during geometry optimization
+- **pen_incre**: Set the incremental factor in the penalty function.
+  - **Default**: `1.0`
 
-  ```
-  True       do initial SCF iterations in every optimization step
-  False      do not do initial SCF iterations after the first optimization step
-  ```
+- **init_scf**: Perform initial SCF iterations during geometry optimization.
+  - **Options**:
+    - `True`: Perform initial SCF iterations at every optimization step.
+    - `False`: Do not perform initial SCF iterations after the first optimization step.
 
 ### \[dlfind\]
 
-dlfind section handle the DL-FIND library for geometry optimization
+The **dlfind** section handles the DL-FIND library for geometry optimization.
 
-- printl // set the DL-FIND printing level
+- **printl**: Set the DL-FIND printing level.
+  - **Default**: `2`
 
-  ```
-  2 (default)
-  ```
-- icoord // choose the coordinate
+- **icoord**: Choose the coordinate system.
+  - **Options**:
+    - `0`: Cartesian coordinates.
+    - `1`: Hybrid delocalized internal coordinates, primitive internal coordinate scheme.
+    - `2`: Hybrid delocalized internal coordinates, total connection scheme.
+    - `3`: Delocalized internal coordinates, primitive internal coordinate scheme. *(Default)*
+    - `4`: Delocalized internal coordinates, total connection scheme.
+    - `10–14`: Lagrange–Newton conical intersection search, with the second digit referring to the above options.
 
-  ```
-  0          Cartesian
-  1          hybrid delocalized internal coordinates, primitive internal coordinate scheme
-  2          hybrid delocalized internal coordinates, total connection scheme
-  3          delocalized internal coordinates, primitive internal coordinate scheme (default)
-  4          delocalized internal coordinates, total connection scheme
-  10–14      Lagrange–Newton conical intersection search, with 2nd digit referring to above options
-  ```
-- iopt // choose the optimization job
+- **iopt**: Choose the optimization method.
+  - **Options**:
+    - `0`: Steepest descent.
+    - `1`: Polak-Ribiere Conjugate Gradient with automatic restart.
+    - `2`: Polak-Ribiere Conjugate Gradient with restart every 10 steps.
+    - `3`: L-BFGS method. *(Default)*
+    - `9`: P-RFO, for transition state searches. *(Requires `[input]runtype=ts`)*
 
-  ```
-  0          steepest descent
-  1          Polak-Ribiere conjugate gradient w/ automatic restart
-  2          Polak-Ribiere conjugate gradient w/ restart every 10 steps
-  3          L-BGFS (default)
-  9          P-RFO, for transition state searches, require [input]runtype=ts
-  ```
-- ims // set the multistate gradient calculations
-
-  ```
-  0          single-state calculation (default)
-  1          conical intersection optimization with penalty function algorithm, require [input]runtype=meci
-  2          conical intersection optimization with gradient projection algorithm, require [input]runtype=meci
-  3          conical intersection optimization with Lagrange–Newton algorithm, require [input]runtype=meci
-  ```
+- **ims**: Set the multistate gradient calculations.
+  - **Options**:
+    - `0`: Single-state calculation. *(Default)*
+    - `1`: Conical intersection optimization with penalty function algorithm. *(Requires `[input]runtype=meci`)* 
+    - `2`: Conical intersection optimization with gradient projection algorithm. *(Requires `[input]runtype=meci`)* 
+    - `3`: Conical intersection optimization with Lagrange–Newton algorithm. *(Requires `[input]runtype=meci`)* 
 
 ### \[hess\]
 
-hess section handle hessian and frequence calculations
+The **hess** section handles Hessian and frequency calculations.
 
-- type // set the type of hessian
+- **type**: Set the type of Hessian calculation.
+  - **Options**:
+    - `numerical`: Compute the Hessian numerically by evaluating the gradient with a small displacement. *(Default)*
 
-  ```
-  numerical   compute hessian numerically by evaluating the gradient with a small displacement(default)
-  ```
-- state // set the state for frequency calculation
+- **state**: Set the state for frequency calculation.
+  - **Default**: `0`
 
-  ```
-  0 (default)
-  ```
-- dx // set a small displacement for numerical hessian
+- **dx**: Set the small displacement for numerical Hessian calculation.
+  - **Default**: `0.01` (Each coordinate is moved forward and backward with the displacement. The unit is in Bohr.)
 
-  ```
-  0.01 (default) move each coordinate forward and backward with the displacement. The unit is in Bohr
-  ```
-- nproc // set the number of subprocess for numerical hessian
+- **nproc**: Set the number of subprocesses for numerical Hessian calculation.
+  - **Default**: `1` (The total number of running CPUs is `nproc * OMP_NUM_THREADS`.)
 
-  ```
-  1 (default)  the total number of running CPU is nproc * OMP_NUM_THREADS       
-  ```
-- read // read computed hessian data
+- **read**: Read previously computed Hessian data.
+  - **Options**:
+    - `False`: Do not read the `.hess.json` file. *(Default)*
+    - `True`: Read the `.hess.json` file to retrieve the computed frequency data.
 
-  ```
-  False        read the .hess.json file to retrieve the computed frequency data
-  ```
-- restart // restart hessian calculation
-
-  ```
-  False        read the stretch data in _num_hess folder to continue the calculation
-  ```
+- **restart**: Restart Hessian calculation.
+  - **Options**:
+    - `False`: Do not restart the calculation. *(Default)*
+    - `True`: Read the stretch data in the `_num_hess` folder to continue the calculation.
 
 ### \[nac\]
 
-nac section handles Non-Adiabatic coupling calculations
+The **nac** section handles Non-Adiabatic Coupling (NAC) calculations.
 
-```
-- dt          set the distortion time in a.u. (1 au = 0.02418884254 fs) for runtype=NACME 
-             (If dt=1, the NACME value is just state overlap difference, which can be divided
-             either by time or geometric distortion)
-             computes all combinations of states of nstate of [tdhf]
-             runtype=NACME requires a previous point as a json file provided by FILE2 keyword
-```
+- **dt**: Set the distortion time in atomic units (1 au = 0.02418884254 fs) for `runtype=NACME`.
+  - **Details**: If `dt=1`, the NACME value is just the state overlap difference, which can be divided either by time or geometric distortion.
+  - **Note**: Computes all combinations of states of `nstate` from `[tdhf]`. `runtype=NACME` requires a previous point as a JSON file provided by the `FILE2` keyword.
 
-```
-- dx // set the distortion for runtype=NAC (Bohr)
-```
+- **dx**: Set the distortion for `runtype=NAC` (in Bohr).
 
-```
-- states // Specifies the combination of states for each NAC calculation.
-```
+- **states**: Specifies the combination of states for each NAC calculation.
+
+
 
 [Going back to Users' Guides](User%20Documentation)
 
