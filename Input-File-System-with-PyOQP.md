@@ -10,25 +10,36 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
  method=hf
  runtype=energy
  system=''
+ system2=''
  d4=False
 
 [guess] 
- type=huckel file='' 
+ type=huckel 
+ file='' 
+ file2='' 
  save_mol=False 
  continue_geom=False 
 
 [scf]
  type=rhf
  maxit=30
+ maxdiis=7
+ diis_reset_mod=10
+ diis_reset_conv=0.005
+ diis_method_threshold=2.0'
+ diis_type=cdiis
+ vdiis_cdiis_switch=0.3
+ vdiis_vshift_switch=0.003
+ vshift_cdiis_switch=0.3
+ vshift=0.0
+ mom=False
+ mom_switch=0.003
  multiplicity=1
  conv=1.0e-6
  incremental=True
  init_scf=no
  init_it=0
  save_molden=True
- maxdiis=7
- diis_reset_mod=10
- diis_reset_conv=0.005
 
 [dftgrid]
  rad_type=mhl
@@ -36,22 +47,30 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
  ang_npts=194
  partfun=ssf
  pruned=sg1
+ grid_ao_pruned=True
+ grid_ao_threshold=1.0e-15
+ grid_ao_sparsity_ratio=0.9
 
 [tdhf]
  type='rpa'
  maxit=50
+ maxit+zv=50
  maxdiis=7
  multiplicity=1
  conv=1.0e-6
  nstate=1
  zvconv=1.0e-10
  nvdav=50 
+ tlf=2
 
 [properties]
  scf_prop='el_mom,mulliken'
- td_prop=False grad=0 nac=''
+ td_prop=False 
+ grad=0 
+ nac=''
  soc=''
  export=False 
+ title=''
 
 [optimize]
  lib=scipy
@@ -72,6 +91,7 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
  pen_sigma=1.0
  pen_alpha=0.0
  pen_incre=1.0
+ gap_weight=1.0
  init_scf=False 
 
 [dlfind]
