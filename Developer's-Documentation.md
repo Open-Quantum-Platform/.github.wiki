@@ -1,11 +1,12 @@
 This page offers **developer guides**—a comprehensive resource designed to help software developers understand and efficiently use the **Open Quantum Platform (OpenQP)**. The documentation provides:
 
-- **Detailed Explanations**: In-depth descriptions of key concepts and components.
-- **Best Practices**: Recommended approaches for optimal development.
-- **Code Samples**: Practical examples to illustrate usage and implementation.
-- **Reference Material**: Essential information to support your development process.
+As illustrated in Fig. below, the Open Quantum Platform (**OpenQP**) is built on several layers of components:
 
-A core philosophy of OpenQP is to maximize **interoperability**, ensuring that the platform can seamlessly integrate with other tools and systems, as demonstrated below:
+- **Fortran base library**: This layer consists of fundamental primitive routines and third-party libraries that form the foundation for higher-level quantum chemical calculations.
+- **Quantum Chemical Fortran library** (referred to as **modules** in this document): These are the applied blocks of quantum chemistry algorithms designed for real-world calculations.
+- **Interface**: C API routines that facilitate data exchange and allow third-party software, including Python, to call the corresponding modules.
+- **PyOQP**: A reference quantum chemistry program written in Python that utilizes the **module** library (`liboqp.so`).
+
 
 ![OQP_Framework](uploads/b37672fd7275979baffc23d63e25b9dd/OQP_Framework.png)
 
