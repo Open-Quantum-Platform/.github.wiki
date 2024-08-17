@@ -9,51 +9,150 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
 |basis=|''||
 | functional|''| |
 |method|=hf||
-|runtype|=energy|| 
+|runtype|energy|| 
 |system|''||
-|system2|=''|| 
+|system2|''|| 
 |d4|=False||
 
 [guess] 
 | Keyword | Default | Description | 
 |---------|---------|-------------| 
-type=huckel file='' file2='' save_mol=False continue_geom=False 
+|type|huckel|| 
+|file|''|| 
+|file2|''|| 
+|save_mol|False||
+|continue_geom|False|| 
 
 [scf]
 | Keyword | Default | Description | 
 |---------|---------|-------------| 
- type=rhf maxit=30 maxdiis=7 diis_reset_mod=10 diis_reset_conv=0.005 diis_method_threshold=2.0' diis_type=cdiis vdiis_cdiis_switch=0.3 vdiis_vshift_switch=0.003 vshift_cdiis_switch=0.3 vshift=0.0 mom=False mom_switch=0.003 multiplicity=1 conv=1.0e-6 incremental=True init_scf=no init_it=0 save_molden=True
+|type|rhf||
+|maxit|30||
+|maxdiis|7||
+|diis_reset_mod|10||
+|diis_reset_conv|0.005||
+|diis_method_threshold|2.0||
+|diis_type|cdiis||
+|vdiis_cdiis_switch|0.3||
+|vdiis_vshift_switch|0.003||
+|vshift_cdiis_switch|0.3||
+|vshift|0.0||
+|mom|False||
+|mom_switch|0.003||
+|multiplicity|1||
+|conv|1.0e-6||
+|incremental|True||
+|init_scf|no||
+|init_it|0||
+|save_molden|True||
  
 [dftgrid]
 | Keyword | Default | Description | 
 |---------|---------|-------------| 
- hfscale=-1.0 cam_flag=False cam_alpha=-1.0 cam_beta=-1.0 cam_mu=-1.0 rad_type=mhl rad_npts=50 ang_npts=194 partfun=ssf pruned=sg1 grid_ao_pruned=True grid_ao_threshold=1.0e-15 grid_ao_sparsity_ratio=0.9 [tdhf] type='rpa' maxit=50 maxit_zv=50 multiplicity=1 conv=1.0e-6 nstate=1 zvconv=1.0e-10 nvdav=50 tlf=2 hfscale=-1.0 cam_alpha=-1.0 cam_beta=-1.0 cam_mu=-1.0 spc_coco=-1.0 spc_ovov=-1.0 spc_coov=-1.0 conf_threshold=5.0e-2 
+|hfscale|-1.0|| 
+|cam_flag|False||
+|cam_alpha|-1.0|| 
+|cam_beta|-1.0|| 
+|cam_mu-1.0|| 
+|rad_type|mhl|| 
+|rad_npts|50|| 
+|ang_npts|194|| 
+|partfun |ssf|| 
+|pruned|sg1||
+|grid_ao_pruned|True|| 
+|grid_ao_threshold|1.0e-15||
+|grid_ao_sparsity_ratio|0.9|| 
+
+[tdhf] 
+| Keyword | Default | Description | 
+|---------|---------|-------------| 
+|type|rpa|| 
+|maxit|50|| 
+|maxit_zv|50|| 
+|multiplicity|1|| 
+|conv|1.0e-6|| 
+|nstate|1|| 
+|zvconv|1.0e-10|| 
+|nvdav|50|| 
+|tlf|2|| 
+|hfscale|-1.0|| 
+|cam_alpha|-1.0||
+|cam_beta|-1.0|| 
+|cam_mu|-1.0|| 
+|spc_coco|1.0||
+|spc_ovov|-1.0|| 
+|spc_coov|-1.0|| 
+|conf_threshold|5.0e-2|| 
 
 [properties]
 | Keyword | Default | Description | 
 |---------|---------|-------------| 
- scf_prop='el_mom,mulliken' td_prop=False grad=0 nac='' soc='' export=False title='' back_door=False 
+|scf_prop|el_mom,mulliken|| 
+|td_prop|False|| 
+|grad|0|| 
+|nac|''|| 
+|soc|''|| 
+|export|False|| 
+|title|''|| 
+|back_door|False|| 
 
 [optimize] 
 | Keyword | Default | Description | 
 |---------|---------|-------------| 
-lib=scipy optimizer=bfgs step_size=0.1 step_tol=1e-2 maxit=30 mep_maxit=10 rmsd_grad=1e-4 rmsd_step=1e-3 max_grad=3e-4 max_step=2e-3 istate=0 jstate=1 energy_shift=1e-6 energy_gap=1e-5 meci_search=penalty pen_sigma=1.0 pen_alpha=0.0 pen_incre=1.0 gap_weight=1.0 init_scf=False 
+|lib|scipy|| 
+|optimizer|bfgs|| 
+|step_size|0.1|| 
+|step_tol|1e-2|| 
+|maxit|30|| 
+|mep_maxit|10|| 
+|rmsd_grad|1e-4|| 
+|rmsd_step|1e-3|| 
+|max_grad|3e-4|| 
+|max_step|2e-3|| 
+|istate|0|| 
+|jstate|1|| 
+|energy_shift|1e-6|| 
+|energy_gap|1e-5|| 
+|meci_search|penalty|| 
+|pen_sigma|1.0|| 
+|pen_alpha|0.0|| 
+|pen_incre|1.0|| 
+|gap_weight|1.0|| 
+|init_scf|False|| 
 
 [dlfind] 
 
 | Keyword | Default | Description | 
 |---------|---------|-------------| 
-printl=2 icoord=3 iopt=3 ims=0 
+|printl|2|| 
+|icoord|3||
+|opt|3|| 
+|ims|0|| 
 
 [hess]
 | Keyword | Default | Description | 
 |---------|---------|-------------| 
- type=numerical state=0 dx=0.01 nproc=1 read=False restart=False temperature=298.15 clean=False 
+|type|numerical|| 
+|state|0||
+|dx|0.01|| 
+|nproc|1|| 
+|read|False|| 
+|restart|False|| 
+|temperature|298.15|| 
+|clean|False|| 
 
 [nac]
 | Keyword | Default | Description | 
 |---------|---------|-------------| 
- type=numerical dt=1 dx=0.0001 bp=False nproc=1 restart=False clean=False states=1 2 align=reorder
+|type|numerical|| 
+|dt|1|| 
+|dx|0.0001|| 
+|bp|False|| 
+|nproc|1|| 
+|restart|False|| 
+|clean|False|| 
+|states|1 2|| 
+|alignreorder||
 
 ## Details for keywords \\\*\\\*
 
