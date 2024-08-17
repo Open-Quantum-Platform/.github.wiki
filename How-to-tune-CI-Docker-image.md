@@ -82,9 +82,7 @@ To create or update the Docker image used in CI, follow these steps:
 
 By following these steps, you can effectively manage and update the Docker images used in the OQP CI pipeline, ensuring that all necessary software and tools are available for building and running the platform.
 
-Here's how you can adapt the content for managing Docker images in a GitHub-based CI environment:
 
----
 
 ## Continuous Integration with Docker on GitHub
 
