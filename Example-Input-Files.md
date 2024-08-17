@@ -1,11 +1,3 @@
-## Download Test Examples
-
-To download test examples, use the following command:
-
-```bash
-git clone ssh://git@qchemlab.knu.ac.kr:21022/KNU-QChem-Group/oqp-inputs.git
-```
-
 ## Geometry Optimization of Thymine S<sub>1</sub> State with MRSF-TDDFT/BHHLYP/6-31g\*
 
 To perform a geometry optimization of thymine in the S<sub>1</sub> state using MRSF-TDDFT with the BHHLYP functional and a 6-31g\* basis set, use the following input:
