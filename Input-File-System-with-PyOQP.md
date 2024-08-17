@@ -4,7 +4,7 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
 
 <pre>
 [input]
- charge=0
+|charge| 0||
  basis=''
  functional=''
  method=hf
