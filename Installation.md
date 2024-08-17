@@ -1,33 +1,40 @@
-1. **Required Libraries for OpenQP Compilation**
+### 1. **Required Libraries for OpenQP Compilation**
 
-OpenQP uses several external libraries, including tagarray, BLAS, LAPACK, nlOPT, libXC, SciPy, NumPy, libDLfind, and cffi. These libraries are automatically downloaded and installed during the compilation and installation process, requiring a network connection. 
+OpenQP relies on several external libraries, including `tagarray`, `BLAS`, `LAPACK`, `nlOPT`, `libXC`, `SciPy`, `NumPy`, `libDLfind`, and `cffi`. These libraries are automatically downloaded and installed during the compilation and installation process, so a network connection is required.
 
-However, the compilation specifically requires CMake version 3.25 or higher, which must be installed beforehand. Additionally, the appropriate variants of BLAS/LAPACK should be pre-installed to ensure the use of your preferred libraries. 
+However, there are some prerequisites:
 
-Please note that OpenQP currently supports only the GCC compiler due to its unique features. While Ninja is optional, OpenQP can be compiled without it.
+- **CMake (Version 3.25 or higher)**: This must be installed before starting the compilation process.
+- **BLAS/LAPACK**: The appropriate variants of these libraries should be pre-installed to ensure compatibility with your preferred setups.
 
-Specific installations of [MacOS](MacOS), [UBuntu](UBuntu) and [CentOS](CentOS) are also provided with **[Real Site Installation Examples](Site_examples)**.
+**Note**: OpenQP currently supports only the GCC compiler due to specific features it utilizes. While using Ninja is optional, it can be beneficial for faster compilation, though OpenQP can be compiled without it.
 
-Required libraries and tools:
+For installation guides specific to [MacOS](MacOS), [Ubuntu](Ubuntu), and [CentOS](CentOS), including **[Real Site Installation Examples](Site_examples)**, please refer to the provided links.
+
+**Required Libraries and Tools:**
 
 - **GCC**  (Version >= 8)
-- **scipy**  (Version >= 1.10)
-- **numpy**  (Version >= 1.20)
-- **cmake** (Version >= 3.25)
-- **libdlfind** (Version >= 0.0.3)
+- **SciPy**  (Version >= 1.10)
+- **NumPy**  (Version >= 1.20)
+- **CMake** (Version >= 3.25)
+- **libDLfind** (Version >= 0.0.3)
 - **cffi**
-- **ninja** (optional)
-- Python 3 with `cffi` package installed
+- **Ninja** (Optional)
+- **Python 3** with `cffi` package installed
 
-2. **Downloading OQP Source Files**
+---
 
-You can download the source files from the OQP repository using the following command:
+### 2. **Downloading OQP Source Files**
+
+To download the source files for OpenQP, use the following command:
 
 ```bash
 git clone ssh://git@qchemlab.knu.ac.kr:21022/open-quantum-package/modules.git
 ```
 
-3. **Compilation with Ninja and OpenMP Support**
+---
+
+### 3. **Compilation with Ninja and OpenMP Support**
 
 To compile OpenQP with Ninja and enable OpenMP parallelization, follow these steps:
 
@@ -39,9 +46,11 @@ pip install pyoqp/.
 bash pyoqp/patch.sh
 ```
 
-4. **Compilation without Ninja and OpenMP Support**
+---
 
-To compile OpenQP without Ninja and OpenMP support, use the following commands:
+### 4. **Compilation without Ninja and OpenMP Support**
+
+If you prefer to compile OpenQP without using Ninja and without OpenMP support, use the following commands:
 
 ```bash
 cd modules
@@ -51,22 +60,35 @@ pip install pyoqp/.
 bash pyoqp/patch.sh
 ```
 
-**Options**
+**Compilation Options:**
 
-- If you want to run OpenQP sequentially without OpenMP, you can use the option `-DENABLE_OPENMP=OFF` in the CMake command.
-- -DUSE_LIBINT=ON will replace the default ERI based on Rys Quadrature with libint.
+- **Sequential Execution without OpenMP**: To run OpenQP sequentially, without OpenMP, include `-DENABLE_OPENMP=OFF` in the CMake command.
+- **Use of libint**: Including `-DUSE_LIBINT=ON` will replace the default ERI (based on Rys Quadrature) with libint.
 
-**Environmental Settings**
+---
 
-        export OQP_ROOT=/path/to/openqp
-        export OMP_NUM_THREADS=4
-        export LD_LIBRARY_PATH=$OPENQP_ROOT/lib:$LD_LIBRARY_PATH
+### **Environmental Settings**
 
-**Test**
+Set the necessary environment variables as follows:
 
-        openqp --run-tests other: Run tests from the 'other' folder in examples
-        openqp --run-tests all: Run all tests from all folders in examples
-        openqp --run-tests path_to_folder: Run tests from a specific folder
+```bash
+export OQP_ROOT=/path/to/openqp
+export OMP_NUM_THREADS=4
+export LD_LIBRARY_PATH=$OQP_ROOT/lib:$LD_LIBRARY_PATH
+```
+
+---
+
+### **Testing Your Installation**
+
+After installation, you can run tests using the following commands:
+
+```bash
+openqp --run-tests other       # Run tests from the 'other' folder in examples
+openqp --run-tests all         # Run all tests from all folders in examples
+openqp --run-tests path_to_folder  # Run tests from a specific folder
+```
+
 
 
 
