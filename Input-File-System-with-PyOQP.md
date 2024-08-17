@@ -8,11 +8,11 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
 |charge| 0|Molecular Charge|
 |basis=||Basis Set|
 |functional||Exchange-Correlation Functional|
-|method|=hf|Quantum Mechanical Method|
+|method|hf|Quantum Mechanical Method|
 |runtype|energy|Types of Run| 
-|system||Molecular Geometry: It can be either coordinate or external xyz file.|
+|system||Molecular Geometry: It can be either a coordinate or external xyz file.|
 |system2||Molecular Geometry 2| 
-|d4|=False|DFT-D4 Correction|
+|d4|False|DFT-D4 Correction|
 
 [guess] 
 | Keyword | Default | Description | 
@@ -31,20 +31,20 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
 |maxdiis|7|Maximum DIIS Matrix Size|
 |diis_reset_mod|10|DIIS Reset for Every MOD Iteration.|
 |diis_reset_conv|0.005|DIIS Reset will be performed if DIIS Error is not below this criteria.|
-|diis_method_threshold|2.0||
-|diis_type|cdiis||
-|vdiis_cdiis_switch|0.3||
-|vdiis_vshift_switch|0.003||
-|vshift_cdiis_switch|0.3||
-|vshift|0.0||
-|mom|False||
-|mom_switch|0.003||
-|multiplicity|1||
-|conv|1.0e-6||
-|incremental|True||
+|diis_method_threshold|2.0|Switching threshold between DIIS methods|
+|diis_type|cdiis|Default DIIS method|
+|vdiis_cdiis_switch|0.3|cDIIS turnon switch during vDIIS is chosen.|
+|vdiis_vshift_switch|0.003|VSHIFT turnoff switch|
+|vshift_cdiis_switch|0.3|cDIIS turnon switch during VSHIFT=True|
+|vshift|0.0|VSHIFT value|
+|mom|False|Maximum Overlap Method|
+|mom_switch|0.003|MOM turnon switch if DIIS error is below it.|
+|multiplicity|1|Multiplicity of SCF|
+|conv|1.0e-6|DIIS convergency criteria|
+|incremental|True|Incremental Fock Build|
 |init_scf|no||
 |init_it|0||
-|save_molden|True||
+|save_molden|True|Molden File Saving Option|
  
 [dftgrid]
 | Keyword | Default | Description | 
