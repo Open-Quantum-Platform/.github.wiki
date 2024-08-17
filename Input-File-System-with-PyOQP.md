@@ -353,7 +353,7 @@ The **properties** section handles property calculations.
 
 - **scf_prop**: Compute properties of the reference state.
   - **Options**:
-    - `el_mom`: Electronic momentum.
+    - `el_mom`: Electronic moments.
     - `mulliken`: Mulliken charges.
   - **Default**: `scf_prop=el_mom,Mulliken` (computes both)
 
