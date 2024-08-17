@@ -33,9 +33,9 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
 |diis_reset_conv|0.005|DIIS Reset will be performed if DIIS Error is not below this criteria.|
 |diis_method_threshold|2.0|Switching threshold between DIIS methods|
 |diis_type|cdiis|Default DIIS method|
-|vdiis_cdiis_switch|0.3|cDIIS turnon switch during vDIIS is chosen.|
-|vdiis_vshift_switch|0.003|VSHIFT turnoff switch|
-|vshift_cdiis_switch|0.3|cDIIS turnon switch during VSHIFT=True|
+|vdiis_cdiis_switch|0.3|The threshold for selecting cDIIS |
+|vdiis_vshift_switch|0.003|The threshold for setting vshift|
+|vshift_cdiis_switch|0.3|The threshold for selecting cDIIS for vshift|
 |vshift|0.0|VSHIFT value|
 |mom|False|Maximum Overlap Method|
 |mom_switch|0.003|MOM turnon switch if DIIS error is below it.|
@@ -49,40 +49,41 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
 [dftgrid]
 | Keyword | Default | Description | 
 |---------|---------|-------------| 
-|hfscale|-1.0|| 
-|cam_flag|False||
-|cam_alpha|-1.0|| 
-|cam_beta|-1.0|| 
-|cam_mu-1.0|| 
-|rad_type|mhl|| 
-|rad_npts|50|| 
-|ang_npts|194|| 
-|partfun |ssf|| 
-|pruned|sg1||
-|grid_ao_pruned|True|| 
-|grid_ao_threshold|1.0e-15||
-|grid_ao_sparsity_ratio|0.9|| 
+|hfscale|-1.0|Exact Exchange Scale| 
+|cam_flag|False|CAM Functional|
+|cam_alpha|-1.0|Alpha of CAM| 
+|cam_beta|-1.0|Beta of CAM| 
+|cam_mu-1.0|Mu of CAM| 
+|rad_type|mhl|Radial Grid Type| 
+|rad_npts|50|Radial Grid points| 
+|ang_npts|194|Angular Grid Points| 
+|partfun |ssf|partition function type in grid-based DFT| 
+|pruned|sg1|Pruning Method|
+|grid_ao_pruned|True|AO based Pruning| 
+|grid_ao_threshold|1.0e-15|AO Pruning Threshold|
+|grid_ao_sparsity_ratio|0.9|Sparsity Ratio of AO Pruning| 
 
 [tdhf] 
 | Keyword | Default | Description | 
 |---------|---------|-------------| 
-|type|rpa|| 
-|maxit|50|| 
-|maxit_zv|50|| 
-|multiplicity|1|| 
-|conv|1.0e-6|| 
-|nstate|1|| 
-|zvconv|1.0e-10|| 
+|type|rpa|Types of TDHF| 
+|maxit|50|Maximum Iteration of Davidson| 
+|maxit_zv|50|Maximum Iteration of Z-Vector| 
+|multiplicity|1|Spin Multiplicity| 
+|conv|1.0e-6|Convergency Critetia of Davidson| 
+|nstate|1|Number of States to be computed.| 
+|zvconv|1.0e-6|Sonvergency Criteria of Z-Vector| 
 |nvdav|50|| 
-|tlf|2|| 
-|hfscale|-1.0|| 
-|cam_alpha|-1.0||
-|cam_beta|-1.0|| 
-|cam_mu|-1.0|| 
-|spc_coco|1.0||
-|spc_ovov|-1.0|| 
-|spc_coov|-1.0|| 
-|conf_threshold|5.0e-2|| 
+|tlf|2|TLF Method| 
+|hfscale|-1.0|Exact Exchange Scale| 
+|cam_flag|False|CAM Functional|
+|cam_alpha|-1.0|Alpha of CAM| 
+|cam_beta|-1.0|Beta of CAM| 
+|cam_mu-1.0|Mu of CAM| 
+|spc_coco|1.0|Spin-pair coupling parameter MRSF (C=closed, O=open, V=virtual MOs)|
+|spc_ovov|-1.0|Spin-pair coupling parameter MRSF (C=closed, O=open, V=virtual MOs)| 
+|spc_coov|-1.0|Spin-pair coupling parameter MRSF (C=closed, O=open, V=virtual MOs)| 
+|conf_threshold|5.0e-2|Printout Criteria of Important Configuration| 
 
 [properties]
 | Keyword | Default | Description | 
