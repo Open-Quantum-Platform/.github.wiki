@@ -1,4 +1,6 @@
-**Tagarray** is a tool entirely developed by Igor Gerasimov to facilitate simple data interoperability across different programming languages. It provides a mechanism for efficient data exchange and management, ensuring that dynamically allocated data can be accessed seamlessly between different layers of an application. Several [examples](Create a tagarray) demonstrate its utilization.
+Dynamic memory allocations and deallocations are often required during runtime for efficient memory usage, especially when handling large data structures like the Fock matrix. Managing this across different layers can be challenging. To address this, a separate project called "TagArray" has been developed, as illustrated in Fig. below. TagArray enables any layer within the structure to allocate or deallocate dynamic memory using a Tag, which is a simple text string.
+
+![sharing_dynamic_memory](uploads/dc6db4e98d73cf6ca77fa49c5990170d/sharing_dynamic_memory.png)
 
 In the context of **OpenQP**, `tagarrays` are utilized to manage and exchange data within the platform. Below is the list of predefined `tagarrays` for OpenQP, as defined in `source/tagarray_driver.F90`:
 
