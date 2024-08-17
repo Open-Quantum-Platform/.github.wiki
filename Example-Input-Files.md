@@ -1,10 +1,14 @@
 ## Download Test Examples
 
-```
-    git clone ssh://git@qchemlab.knu.ac.kr:21022/KNU-QChem-Group/oqp-inputs.git
+To download test examples, use the following command:
+
+```bash
+git clone ssh://git@qchemlab.knu.ac.kr:21022/KNU-QChem-Group/oqp-inputs.git
 ```
 
-## Geometry optimization of thymine S<sub>1 </sub>state with MRSF-TDDFT/BHHLYP/6-31g\*
+## Geometry Optimization of Thymine S<sub>1</sub> State with MRSF-TDDFT/BHHLYP/6-31g\*
+
+To perform a geometry optimization of thymine in the S<sub>1</sub> state using MRSF-TDDFT with the BHHLYP functional and a 6-31g\* basis set, use the following input:
 
 ```
 [input]
@@ -46,7 +50,9 @@ istate=2
 icoord=3
 ```
 
-## MECI Search between S<sub>1 </sub> and S<sub>0 </sub> of ethylene with MRSF-TDDFT/BHHLYP/6-31g\*
+## MECI Search Between S<sub>1</sub> and S<sub>0</sub> States of Ethylene with MRSF-TDDFT/BHHLYP/6-31g\*
+
+To perform a Minimum Energy Conical Intersection (MECI) search between the S<sub>1</sub> and S<sub>0</sub> states of ethylene using MRSF-TDDFT with the BHHLYP functional and a 6-31g\* basis set, use the following input:
 
 ```
 [input]
@@ -82,6 +88,7 @@ energy_gap=1e-4
 rmsd_grad=5e-4
 max_grad=1e-3
 ```
+
 
 [Going back to Users' Guides](User%20Documentation)
 
