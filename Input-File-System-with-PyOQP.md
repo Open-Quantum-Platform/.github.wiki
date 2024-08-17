@@ -2,7 +2,8 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
 
 ## Full input sections and keywords
 
-</pre>
+<pre>
+
 [input]
 |charge| 0||
  basis=''
