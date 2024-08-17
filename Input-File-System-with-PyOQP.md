@@ -6,31 +6,31 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
 | Keyword | Default | Description | 
 |---------|---------|-------------| 
 |charge| 0|Molecular Charge|
-|basis=|''|Basis Set|
-|functional|''|Exchange-Correlation Functional|
+|basis=||Basis Set|
+|functional||Exchange-Correlation Functional|
 |method|=hf|Quantum Mechanical Method|
 |runtype|energy|Types of Run| 
-|system|''|Molecular Geometry|
-|system2|''|Molecular Geometry 2| 
+|system||Molecular Geometry: It can be either coordinate or external xyz file.|
+|system2||Molecular Geometry 2| 
 |d4|=False|DFT-D4 Correction|
 
 [guess] 
 | Keyword | Default | Description | 
 |---------|---------|-------------| 
 |type|huckel|Initial Guess Method| 
-|file|''|Json File Name of Checkpoint File| 
-|file2|''|Second Json File Name of Checkpoint File| 
+|file||Json File Name of Checkpoint File| 
+|file2||Second Json File Name of Checkpoint File| 
 |save_mol|False|Saving a Json File After Job Done|
 |continue_geom|False|Use Molecular Geometry from Json File| 
 
 [scf]
 | Keyword | Default | Description | 
 |---------|---------|-------------| 
-|type|rhf||
-|maxit|30||
-|maxdiis|7||
-|diis_reset_mod|10||
-|diis_reset_conv|0.005||
+|type|rhf|SCF Type|
+|maxit|30|Maximum Iteration|
+|maxdiis|7|Maximum DIIS Matrix Size|
+|diis_reset_mod|10|DIIS Reset for Every MOD Iteration.|
+|diis_reset_conv|0.005|DIIS Reset will be performed if DIIS Error is not below this criteria.|
 |diis_method_threshold|2.0||
 |diis_type|cdiis||
 |vdiis_cdiis_switch|0.3||
