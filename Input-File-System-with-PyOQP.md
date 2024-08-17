@@ -4,140 +4,13 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
 
 <pre>
 
-[input]
-|charge| 0||
- basis=''
- functional=''
- method=hf
- runtype=energy
- system=''
- system2=''
- d4=False
+\[input\]
+| Keyword | Default | Discription |
+|---------|---------|-------------|
+|charge| 0| | 
+|basis='' functional='' method=hf runtype=energy system='' system2='' d4=False \[guess\] type=huckel file='' file2='' save_mol=False continue_geom=False \[scf\] type=rhf maxit=30 maxdiis=7 diis_reset_mod=10 diis_reset_conv=0.005 diis_method_threshold=2.0' diis_type=cdiis vdiis_cdiis_switch=0.3 vdiis_vshift_switch=0.003 vshift_cdiis_switch=0.3 vshift=0.0 mom=False mom_switch=0.003 multiplicity=1 conv=1.0e-6 incremental=True init_scf=no init_it=0 save_molden=True \[dftgrid\] hfscale=-1.0 cam_flag=False cam_alpha=-1.0 cam_beta=-1.0 cam_mu=-1.0 rad_type=mhl rad_npts=50 ang_npts=194 partfun=ssf pruned=sg1 grid_ao_pruned=True grid_ao_threshold=1.0e-15 grid_ao_sparsity_ratio=0.9 \[tdhf\] type='rpa' maxit=50 maxit_zv=50 multiplicity=1 conv=1.0e-6 nstate=1 zvconv=1.0e-10 nvdav=50 tlf=2 hfscale=-1.0 cam_alpha=-1.0 cam_beta=-1.0 cam_mu=-1.0 spc_coco=-1.0 spc_ovov=-1.0 spc_coov=-1.0 conf_threshold=5.0e-2 \[properties\] scf_prop='el_mom,mulliken' td_prop=False grad=0 nac='' soc='' export=False title='' back_door=False \[optimize\] lib=scipy optimizer=bfgs step_size=0.1 step_tol=1e-2 maxit=30 mep_maxit=10 rmsd_grad=1e-4 rmsd_step=1e-3 max_grad=3e-4 max_step=2e-3 istate=0 jstate=1 energy_shift=1e-6 energy_gap=1e-5 meci_search=penalty pen_sigma=1.0 pen_alpha=0.0 pen_incre=1.0 gap_weight=1.0 init_scf=False \[dlfind\] printl=2 icoord=3 iopt=3 ims=0 \[hess\] type=numerical state=0 dx=0.01 nproc=1 read=False restart=False temperature=298.15 clean=False \[nac\] type=numerical dt=1 dx=0.0001 bp=False nproc=1 restart=False clean=False states=1 2 align=reorder
 
-[guess] 
- type=huckel 
- file='' 
- file2='' 
- save_mol=False 
- continue_geom=False 
-
-[scf]
- type=rhf
- maxit=30
- maxdiis=7
- diis_reset_mod=10
- diis_reset_conv=0.005
- diis_method_threshold=2.0'
- diis_type=cdiis
- vdiis_cdiis_switch=0.3
- vdiis_vshift_switch=0.003
- vshift_cdiis_switch=0.3
- vshift=0.0
- mom=False
- mom_switch=0.003
- multiplicity=1
- conv=1.0e-6
- incremental=True
- init_scf=no
- init_it=0
- save_molden=True
-
-[dftgrid]
- hfscale=-1.0
- cam_flag=False
- cam_alpha=-1.0
- cam_beta=-1.0
- cam_mu=-1.0
- rad_type=mhl
- rad_npts=50
- ang_npts=194
- partfun=ssf
- pruned=sg1
- grid_ao_pruned=True
- grid_ao_threshold=1.0e-15
- grid_ao_sparsity_ratio=0.9
-
-[tdhf]
- type='rpa'
- maxit=50
- maxit_zv=50
- multiplicity=1
- conv=1.0e-6
- nstate=1
- zvconv=1.0e-10
- nvdav=50 
- tlf=2
- hfscale=-1.0
- cam_alpha=-1.0
- cam_beta=-1.0
- cam_mu=-1.0
- spc_coco=-1.0
- spc_ovov=-1.0
- spc_coov=-1.0
- conf_threshold=5.0e-2
-
-[properties]
- scf_prop='el_mom,mulliken'
- td_prop=False 
- grad=0 
- nac=''
- soc=''
- export=False 
- title=''
- back_door=False
-
-[optimize]
- lib=scipy
- optimizer=bfgs
- step_size=0.1
- step_tol=1e-2
- maxit=30
- mep_maxit=10
- rmsd_grad=1e-4
- rmsd_step=1e-3
- max_grad=3e-4
- max_step=2e-3
- istate=0
- jstate=1
- energy_shift=1e-6
- energy_gap=1e-5
- meci_search=penalty
- pen_sigma=1.0
- pen_alpha=0.0
- pen_incre=1.0
- gap_weight=1.0
- init_scf=False 
-
-[dlfind]
- printl=2
- icoord=3
- iopt=3
- ims=0
-
-[hess]
- type=numerical
- state=0
- dx=0.01
- nproc=1
- read=False
- restart=False
- temperature=298.15
- clean=False
-
-[nac]
- type=numerical
- dt=1
- dx=0.0001
- bp=False
- nproc=1
- restart=False
- clean=False
- states=1 2
- align=reorder
-
-</pre>
-
-## Details for keywords **
+</pre>## Details for keywords \*\*
 
 ### \[input\]
 
@@ -156,14 +29,12 @@ input section handle the basic information of molecular system
   ```
 - functional // set the functional
 
-  DTCAM-TUNE     for tuning and optimizing the functionals.
-                 For more details, visit the  [DTCAM- Functionals](DTCAM-Functionals) page.
-                 (Special functionals like DTCAM-VEE, DTCAM-AEE,
-                 DTCAM-XI, DTCAM-XIV, DTCAM-VAEE are available).
+  DTCAM-TUNE for tuning and optimizing the functionals. For more details, visit the [DTCAM- Functionals](DTCAM-Functionals) page. (Special functionals like DTCAM-VEE, DTCAM-AEE, DTCAM-XI, DTCAM-XIV, DTCAM-VAEE are available).
+
   ```
   check options in libxc list
   default is empty, which will do Hartree-Fork.
-
+  
   ```
 - method // choose the type of HF/DFT calculation
 
@@ -572,31 +443,32 @@ dlfind section handle the DL-FIND library for geometry optimization
 hess section handle hessian and frequence calculations
 
 - type // set the type of hessian
+
   ```
   numerical   compute hessian numerically by evaluating the gradient with a small displacement(default)
   ```
-
 - state // set the state for frequency calculation
+
   ```
   0 (default)
   ```
-
 - dx // set a small displacement for numerical hessian
+
   ```
   0.01 (default) move each coordinate forward and backward with the displacement. The unit is in Bohr
   ```
-    
 - nproc // set the number of subprocess for numerical hessian
+
   ```
   1 (default)  the total number of running CPU is nproc * OMP_NUM_THREADS       
   ```
-    
 - read // read computed hessian data
+
   ```
   False        read the .hess.json file to retrieve the computed frequency data
   ```
-    
 - restart // restart hessian calculation
+
   ```
   False        read the stretch data in _num_hess folder to continue the calculation
   ```
@@ -604,21 +476,22 @@ hess section handle hessian and frequence calculations
 ### \[nac\]
 
 nac section handles Non-Adiabatic coupling calculations
-  ```
+
+```
 - dt          set the distortion time in a.u. (1 au = 0.02418884254 fs) for runtype=NACME 
-               (If dt=1, the NACME value is just state overlap difference, which can be divided
-               either by time or geometric distortion)
-               computes all combinations of states of nstate of [tdhf]
-               runtype=NACME requires a previous point as a json file provided by FILE2 keyword
-  ```
-  ```
+             (If dt=1, the NACME value is just state overlap difference, which can be divided
+             either by time or geometric distortion)
+             computes all combinations of states of nstate of [tdhf]
+             runtype=NACME requires a previous point as a json file provided by FILE2 keyword
+```
+
+```
 - dx // set the distortion for runtype=NAC (Bohr)
-  ```
+```
 
-  ```
+```
 - states // Specifies the combination of states for each NAC calculation.
-  ```
-
+```
 
 [Going back to Users' Guides](User%20Documentation)
 
