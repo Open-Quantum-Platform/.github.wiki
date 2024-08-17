@@ -1,8 +1,10 @@
-The CI runs in Docker images which are stored on the [project's GitLab registry](https://qchemlab.knu.ac.kr/open-quantum-package/modules/container_registry).
-Sometimes, new pre-installed software should be made available to build and run OQP, like BLAS/LAPACK, MPI, compiler suites etc. To do this one needs to modify the docker image at the registry.
+## Continuous Integration with Docker
 
-## Docker file for CI
-The new image can configured by making/editing a Dockerfile. It contains several docker commands which are run one by one during image preparation step. Here is an example of such file which is used at Aug 2024:
+The Continuous Integration (CI) pipeline for Open Quantum Platform (OQP) runs within Docker images that are stored in the [project's GitLab registry](https://qchemlab.knu.ac.kr/open-quantum-package/modules/container_registry). Occasionally, new software, such as BLAS/LAPACK, MPI, or compiler suites, needs to be pre-installed to build and run OQP. This requires modifying the Docker image stored in the registry.
+
+### Dockerfile for CI
+
+To create or update a Docker image, you need to make or edit a `Dockerfile`. This file contains several Docker commands executed sequentially during the image preparation step. Below is an example of a Dockerfile used as of August 2024:
 
 ```Dockerfile
 FROM ubuntu:20.04
@@ -18,39 +20,64 @@ RUN apt update \
 
 RUN pip3 --no-cache-dir install cmake ninja cffi black numpy scipy
 
-
 CMD ["/bin/bash"]
 ```
 
-The command `FROM` selects the base image which is a public Ubuntu 20.04 image from docker.hub. You can use another version of the Ubuntu by checking available options here: [https://hub.docker.com/_/ubuntu](https://hub.docker.com/_/ubuntu).
+#### Explanation of Commands:
+- **`FROM`**: Specifies the base image, in this case, a public Ubuntu 20.04 image from Docker Hub. You can choose another version by checking available options [here](https://hub.docker.com/_/ubuntu).
+  
+- **`ARG` and `ENV`**: Used to set environment variables during the build (`ARG`) and runtime (`ENV`) stages. In this example, `DEBIAN_FRONTEND` and `TZ` are set to ensure non-interactive installations and timezone settings.
 
-`ARG` and `ENV` commands are used to set up environment variables during image build and buld+run steps respectively.
+- **`RUN`**: Executes shell commands inside the container during the image build. The commands in this example install essential build tools, compilers, MPI libraries, BLAS/LAPACK, and Python packages.
 
-`RUN` command runs shell command inside the container during image build step. Here, for example `RUN` commands are used to install Ubuntu packages using apt package manager and python packages with pip.
+- **`CMD`**: Defines the default command to be executed when the container starts. Here, it launches a Bash shell.
 
-The command `CMD` sets the 'entry point for the image', i.e. the command which will be executed during 'docker run'. The example image starts Bash shell.
+**Note**: Each `RUN` command creates a new layer in the Docker image, so try to combine commands where possible to minimize the number of layers.
 
-Many of Docker commands can be repeated multiple times and will be applied in their respective order. Note, however, that each command creates an additional layer in Docker image, so their repetition should be done wisely. For details and other commands syntax refer to the Docker manual.
+For more details and command syntax, refer to the [Docker manual](https://docs.docker.com/engine/reference/builder/).
 
-## Creating/updating the image
-The image which is used in CI is tagged `qchemlab.knu.ac.kr:5050/open-quantum-package/modules/ci-ubuntu:latest`
-To do this one needs to follow the steps:
-- Install docker to your computer if it is not installed
-- Create a new empty folder and switch to it in your shell
-- Put in a folder a single file named `Dockerfile`, which contains relevant commands
-- Log in to the registry (should be done only once): `docker login qchemlab.knu.ac.kr:5050`. You need to use website credentials here
-- Optionally, you can update the existing Ubuntu image on your computer by running `docker pull <image>`, where `<image>` can be e.g. `ubuntu:20.04`
-- Run\
-  `docker build -t qchemlab.knu.ac.kr:5050/open-quantum-package/modules/ci-ubuntu:<version> .`\
-  Note the dot at the end of the command which denotes the current folder (which contains Dockerfile). `<version>` can be anything, I personally use the `year.month` format, e.g. `2024.8`
-- Next, if everything works as expected, you can add `latest` tag to your image. The syntax of the tagging command is\
-  `docker tag old_tag new_tag`\
-   It can become a long line:\
-  `docker tag qchemlab.knu.ac.kr:5050/open-quantum-package/modules/ci-ubuntu:<version> qchemlab.knu.ac.kr:5050/open-quantum-package/modules/ci-ubuntu:latest`\
-  Alternatively, you can use an image id instead of the `old_tag`. You can find it in the output of `docker image ls` command.
-- Push you image to the registry:\
-  `docker push qchemlab.knu.ac.kr:5050/open-quantum-package/modules/ci-ubuntu:<version>`\
-  Now (optionally) you can start testing your image by setting your version in the first line of `.gitlab-ci.yml` in your branch.\
-- If you feel that everything is good, you can push the tag `latest` to the registry:\
-  `docker push qchemlab.knu.ac.kr:5050/open-quantum-package/modules/ci-ubuntu:latest`\
-  Now it will be used as default in all branches during the CI. Don't forget to roll back changes in the `.gitlab-ci.yml` in your branch if you edit it.
+### Creating/Updating the Docker Image
+
+To create or update the Docker image used in CI, follow these steps:
+
+1. **Install Docker**: Ensure Docker is installed on your computer. You can find installation instructions [here](https://docs.docker.com/get-docker/).
+
+2. **Set Up Your Workspace**:
+   - Create a new empty directory and navigate to it in your terminal.
+   - Inside this directory, create a file named `Dockerfile` and populate it with the relevant commands.
+
+3. **Log In to the Registry**:
+   - Run `docker login qchemlab.knu.ac.kr:5050` to authenticate with the registry. Use your GitLab credentials for this step.
+
+4. **(Optional) Update the Ubuntu Image**:
+   - If necessary, update the base Ubuntu image on your computer using `docker pull <image>`, where `<image>` could be `ubuntu:20.04`.
+
+5. **Build the Docker Image**:
+   - Run the following command to build the Docker image:
+     ```bash
+     docker build -t qchemlab.knu.ac.kr:5050/open-quantum-package/modules/ci-ubuntu:<version> .
+     ```
+     Replace `<version>` with a descriptive tag, such as `2024.8`. The dot at the end indicates the current directory (where the Dockerfile is located).
+
+6. **Tag the Image as `latest`**:
+   - If the build succeeds, tag the image as `latest`:
+     ```bash
+     docker tag qchemlab.knu.ac.kr:5050/open-quantum-package/modules/ci-ubuntu:<version> qchemlab.knu.ac.kr:5050/open-quantum-package/modules/ci-ubuntu:latest
+     ```
+   - Alternatively, you can use the image ID instead of `old_tag`, which can be found with `docker image ls`.
+
+7. **Push the Image to the Registry**:
+   - Push your versioned image to the registry:
+     ```bash
+     docker push qchemlab.knu.ac.kr:5050/open-quantum-package/modules/ci-ubuntu:<version>
+     ```
+   - To test the new image, you can update the first line of the `.gitlab-ci.yml` file in your branch with your specific version.
+
+8. **Finalize the Image**:
+   - If everything works as expected, push the `latest` tag to the registry:
+     ```bash
+     docker push qchemlab.knu.ac.kr:5050/open-quantum-package/modules/ci-ubuntu:latest
+     ```
+   - This will make the image the default for all branches during CI. Don’t forget to revert any changes you made to the `.gitlab-ci.yml` file in your branch.
+
+By following these steps, you can effectively manage and update the Docker images used in the OQP CI pipeline, ensuring that all necessary software and tools are available for building and running the platform.
