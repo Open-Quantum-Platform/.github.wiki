@@ -1,6 +1,8 @@
 ## PyOQP Examples for Different Theories 
 
-In the following sections, you will discover a diverse range of calculations spanning various theories. For each OQP input file keyword, we provide detailed explanations, offering an insightful exploration into the scientific principles underlying each theory, basis-set, and functional. At the end of each tutorial, you can find the log file for the given input with a comprehensive explanation. 
+In the sections that follow, you will find a diverse range of calculations utilizing various theoretical frameworks. Each example demonstrates how to set up and execute specific types of quantum chemical calculations using PyOQP.
+For each OQP input file keyword, we provide detailed explanations to help you understand the scientific principles underlying each theory, basis set, and functional. These explanations are designed to give you deeper insights into the methodology and its practical application.
+At the end of each tutorial, you will find a log file corresponding to the input example. This log file is accompanied by a comprehensive explanation, helping you interpret the results and understand the computational process.
 
 ## Contents
 
