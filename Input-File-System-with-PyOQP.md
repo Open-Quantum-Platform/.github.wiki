@@ -9,7 +9,7 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
 |basis=||Basis Set|
 |functional||Exchange-Correlation Functional|
 |method|hf|Quantum Mechanical Method|
-|runtype|energy|Types of Run| 
+|runtype|energy|Calculation Type| 
 |system||Molecular Geometry: It can be either a coordinate or external xyz file.|
 |system2||Molecular Geometry 2| 
 |d4|False|DFT-D4 Correction|
