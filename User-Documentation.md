@@ -1,13 +1,13 @@
 ## PyOQP
 
-PyOQP is the main wrapper of Open Quantum Platform (aka OpenQP) being developed by Prof. Jingbai Li at Hoffmann Institute of Advanced Materials, Shenzhen, China. Based on the energy and gradient information of Oqua, PyOQP is capable of the following tasks:
+**PyOQP** is the primary wrapper for the Open Quantum Platform (OpenQP), developed by **Prof. Jingbai Li** at the Hoffmann Institute of Advanced Materials, Shenzhen, China. Leveraging the energy and gradient information from Oqua, PyOQP enables users to perform a variety of quantum chemical calculations, including:
 
-- Conducting geometry optimization for any electronic state.
-- Performing transition state searches for any electronic state.
-- Carrying out minimum energy conical intersection searches.
-- Performing numerical vibrational frequency calculations.
+- **Geometry Optimization**: Optimize the geometry of any electronic state to find the lowest energy configuration.
+- **Transition State Searches**: Identify the transition states of any electronic state, crucial for understanding reaction mechanisms.
+- **Minimum Energy Conical Intersection Searches**: Locate the conical intersections, which are critical points where two electronic states intersect with minimal energy.
+- **Numerical Vibrational Frequency Calculations**: Compute vibrational frequencies numerically to analyze the vibrational modes of molecules.
 
-Please refer to the provided keywords and examples for more details.
+For more detailed instructions, please refer to the provided keywords and examples.
 
 ## Contents
 
