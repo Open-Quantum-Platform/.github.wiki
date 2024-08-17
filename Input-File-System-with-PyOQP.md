@@ -5,23 +5,23 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
 [input] 
 | Keyword | Default | Description | 
 |---------|---------|-------------| 
-|charge| 0| |
-|basis=|''||
-| functional|''| |
-|method|=hf||
-|runtype|energy|| 
-|system|''||
-|system2|''|| 
-|d4|=False||
+|charge| 0|Molecular Charge|
+|basis=|''|Basis Set|
+|functional|''|Exchange-Correlation Functional|
+|method|=hf|Quantum Mechanical Method|
+|runtype|energy|Types of Run| 
+|system|''|Molecular Geometry|
+|system2|''|Molecular Geometry 2| 
+|d4|=False|DFT-D4 Correction|
 
 [guess] 
 | Keyword | Default | Description | 
 |---------|---------|-------------| 
-|type|huckel|| 
-|file|''|| 
-|file2|''|| 
-|save_mol|False||
-|continue_geom|False|| 
+|type|huckel|Initial Guess Method| 
+|file|''|Json File Name of Checkpoint File| 
+|file2|''|Second Json File Name of Checkpoint File| 
+|save_mol|False|Saving a Json File After Job Done|
+|continue_geom|False|Use Molecular Geometry from Json File| 
 
 [scf]
 | Keyword | Default | Description | 
