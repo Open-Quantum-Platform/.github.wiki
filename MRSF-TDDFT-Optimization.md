@@ -120,3 +120,6 @@ This particular combination is designed to balance the need for accurate exchang
 **[optimize] Section**
 
 - **istate**: Specifies that the optimization is to be performed for the first excited state (istate=1, assuming the ground state is indexed as 0).
+
+
+[Back](Example%20Input%20Files)
