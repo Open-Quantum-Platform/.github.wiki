@@ -203,7 +203,7 @@ The **dftgrid** section handles the accuracy of DFT calculations.
 ### Time-Dependent Hartree-Fock (TDHF) Options \[TDHF\]
 
 <details>
-<summary>\[TDHF\]</summary>
+<summary>[TDHF] Defaults</summary>
 
 | **Keyword** | **Default** | **Description** |
 |-------------|-------------|-----------------|
@@ -229,35 +229,36 @@ The **dftgrid** section handles the accuracy of DFT calculations.
 </details>
 
 <details>
-<summary>\[TDHF\]</summary>
+<summary>[TDHF] Details</summary>
 
-| **Keyword** | **Default** | **Description** |
-|-------------|-------------|-----------------|
-| **type** | rpa | Type of TDHF calculation. |
-| **maxit** | 50 | Maximum number of Davidson iterations. |
-| **maxit_zv** | 50 | Maximum number of Z-vector iterations. |
-| **multiplicity** | 1 | Spin multiplicity. |
-| **conv** | 1.0e-6 | Convergence criteria for Davidson. |
-| **nstate** | 1 | Number of states to compute. |
-| **zvconv** | 1.0e-6 | Convergence criteria for Z-vector. |
-| **nvdav** | 50 | Number of Davidson vectors. |
-| **tlf** | 2 | TLF method. |
-| **hfscale** | -1.0 | Exact exchange scale factor. |
-| **cam_flag** | False | Enables CAM functional. |
-| **cam_alpha** | -1.0 | Alpha parameter for CAM. |
-| **cam_beta** | -1.0 | Beta parameter for CAM. |
-| **cam_mu** | -1.0 | Mu parameter for CAM. |
-| **spc_coco** | 1.0 | Spin-pair coupling parameter for closed and open virtual MOs (MRSF). |
-| **spc_ovov** | -1.0 | Spin-pair coupling parameter for open virtual MOs (MRSF). |
-| **spc_coov** | -1.0 | Spin-pair coupling parameter for closed and open virtual MOs (MRSF). |
-| **conf_threshold** | 5.0e-2 | Threshold for printing important configurations. |
+
+The **tdhf** section handles time-dependent calculations.
+
+- **type**: Choose the type of time-dependent wavefunction.
+  - **Options**:
+    - `rpa`: Use Random Phase Approximation. _(Default)_
+    - `tda`: Use Tam-Dancoff Approximation.
+    - `sf`: Use Spin-Flip.
+    - `mrsf`: Use Mixed-Reference Spin-Flip.
+- **maxit**: Set the maximum number of CI iterations.
+  - **Default**: `50`
+- **multiplicity**: Set the multiplicity of the response state.
+  - **Default**: `1`
+- **conv**: Set the energy convergence criteria for the response state.
+  - **Default**: `1.0e-6`
+- **nstate**: Set the number of response states to compute.
+  - **Default**: `1`
+- **zvconv**: Set the convergence criteria for Z-vector calculation.
+  - **Default**: `1.0e-10`
+- **nvdav**: Set the dimension of the Davidson subspace.
+  - **Default**: `50`
 
 </details>
 
 ### Properties Calculation \[Properties\]
 
 <details>
-<summary>\[Properties\]</summary>
+<summary>[Properties] Defaults</summary>
 
 | **Keyword** | **Default** | **Description** |
 |-------------|-------------|-----------------|
@@ -272,10 +273,39 @@ The **dftgrid** section handles the accuracy of DFT calculations.
 
 </details>
 
+<details>
+<summary>[PROPERTIES] Details</summary>
+
+The **properties** section handles property calculations.
+
+- **scf_prop**: Compute properties of the reference state.
+  - **Options**:
+    - `el_mom`: Electronic moments.
+    - `mulliken`: Mulliken charges.
+  - **Default**: `scf_prop=el_mom,Mulliken` (computes both)
+- **td_prop**: Compute properties of the response state.
+  - **Options**:
+    - `True`: Compute electronic properties for the response state. _(Not available yet)_
+    - `False`: Do not compute electronic properties for the response state.
+- **grad**: Compute the gradient for specified states.
+  - **Options**:
+    - `0`: The reference state. _(Default)_
+    - `1,2,3`: The first, second, and third response states.
+  - **Note**: Currently, time-dependent calculations (`\[input\]method=tdhf`) do not compute gradients for the reference state (`grad=0`).
+- **nac**: Compute non-adiabatic coupling for two specified states.
+  - **Note**: _(Not available yet)_
+- **soc**: Compute spin-orbit coupling for two specified states.
+  - **Note**: _(Not available yet)_
+- **export**: Save the computed data to text files.
+  - **Options**:
+    - `True`: Save energies, gradients, etc.
+    - `False`: Do not save data.
+</details>
+
 ### Optimization Options \[OPTIMIZE\]
 
 <details>
-<summary>\[OPTIMIZE\]</summary>
+<summary>[OPTIMIZE] Defaults</summary>
 
 | **Keyword** | **Default** | **Description** |
 |-------------|-------------|-----------------|
@@ -303,30 +333,62 @@ The **dftgrid** section handles the accuracy of DFT calculations.
 </details>
 
 <details>
-<summary>\[OPTIMIZE\]</summary>
+<summary>[OPTIMIZE] Details</summary>
 
-| **Keyword** | **Default** | **Description** |
-|-------------|-------------|-----------------|
-| **lib** | scipy | Optimization engine. |
-| **optimizer** | bfgs | Optimization algorithm. |
-| **step_size** | 0.1 | Step size for optimization. |
-| **step_tol** | 1e-2 | Tolerance for step size. |
-| **maxit** | 30 | Maximum number of optimization iterations. |
-| **mep_maxit** | 10 | Maximum iterations for MEP optimization. |
-| **rmsd_grad** | 1e-4 | RMSD criteria for gradients. |
-| **rmsd_step** | 1e-3 | RMSD criteria for step size. |
-| **max_grad** | 3e-4 | Maximum gradient criteria. |
-| **max_step** | 2e-3 | Maximum step size criteria. |
-| **istate** | 0 | First state for optimization. |
-| **jstate** | 1 | Second state for optimization. |
-| **energy_shift** | 1e-6 | Energy shift criteria. |
-| **energy_gap** | 1e-5 | Energy gap criteria. |
-| **meci_search** | penalty | Method for MECI searching. |
-| **pen_sigma** | 1.0 | Sigma value for penalty method. |
-| **pen_alpha** | 0.0 | Alpha value for penalty method. |
-| **pen_incre** | 1.0 | Increment for penalty method. |
-| **gap_weight** | 1.0 | Weight for energy gap in optimization. |
-| **init_scf** | False | Initial SCF option. |
+The **optimize** section handles geometry optimization.
+
+- **lib**: Choose the optimization library.
+  - **Options**:
+    - `scipy`: Use the `scipy.optimize` library. _(Default)_
+    - `dlfind`: Use the DL-FIND library.
+- **optimizer**: Choose the scipy optimizer.
+  - **Options**:
+    - `bfgs`: Use the BFGS method. _(Default)_
+    - `cg`: Use Conjugate Gradient.
+    - `l-bfgs-b`: Use L-BFGS-b method.
+    - `newton-cg`: Use Newton Conjugate Gradient.
+- **step_size**: Set the radius of the constraining hypersphere from the starting structure.
+  - **Default**: `0.1` (the largest distance between the mass-weighted coordinates)
+- **step_tol**: Set the threshold for the radius on a hypersphere from the starting structure.
+  - **Default**: `1e-2` (the smallest distance between the mass-weighted coordinates)
+- **maxit**: Set the maximum number of geometry optimization iterations.
+  - **Default**: `30`
+- **mep_maxit**: Set the maximum number of MEP steps.
+  - **Default**: `10`
+- **rmsd_grad**: Set the convergence threshold for RMSD of gradients.
+  - **Default**: `1e-4`
+- **rmsd_step**: Set the convergence threshold for RMSD of structure changes.
+  - **Default**: `1e-3`
+- **max_grad**: Set the convergence threshold for the maximum gradient.
+  - **Default**: `3e-4`
+- **max_step**: Set the convergence threshold for the maximum structure changes.
+  - **Default**: `2e-3`
+- **istate**: Choose the state for single-state optimization.
+  - **Default**: `1`
+- **jstate**: Choose the second state for conical intersection optimization.
+  - **Default**: `2`
+- **energy_shift**: Set the convergence threshold for electronic energy changes.
+  - **Default**: `1e-6`
+- **energy_gap**: Set the convergence threshold for energy gap changes.
+  - **Default**: `1e-5`
+- **meci-search**: Choose the algorithm for conical intersection optimization.
+  - **Options**:
+    - `penalty`: Use the modified penalty method. _(Default)_
+    - `ubp`: Use the Update Branching Plane method.
+    - 
+
+`hybrid`: Use the penalty function, then switch to `ubp` after the energy gap is below the threshold.
+
+- **pen_sigma**: Set the sigma in the penalty function.
+  - **Default**: `1.0`
+- **pen_alpha**: Set the alpha in the penalty function.
+  - **Default**: `0.0`
+- **pen_incre**: Set the incremental factor in the penalty function.
+  - **Default**: `1.0`
+- **init_scf**: Perform initial SCF iterations during geometry optimization.
+  - **Options**:
+    - `True`: Perform initial SCF iterations at every optimization step.
+    - `False`: Do not perform initial SCF iterations after the first optimization step.
 
 </details>
 
@@ -412,112 +474,11 @@ The **dftgrid** section handles the accuracy of DFT calculations.
 
 
 
-### \[tdhf\]
 
-The **tdhf** section handles time-dependent calculations.
 
-- **type**: Choose the type of time-dependent wavefunction.
-  - **Options**:
-    - `rpa`: Use Random Phase Approximation. _(Default)_
-    - `tda`: Use Tam-Dancoff Approximation.
-    - `sf`: Use Spin-Flip.
-    - `mrsf`: Use Mixed-Reference Spin-Flip.
-- **maxit**: Set the maximum number of CI iterations.
-  - **Default**: `50`
-- **multiplicity**: Set the multiplicity of the response state.
-  - **Default**: `1`
-- **conv**: Set the energy convergence criteria for the response state.
-  - **Default**: `1.0e-6`
-- **nstate**: Set the number of response states to compute.
-  - **Default**: `1`
-- **zvconv**: Set the convergence criteria for Z-vector calculation.
-  - **Default**: `1.0e-10`
-- **nvdav**: Set the dimension of the Davidson subspace.
-  - **Default**: `50`
 
-### \[properties\]
 
-The **properties** section handles property calculations.
 
-- **scf_prop**: Compute properties of the reference state.
-  - **Options**:
-    - `el_mom`: Electronic moments.
-    - `mulliken`: Mulliken charges.
-  - **Default**: `scf_prop=el_mom,Mulliken` (computes both)
-- **td_prop**: Compute properties of the response state.
-  - **Options**:
-    - `True`: Compute electronic properties for the response state. _(Not available yet)_
-    - `False`: Do not compute electronic properties for the response state.
-- **grad**: Compute the gradient for specified states.
-  - **Options**:
-    - `0`: The reference state. _(Default)_
-    - `1,2,3`: The first, second, and third response states.
-  - **Note**: Currently, time-dependent calculations (`\[input\]method=tdhf`) do not compute gradients for the reference state (`grad=0`).
-- **nac**: Compute non-adiabatic coupling for two specified states.
-  - **Note**: _(Not available yet)_
-- **soc**: Compute spin-orbit coupling for two specified states.
-  - **Note**: _(Not available yet)_
-- **export**: Save the computed data to text files.
-  - **Options**:
-    - `True`: Save energies, gradients, etc.
-    - `False`: Do not save data.
-
-### \[optimize\]
-
-The **optimize** section handles geometry optimization.
-
-- **lib**: Choose the optimization library.
-  - **Options**:
-    - `scipy`: Use the `scipy.optimize` library. _(Default)_
-    - `dlfind`: Use the DL-FIND library.
-- **optimizer**: Choose the scipy optimizer.
-  - **Options**:
-    - `bfgs`: Use the BFGS method. _(Default)_
-    - `cg`: Use Conjugate Gradient.
-    - `l-bfgs-b`: Use L-BFGS-b method.
-    - `newton-cg`: Use Newton Conjugate Gradient.
-- **step_size**: Set the radius of the constraining hypersphere from the starting structure.
-  - **Default**: `0.1` (the largest distance between the mass-weighted coordinates)
-- **step_tol**: Set the threshold for the radius on a hypersphere from the starting structure.
-  - **Default**: `1e-2` (the smallest distance between the mass-weighted coordinates)
-- **maxit**: Set the maximum number of geometry optimization iterations.
-  - **Default**: `30`
-- **mep_maxit**: Set the maximum number of MEP steps.
-  - **Default**: `10`
-- **rmsd_grad**: Set the convergence threshold for RMSD of gradients.
-  - **Default**: `1e-4`
-- **rmsd_step**: Set the convergence threshold for RMSD of structure changes.
-  - **Default**: `1e-3`
-- **max_grad**: Set the convergence threshold for the maximum gradient.
-  - **Default**: `3e-4`
-- **max_step**: Set the convergence threshold for the maximum structure changes.
-  - **Default**: `2e-3`
-- **istate**: Choose the state for single-state optimization.
-  - **Default**: `1`
-- **jstate**: Choose the second state for conical intersection optimization.
-  - **Default**: `2`
-- **energy_shift**: Set the convergence threshold for electronic energy changes.
-  - **Default**: `1e-6`
-- **energy_gap**: Set the convergence threshold for energy gap changes.
-  - **Default**: `1e-5`
-- **meci-search**: Choose the algorithm for conical intersection optimization.
-  - **Options**:
-    - `penalty`: Use the modified penalty method. _(Default)_
-    - `ubp`: Use the Update Branching Plane method.
-    - 
-
-`hybrid`: Use the penalty function, then switch to `ubp` after the energy gap is below the threshold.
-
-- **pen_sigma**: Set the sigma in the penalty function.
-  - **Default**: `1.0`
-- **pen_alpha**: Set the alpha in the penalty function.
-  - **Default**: `0.0`
-- **pen_incre**: Set the incremental factor in the penalty function.
-  - **Default**: `1.0`
-- **init_scf**: Perform initial SCF iterations during geometry optimization.
-  - **Options**:
-    - `True`: Perform initial SCF iterations at every optimization step.
-    - `False`: Do not perform initial SCF iterations after the first optimization step.
 
 ### \[dlfind\]
 
