@@ -12,7 +12,6 @@ Overall, **OpenQP** and **PyOQP** align with modern trends in high-performance s
 
 - [Installation](Installation)
 - [Users' Guides](User%20Documentation)
-- [Quantum Chemistry in Action](Quantum%20Chemistry%20Documentation)
 - [Developers' Guides](Developer's%20Documentation)
 - [Administrators' Guides](Administration%20Documentation)
 - [Understanding MRSF-TDDFT](Understanding%20MRSF-TDDFT)
