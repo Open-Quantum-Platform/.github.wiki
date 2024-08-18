@@ -25,6 +25,7 @@ At the end of each tutorial, you will find a corresponding log file for the inpu
 - [Numerical Hessian calculation with RHF/DFT](RHF/DFT Hessian)
 - [Optimization Examples](Optimization Examples)
 - [Optimization Calculation with RHF/DFT](RHF/DFT Optimization)
+- [Optimization Calculation with MRSF-TDDFT](MRSF-TDDFT Optimization)
 - [Optimization Calculation with MRSF-TDDFT Minimum Energy Path(MEP)](MRSF-TDDFT MEP Optimization)
 - [Optimization Calculation with MRSF-TDDFT Minimum Energy Conical Intersection(MECI)](MRSF-TDDFT MECI Optimization)
 - [TDHF Examples](TDHF Examples)
