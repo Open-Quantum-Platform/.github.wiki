@@ -1,8 +1,4 @@
-PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materials, Shenzhen, China.
-
-## Full input sections and keywords
-
-### General Keywords \[INPUT\]
+### General Keywords of Calculations \[INPUT\]
 <details>
 <summary>[INPUT] Defaults</summary>
 
@@ -65,7 +61,7 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
     - `True`: Compute DFT-D4 corrections for energy and gradients. Note that some functionals may not be supported.
 </details>
 
-### Initial Guess Settings \[GUESS\]
+### Initial Guess Settings for Self-consistent Field Calculations \[GUESS\]
 <details>
 <summary>[GUESS] Defaults</summary>
 
@@ -101,7 +97,7 @@ The **guess** section handles the guess orbitals.
     - `False`: Use the input structure. _(Default)_
 </details>
 
-### Self-Consistent Field (SCF) Options \[SCF\]
+### Self-Consistent Field (SCF) Options Controlling RHF, ROHF and UHF \[SCF\]
 <details>
 <summary>[SCF] Defaults</summary>
 
@@ -170,7 +166,7 @@ The **scf** section handles time-independent calculations.
     - `False`: Do not save orbitals.
 </details>
 
-### DFT Grid Settings \[DFTGRID\]
+### Grid-based DFT Options \[DFTGRID\]
 <details>
 <summary>[DFTGRID] Defaults</summary>
 
@@ -210,7 +206,7 @@ The **dftgrid** section handles the accuracy of DFT calculations.
     - `ao`: Prune atomic orbitals.
 </details>
 
-### Time-Dependent Hartree-Fock (TDHF) Options \[TDHF\]
+### Time-Dependent Hartree-Fock (TDHF) Options for THDF, TDDFT, SF-TDDFT and MRSF-TDDFT Theories\[TDHF\]
 <details>
 <summary>[TDHF] Defaults</summary>
 
@@ -260,7 +256,7 @@ The **tdhf** section handles time-dependent calculations.
   - **Default**: `50`
 </details>
 
-### Properties Calculation \[PROPERTIES\]
+### Options for Property Calculations of Charges, Gradient, NAC \[PROPERTIES\]
 <details>
 <summary>[PROPERTIES] Defaults</summary>
 
@@ -305,7 +301,7 @@ The **properties** section handles property calculations.
     - `False`: Do not save data.
 </details>
 
-### Optimization Options \[OPTIMIZE\]
+### Various Optimization Options of Minimum Geometry, MECI, TS, etc. \[OPTIMIZE\]
 <details>
 <summary>[OPTIMIZE] Defaults</summary>
 
