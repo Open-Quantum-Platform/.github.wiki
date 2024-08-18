@@ -12,13 +12,13 @@ As illustrated in Fig. below, the Open Quantum Platform (**OpenQP**) is built on
 
 ## Contents
 
-- [Structure of OpenQP](Structure%20of%20OpenQP)
-- [Modules of OpenQP](Modules%20of%20OpenQP)
-- [Data of OpenQP](Data%20of%20OpenQP)
-- [Tagarray](Tagarray)
-- [Code Examples](Code%20Examples)
+- [Design Principles of OpenQP](Structure%20of%20OpenQP)
+- [Quantum Chemistry Modules for Easy Interoperability](Modules%20of%20OpenQP)
+- [Simple Data Structure for Easy Interoperability](Data%20of%20OpenQP)
+- [Dynamic Memory Allocation/Deallocation by TagArray Across Languagues](Tagarray)
+- [Simple Code Examples of Module and TagArray](Code%20Examples)
 - [CMake Options](Cmake%20Options)
-- [Directory Structure of OpenQP](Directory%20Structure%20of%20OpenQP)
+- [Directory Structures](Directory%20Structure%20of%20OpenQP)
 - [C API Structure](C%20API%20Structure)
 - [Running Modules from Python](Running%20Modules%20from%20Python)
 - [External Libraries](External%20Libraries)
