@@ -1,6 +1,6 @@
 The **Open Quantum Platform (OpenQP)** is structured into three distinct layers, as illustrated below. Designed for maximum flexibility, nearly every programming language can interface with OpenQP through C. Key components of quantum calculations, such as the Self-Consistent Field (SCF) process, have been modularized for ease of use. A comprehensive list of OpenQP modules can be found in the [modules of OpenQP](modules%20of%20OpenQP). Most of these modules are written in modern Fortran, which includes its own C API, facilitating broad interoperability.
 
-![interoperability](uploads/be395ea66c02ba8ebccccc30dea8beee/interoperability.png)
+![scheme-2](uploads/284fe2f822a774f7fadd7e9c7a0c9a55/scheme-2.png)
 
 ### OpenQP Base Layer
 
