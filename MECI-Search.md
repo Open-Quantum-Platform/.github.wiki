@@ -37,4 +37,4 @@ rmsd_grad=5e-4
 max_grad=1e-3
 ```
 
-[Back](Quantum Chemistry Documentation)
+[Back](Example%20Input%20Files)
