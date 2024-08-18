@@ -1,4 +1,4 @@
-### General Keywords of Calculations \[INPUT\]
+### \[INPUT\]: General Keywords of Calculations 
 <details>
 <summary>[INPUT] Defaults</summary>
 
@@ -61,7 +61,7 @@
     - `True`: Compute DFT-D4 corrections for energy and gradients. Note that some functionals may not be supported.
 </details>
 
-### Initial Guess Settings for Self-consistent Field Calculations \[GUESS\]
+### \[GUESS\]: Initial Guess Settings for Self-consistent Field Calculations 
 <details>
 <summary>[GUESS] Defaults</summary>
 
@@ -97,7 +97,7 @@ The **guess** section handles the guess orbitals.
     - `False`: Use the input structure. _(Default)_
 </details>
 
-### Self-Consistent Field (SCF) Options Controlling RHF, ROHF and UHF \[SCF\]
+### \[SCF\]: Self-Consistent Field (SCF) Options Controlling RHF, ROHF and UHF 
 <details>
 <summary>[SCF] Defaults</summary>
 
@@ -166,7 +166,7 @@ The **scf** section handles time-independent calculations.
     - `False`: Do not save orbitals.
 </details>
 
-### Grid-based DFT Options \[DFTGRID\]
+### \[DFTGRID\]: Grid-based DFT Options 
 <details>
 <summary>[DFTGRID] Defaults</summary>
 
@@ -206,7 +206,7 @@ The **dftgrid** section handles the accuracy of DFT calculations.
     - `ao`: Prune atomic orbitals.
 </details>
 
-### Time-Dependent Hartree-Fock (TDHF) Options for THDF, TDDFT, SF-TDDFT and MRSF-TDDFT Theories\[TDHF\]
+### \[TDHF\]: Time-Dependent Hartree-Fock (TDHF) Options for THDF, TDDFT, SF-TDDFT and MRSF-TDDFT Theories
 <details>
 <summary>[TDHF] Defaults</summary>
 
@@ -256,7 +256,7 @@ The **tdhf** section handles time-dependent calculations.
   - **Default**: `50`
 </details>
 
-### Options for Property Calculations of Charges, Gradient, NAC \[PROPERTIES\]
+### \[PROPERTIES\]: Options for Property Calculations of Charges, Gradient, NAC 
 <details>
 <summary>[PROPERTIES] Defaults</summary>
 
@@ -301,7 +301,7 @@ The **properties** section handles property calculations.
     - `False`: Do not save data.
 </details>
 
-### Various Optimization Options of Minimum Geometry, MECI, TS, etc. \[OPTIMIZE\]
+### \[OPTIMIZE\]: Various Optimization Options of Minimum Geometry, MECI, TS, etc. 
 <details>
 <summary>[OPTIMIZE] Defaults</summary>
 
@@ -387,7 +387,7 @@ The **optimize** section handles geometry optimization.
     - `False`: Do not perform initial SCF iterations after the first optimization step.
 </details>
 
-### DLFIND Options \[DLFIND\]
+### \[DLFIND\]: DLFIND Options 
 <details>
 <summary>[DLFIND] Defaults</summary>
 
@@ -428,7 +428,7 @@ The **dlfind** section handles the DL-FIND library for geometry optimization.
     - `3`: Conical intersection optimization with Lagrange–Newton algorithm. _(Requires `\[input\]runtype=meci`)_
 </details>
 
-### Hessian Calculation Options \[HESS\]
+### \[HESS\]: Hessian Calculation Options 
 <details>
 <summary>[HESS] Defaults</summary>
 
@@ -467,7 +467,7 @@ The **hess** section handles Hessian and frequency calculations.
     - `True`: Read the stretch data in the `\_num_hess` folder to continue the calculation.
 </details>
 
-### Non-Adiabatic Coupling (NAC) Options \[NAC\]
+### \[NAC\]: Non-Adiabatic Coupling (NAC) Options 
 <details>
 <summary>[NAC] Defaults</summary>
 
