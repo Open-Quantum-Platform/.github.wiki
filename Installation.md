@@ -8,7 +8,7 @@ However, there are some prerequisites and considerations:
 - **BLAS/LAPACK**: The appropriate variants of these libraries should be pre-installed to ensure compatibility with your preferred setups.
 - **DFT-D4 Dispersion Correction**: It may not properly compile in a newer version of Linux. 
 
-**Note**: OpenQP currently supports only the GCC compiler due to specific features it utilizes. While using Ninja is optional, it can be beneficial for faster compilation, though OpenQP can be compiled without it.
+**Note**: OpenQP currently supports only the GCC compiler due to the specific features it utilizes. While using Ninja is optional, it can be beneficial for faster compilation, though OpenQP can be compiled without it.
 
 For installation guides specific to [MacOS](MacOS), [Ubuntu](Ubuntu), and [CentOS](CentOS), including **[Real Site Installation Examples](Site_examples)**, please refer to the provided links.
 
@@ -30,7 +30,8 @@ For installation guides specific to [MacOS](MacOS), [Ubuntu](Ubuntu), and [CentO
 To download the source files for OpenQP, use the following command:
 
 ```bash
-git clone ssh://git@qchemlab.knu.ac.kr:21022/open-quantum-package/modules.git
+git clone ssh://git@github.com:Open-Quantum-Platform/openqp.git
+git clone https://github.com/Open-Quantum-Platform/openqp.git
 ```
 
 ---
