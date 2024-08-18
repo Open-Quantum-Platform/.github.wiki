@@ -74,9 +74,9 @@ bash pyoqp/patch.sh
 Set the necessary environment variables as follows:
 
 ```bash
-export OQP_ROOT=/path/to/openqp
+export OPENQP_ROOT=/path/to/openqp
 export OMP_NUM_THREADS=4
-export LD_LIBRARY_PATH=$OQP_ROOT/lib:$LD_LIBRARY_PATH
+export LD_LIBRARY_PATH=$OPENQP_ROOT/lib:$LD_LIBRARY_PATH
 ```
 
 ---
