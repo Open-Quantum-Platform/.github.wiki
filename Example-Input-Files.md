@@ -26,7 +26,7 @@ At the end of each tutorial, you will find a corresponding log file for the inpu
 - [Energy Calculation with TDHF](TDHF Energy)
 - [Gradient Calculation with TDHF](TDHF Gradient)
 - [NACME Examples](NACME Examples)
-- [DTCAM- Functionals](DTCAM-Functionals)
+- [Using and Tuning DTCAM- Functionals](DTCAM-Functionals)
 - [MECI Search](MECI Search)
 
 ### Interoperations with External SW
