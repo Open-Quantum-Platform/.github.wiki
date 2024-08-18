@@ -28,6 +28,17 @@ grad=3
 ```
 **\[input\] Section**
 
+
+- **system**: This is the coordination of your system, your system's coordination can be achieved through two primary methods for OQP. The first method employs the Standard Cartesian format, as illustrated in the provided example. The second method utilizes the .XYZ format. To leverage the .XYZ format, save your coordination details in this format within your input folder, for instance, as H2O.xyz. Subsequently, it can be easily applied by specifying system=H2O.xyz in your input file.
+Here is an example of .XYZ format:
+```
+3
+symmetry c1
+O        0.000000000      0.000000000     -0.041061554
+H       -0.533194329      0.533194329     -0.614469223
+H        0.533194329     -0.533194329     -0.614469223
+```
+
 - **runtype**: Specifies the type of calculation, grad in this case. This means the calculation aims to compute the gradients of the energy with respect to the atomic positions, which are essential for understanding the forces experienced by the atoms and for subsequent molecular dynamics simulations or geometry optimizations.
 
 - **charge**: The total charge of the system. A value of 0 indicates that the molecule is neutral, with no net charge.
