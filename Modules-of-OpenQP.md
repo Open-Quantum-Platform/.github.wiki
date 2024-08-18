@@ -2,6 +2,9 @@
 
 Building on the **OpenQP** base library, specialized quantum chemistry functions, referred to as **modules** in this document, have been developed. These modules include energy and gradient calculations for HF, DFT, TDDFT, SF-TDDFT, and MRSF-TDDFT theories, along with their associated routines. Detailed descriptions of these representative **modules** can be found in the **OpenQP** manuals \[OQP\]. They are directly accessible through scripting languages, allowing for seamless integration with third-party modules and software with minimal customization.
 
+Below are Workflows for (a) an MRSF-TDDFT calculation, (b) branching into three different MRSF-TDDFT calculations with varying spin states derived from the same KS orbitals, and (c) branching into gradient calculations for two different electronic states based on the same MRSF-TDDFT energy calculations, all utilizing Python-accessible **modules**.
+![module_workflow](uploads/3a6fc40d7308edc1de9f9fc6e2ae3f68/module_workflow.png)
+
 
 | Fortran              | Python                | Description |
 |----------------------|-----------------------|-------------|
