@@ -21,7 +21,8 @@ At the end of each tutorial, you will find a corresponding log file for the inpu
 - [Energy Calculation with DFT](DFT Energy)
 - [Gradient Calculation with DFT](DFT Gradient)
 - [Hessian Examples](Hessian Examples)
-- [Numerical Hessian calculation with MRSF-TDDFT](
+- [Numerical Hessian calculation with MRSF-TDDFT](MRSF Hess)
+- [Numerical Hessian calculation with RHF/DFT](DFT Hess)
 - [Optimization Examples](Optimization Examples)
 - [TDHF Examples](TDHF Examples)
 - [NACME Examples](NACME Examples)
