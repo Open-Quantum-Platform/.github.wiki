@@ -19,7 +19,7 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
 </details>
 
 <details>
-  <summary>[SYSTEM]</summary>
+  <summary>[GUESS]</summary>
 ### Initial Guess Settings [GUESS]
 
 | **Keyword**      | **Default** | **Description** |
@@ -32,7 +32,7 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
 </details>
 
 <details>
-  <summary>[SYSTEM]</summary>
+  <summary>[SCF]</summary>
 ### Self-Consistent Field (SCF) Options [SCF]
 
 | **Keyword**        | **Default** | **Description** |
@@ -59,7 +59,7 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
 </details>
 
 <details>
-  <summary>[SYSTEM]</summary>
+  <summary>[DFTGRID]</summary>
 ### DFT Grid Settings [DFTGRID]
 
 | **Keyword**      | **Default** | **Description** |
@@ -80,7 +80,7 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
 </details>
 
 <details>
-  <summary>[SYSTEM]</summary>
+  <summary>[TDHF]</summary>
 ### Time-Dependent Hartree-Fock (TDHF) Options [TDHF]
 
 | **Keyword**        | **Default** | **Description** |
@@ -106,7 +106,7 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
 </details>
 
 <details>
-  <summary>[SYSTEM]</summary>
+  <summary>[Properties]</summary>
 ### Properties Calculation [Properties]
 
 | **Keyword**      | **Default** | **Description** |
@@ -122,7 +122,7 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
 </details>
 
 <details>
-  <summary>[SYSTEM]</summary>
+  <summary>[OPTIMIZE]</summary>
 ### Optimization Options [OPTIMIZE]
 
 | **Keyword**        | **Default** | **Description** |
@@ -150,7 +150,7 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
 </details>
 
 <details>
-  <summary>[SYSTEM]</summary>
+  <summary>[DLFIND]</summary>
 ### DLFIND Options [DLFIND]
 
 | **Keyword** | **Default** | **Description** |
@@ -162,7 +162,7 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
 </details>
 
 <details>
-  <summary>[SYSTEM]</summary>
+  <summary>[HESS]</summary>
 ### Hessian Calculation Options [HESS]
 
 | **Keyword**   | **Default** | **Description** |
@@ -178,7 +178,7 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
 </details>
 
 <details>
-  <summary>[SYSTEM]</summary>
+  <summary>[NAC]</summary>
 ### Non-Adiabatic Coupling (NAC) Options [NAC]
 
 | **Keyword**   | **Default** | **Description** |
