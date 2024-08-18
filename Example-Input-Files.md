@@ -12,6 +12,8 @@ At the end of each tutorial, you will find a corresponding log file for the inpu
 - [Energy Calculation with MRSF-TDDFT](MRSF-TDDFT Energy)
 - [Gradient Calculation with MRSF-TDDFT](MRSF-TDDFT Gradient)
 - [SF-TDDFT Examples](SF-TDDFT Examples)
+- [Energy Calculation with SF-TDDFT](SF-TDDFT Energy)
+- [Gradient Calculation with SF-TDDFT](SF-TDDFT Gradient)
 - [TDDFT Examples](TDDFT Examples)
 - [DFT Examples](DFT Examples)
 - [Hessian Examples](Hessian Examples)
