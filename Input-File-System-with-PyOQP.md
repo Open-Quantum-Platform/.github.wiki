@@ -6,7 +6,6 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
 <details>
   <summary>[SYSTEM]</summary>
 
-
 | **Keyword** | **Default** | **Description** |
 |-------------|-------------|-----------------|
 | **charge**  | 0           | Specifies the molecular charge. |
