@@ -201,4 +201,4 @@ HYDROGEN           0.000000000         3.333441043         0.550062600
 - **states**: Specifies the combination of states for each NAC calculation.
 - **dt**: distorsion.
 
-[Back](Quantum Chemistry Documentation)
+[Back](Example%20Input%20Files)
