@@ -3,10 +3,8 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
 ## Full input sections and keywords
 
 ### General Keywords \[INPUT\]
-
 <details>
 <summary>[INPUT] Defaults</summary>
-
 | **Keyword** | **Default** | **Description** |
 |-------------|-------------|-----------------|
 | **charge** | 0 | Specifies the molecular charge. |
@@ -17,12 +15,10 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
 | **system** | (none) | Defines the molecular geometry, which can be provided as coordinates or an external XYZ file. |
 | **system2** | (none) | Specifies a second molecular geometry, if needed. |
 | **d4** | False | Enables or disables DFT-D4 correction. |
-
 </details>
 
 <details>
 <summary>[INPUT] Details</summary>
-
  The \*\*input\*\* section manages the fundamental information about the molecular system.
 
 - **charge**: Specifies the total molecular charge.
@@ -65,14 +61,11 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
   - **Options**:
     - `False`: Do not compute DFT-D4 corrections based on the functional. _(Default)_
     - `True`: Compute DFT-D4 corrections for energy and gradients. Note that some functionals may not be supported.
-
 </details>
 
 ### Initial Guess Settings \[GUESS\]
-
 <details>
 <summary>[GUESS] Defaults</summary>
-
 | **Keyword** | **Default** | **Description** |
 |-------------|-------------|-----------------|
 | **type** | huckel | Method for generating the initial guess. |
@@ -80,7 +73,6 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
 | **file2** | (none) | Name of the second JSON checkpoint file. |
 | **save_mol** | False | Option to save a JSON file after the job is completed. |
 | **continue_geom** | False | Specifies whether to use molecular geometry from a JSON file. |
-
 </details>
 
 <details>
@@ -104,19 +96,16 @@ The **guess** section handles the guess orbitals.
   - **Options**:
     - `True`: Use the structure saved in the JSON file.
     - `False`: Use the input structure. _(Default)_
-
 </details>
 
 ### Self-Consistent Field (SCF) Options \[SCF\]
-
 <details>
-<summary>\SCF] Defaults</summary>
+<summary>[SCF] Defaults</summary>
  | \*\*Keyword\*\* | \*\*Default\*\* | \*\*Description\*\* | |--------------------|-------------|-----------------| | \*\*type\*\* | rhf | Type of SCF calculation. | | \*\*maxit\*\* | 30 | Maximum number of SCF iterations. | | \*\*maxdiis\*\* | 7 | Maximum size of the DIIS matrix. | | \*\*diis_reset_mod\*\* | 10 | Number of iterations before DIIS reset. | | \*\*diis_reset_conv\*\* | 0.005 | DIIS reset criteria based on error threshold. | | \*\*diis_method_threshold\*\* | 2.0 | Threshold for switching between DIIS methods. | | \*\*diis_type\*\* | cdiis | Default DIIS method. | | \*\*vdiis_cdiis_switch\*\* | 0.3 | Threshold for selecting cDIIS. | | \*\*vdiis_vshift_switch\*\* | 0.003 | Threshold for applying vshift. | | \*\*vshift_cdiis_switch\*\* | 0.3 | Threshold for cDIIS with vshift. | | \*\*vshift\*\* | 0.0 | VSHIFT value. | | \*\*mom\*\* | False | Enables the Maximum Overlap Method (MOM). | | \*\*mom_switch\*\* | 0.003 | MOM activation threshold based on DIIS error. | | \*\*multiplicity\*\* | 1 | Specifies the multiplicity for SCF. | | \*\*conv\*\* | 1.0e-6 | Convergence criteria for DIIS. | | \*\*incremental\*\* | True | Enables incremental Fock build. | | \*\*init_scf\*\* | no | Initial SCF setting. | | \*\*init_it\*\* | 0 | Initial iteration count. | | \*\*save_molden\*\* | True | Option to save a Molden file. |
 </details>
 
 <details>
 <summary>[SCF] Details</summary>
-
 The **scf** section handles time-independent calculations.
 
 - **type**: Choose the type of wavefunction.
@@ -155,14 +144,11 @@ The **scf** section handles time-independent calculations.
   - **Options**:
     - `True`: Save orbitals to a Molden file.
     - `False`: Do not save orbitals.
-
 </details>
 
 ### DFT Grid Settings \[DFTGRID\]
-
 <details>
 <summary>[DFTGRID] Defaults</summary>
-
 | **Keyword** | **Default** | **Description** |
 |-------------|-------------|-----------------|
 | **hfscale** | -1.0 | Exact exchange scale factor. |
@@ -179,10 +165,9 @@ The **scf** section handles time-independent calculations.
 | **grid_ao_threshold** | 1.0e-15 | Threshold for AO pruning. |
 | **grid_ao_sparsity_ratio** | 0.9 | Sparsity ratio for AO pruning. |
 </details>
+
 <details>
 <summary>[DFTGRID] Details</summary>
-### \[dftgrid\]
-
 The **dftgrid** section handles the accuracy of DFT calculations.
 
 - **rad_type**: Choose the radial point sampling method for electronic integrals.
@@ -201,10 +186,8 @@ The **dftgrid** section handles the accuracy of DFT calculations.
 </details>
 
 ### Time-Dependent Hartree-Fock (TDHF) Options \[TDHF\]
-
 <details>
 <summary>[TDHF] Defaults</summary>
-
 | **Keyword** | **Default** | **Description** |
 |-------------|-------------|-----------------|
 | **type** | rpa | Type of TDHF calculation. |
@@ -225,13 +208,10 @@ The **dftgrid** section handles the accuracy of DFT calculations.
 | **spc_ovov** | -1.0 | Spin-pair coupling parameter for open virtual MOs (MRSF). |
 | **spc_coov** | -1.0 | Spin-pair coupling parameter for closed and open virtual MOs (MRSF). |
 | **conf_threshold** | 5.0e-2 | Threshold for printing important configurations. |
-
 </details>
 
 <details>
 <summary>[TDHF] Details</summary>
-
-
 The **tdhf** section handles time-dependent calculations.
 
 - **type**: Choose the type of time-dependent wavefunction.
@@ -252,11 +232,9 @@ The **tdhf** section handles time-dependent calculations.
   - **Default**: `1.0e-10`
 - **nvdav**: Set the dimension of the Davidson subspace.
   - **Default**: `50`
-
 </details>
 
 ### Properties Calculation \[Properties\]
-
 <details>
 <summary>[Properties] Defaults</summary>
 
@@ -275,7 +253,6 @@ The **tdhf** section handles time-dependent calculations.
 
 <details>
 <summary>[PROPERTIES] Details</summary>
-
 The **properties** section handles property calculations.
 
 - **scf_prop**: Compute properties of the reference state.
@@ -303,7 +280,6 @@ The **properties** section handles property calculations.
 </details>
 
 ### Optimization Options \[OPTIMIZE\]
-
 <details>
 <summary>[OPTIMIZE] Defaults</summary>
 
@@ -329,12 +305,10 @@ The **properties** section handles property calculations.
 | **pen_incre** | 1.0 | Increment for penalty method. |
 | **gap_weight** | 1.0 | Weight for energy gap in optimization. |
 | **init_scf** | False | Initial SCF option. |
-
 </details>
 
 <details>
 <summary>[OPTIMIZE] Details</summary>
-
 The **optimize** section handles geometry optimization.
 
 - **lib**: Choose the optimization library.
@@ -389,99 +363,21 @@ The **optimize** section handles geometry optimization.
   - **Options**:
     - `True`: Perform initial SCF iterations at every optimization step.
     - `False`: Do not perform initial SCF iterations after the first optimization step.
-
 </details>
 
-### DLFIND Options \[DLFIND\]
-
+### DLFIND Options \[DLFIND\
 <details>
-<summary>\[DLFIND\]</summary>
-
+<summary>[DLFIND] Defaults</summary>
 | **Keyword** | **Default** | **Description** |
 |-------------|-------------|-----------------|
 | **printl** | 2 | Level of detail in DLFIND output. |
 | **icoord** | 3 | Coordinate system used during optimization. |
 | **opt** | 3 | Optimization method selection. |
 | **ims** | 0 | (No description provided) |
-
 </details>
 
 <details>
-<summary>\[DLFIND\]</summary>
-
-| **Keyword** | **Default** | **Description** |
-|-------------|-------------|-----------------|
-| **printl** | 2 | Level of detail in DLFIND output. |
-| **icoord** | 3 | Coordinate system used during optimization. |
-| **opt** | 3 | Optimization method selection. |
-| **ims** | 0 | (No description provided) |
-
-</details>
-
-### Hessian Calculation Options \[HESS\]
-
-<details>
-<summary>\[HESS\]</summary>
-
-| **Keyword** | **Default** | **Description** |
-|-------------|-------------|-----------------|
-| **type** | numerical | Method for Hessian calculation. |
-| **state** | 0 | Specifies the state for the calculation. |
-| **dx** | 0.01 | Step size for numerical differentiation. |
-| **nproc** | 1 | Number of processors to use. |
-| **read** | False | Option to read Hessian from a file. |
-| **restart** | False | Option to restart from a previous Hessian calculation. |
-| **temperature** | 298.15 | Temperature for thermodynamic calculations. |
-| **clean** | False | Option to clean up intermediate files. |
-
-</details>
-
-### Non-Adiabatic Coupling (NAC) Options \[NAC\]
-
-<details>
-<summary>\[NAC\]</summary>
-
-| **Keyword** | **Default** | **Description** |
-|-------------|-------------|-----------------|
-| **type** | numerical | Method for NAC calculation. |
-| **dt** | 1 | Time step for NAC calculation. |
-| **dx** | 0.0001 | Step size for coordinate displacement. |
-| **bp** | False | (No description provided) |
-| **nproc** | 1 | Number of processors to use. |
-| **restart** | False | Option to restart NAC calculation. |
-| **clean** | False | Option to clean up intermediate files. |
-| **states** | 1 2 | Specifies the states between which NAC is computed. |
-| **alignreorder** | (none) | Option to reorder molecular orbitals (MO) and X components. |
-
-</details>
-
-<details>
-<summary>\[NAC\]</summary>
-
-| **Keyword** | **Default** | **Description** |
-|-------------|-------------|-----------------|
-| **type** | numerical | Method for NAC calculation. |
-| **dt** | 1 | Time step for NAC calculation. |
-| **dx** | 0.0001 | Step size for coordinate displacement. |
-| **bp** | False | (No description provided) |
-| **nproc** | 1 | Number of processors to use. |
-| **restart** | False | Option to restart NAC calculation. |
-| **clean** | False | Option to clean up intermediate files. |
-| **states** | 1 2 | Specifies the states between which NAC is computed. |
-| **alignreorder** | (none) | Option to reorder molecular orbitals (MO) and X components. |
-
-</details>
-
-
-
-
-
-
-
-
-
-### \[dlfind\]
-
+<summary>[DLFIND] Details</summary>
 The **dlfind** section handles the DL-FIND library for geometry optimization.
 
 - **printl**: Set the DL-FIND printing level.
@@ -507,9 +403,26 @@ The **dlfind** section handles the DL-FIND library for geometry optimization.
     - `1`: Conical intersection optimization with penalty function algorithm. _(Requires `\[input\]runtype=meci`)_
     - `2`: Conical intersection optimization with gradient projection algorithm. _(Requires `\[input\]runtype=meci`)_
     - `3`: Conical intersection optimization with Lagrange–Newton algorithm. _(Requires `\[input\]runtype=meci`)_
+</details>
 
-### \[hess\]
+### Hessian Calculation Options \[HESS\]
+<details>
+<summary>[HESS] Defaults</summary>
 
+| **Keyword** | **Default** | **Description** |
+|-------------|-------------|-----------------|
+| **type** | numerical | Method for Hessian calculation. |
+| **state** | 0 | Specifies the state for the calculation. |
+| **dx** | 0.01 | Step size for numerical differentiation. |
+| **nproc** | 1 | Number of processors to use. |
+| **read** | False | Option to read Hessian from a file. |
+| **restart** | False | Option to restart from a previous Hessian calculation. |
+| **temperature** | 298.15 | Temperature for thermodynamic calculations. |
+| **clean** | False | Option to clean up intermediate files. |
+</details>
+
+<details>
+<summary>[HESS] Details</summary>
 The **hess** section handles Hessian and frequency calculations.
 
 - **type**: Set the type of Hessian calculation.
@@ -529,9 +442,26 @@ The **hess** section handles Hessian and frequency calculations.
   - **Options**:
     - `False`: Do not restart the calculation. _(Default)_
     - `True`: Read the stretch data in the `\_num_hess` folder to continue the calculation.
+</details>
 
-### \[nac\]
+### Non-Adiabatic Coupling (NAC) Options \[NAC\]
+<details>
+<summary>[NAC] Defaults</summary>
+| **Keyword** | **Default** | **Description** |
+|-------------|-------------|-----------------|
+| **type** | numerical | Method for NAC calculation. |
+| **dt** | 1 | Time step for NAC calculation. |
+| **dx** | 0.0001 | Step size for coordinate displacement. |
+| **bp** | False | (No description provided) |
+| **nproc** | 1 | Number of processors to use. |
+| **restart** | False | Option to restart NAC calculation. |
+| **clean** | False | Option to clean up intermediate files. |
+| **states** | 1 2 | Specifies the states between which NAC is computed. |
+| **alignreorder** | (none) | Option to reorder molecular orbitals (MO) and X components. |
+</details>
 
+<details>
+<summary>[NAC] Details</summary>
 The **nac** section handles Non-Adiabatic Coupling (NAC) calculations.
 
 - **dt**: Set the distortion time in atomic units (1 au = 0.02418884254 fs) for `runtype=NACME`.
@@ -539,5 +469,6 @@ The **nac** section handles Non-Adiabatic Coupling (NAC) calculations.
   - **Note**: Computes all combinations of states of `nstate` from `\[tdhf\]`. `runtype=NACME` requires a previous point as a JSON file provided by the `FILE2` keyword.
 - **dx**: Set the distortion for `runtype=NAC` (in Bohr).
 - **states**: Specifies the combination of states for each NAC calculation.
+</details>
 
 [Going back to Users' Guides](User%20Documentation)
