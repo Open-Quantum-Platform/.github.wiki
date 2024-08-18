@@ -3,16 +3,14 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
 ## Full input sections and keywords
 
 <details>
-  <summary>***Click me</summary>
+  <summary>Click me</summary>
   
-  ### Heading
-  1. Foo
-  2. Bar
-     * Baz
-     * Qux
+
 
 </details>
 
+<details>
+  <summary>[SYSTEM]</summary>
 ### General Keywords [SYSTEM]
 
 | **Keyword** | **Default** | **Description** |
@@ -25,6 +23,7 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
 | **system**  | (none)      | Defines the molecular geometry, which can be provided as coordinates or an external XYZ file. |
 | **system2** | (none)      | Specifies a second molecular geometry, if needed. |
 | **d4**      | False       | Enables or disables DFT-D4 correction. |
+</details>
 
 ### Initial Guess Settings [GUESS]
 
