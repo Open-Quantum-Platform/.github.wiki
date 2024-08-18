@@ -5,7 +5,7 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
 ### General Keywords \[INPUT\]
 
 <details>
-<summary>\[INPUT\] Defaults</summary>
+<summary>[INPUT] Defaults</summary>
 
 | **Keyword** | **Default** | **Description** |
 |-------------|-------------|-----------------|
@@ -21,7 +21,7 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
 </details>
 
 <details>
-<summary>\[INPUT\] Details</summary>
+<summary>[INPUT] Details</summary>
 
  The \*\*input\*\* section manages the fundamental information about the molecular system.
 
@@ -71,7 +71,7 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
 ### Initial Guess Settings \[GUESS\]
 
 <details>
-<summary>\[GUESS\] Defaults</summary>
+<summary>[GUESS] Defaults</summary>
 
 | **Keyword** | **Default** | **Description** |
 |-------------|-------------|-----------------|
@@ -84,7 +84,7 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
 </details>
 
 <details>
-<summary>\[GUESS\] Details</summary>
+<summary>[GUESS] Details</summary>
 
 The **guess** section handles the guess orbitals.
 
@@ -110,12 +110,12 @@ The **guess** section handles the guess orbitals.
 ### Self-Consistent Field (SCF) Options \[SCF\]
 
 <details>
-<summary>\[SCF\] Defaults</summary>
+<summary>\SCF] Defaults</summary>
  | \*\*Keyword\*\* | \*\*Default\*\* | \*\*Description\*\* | |--------------------|-------------|-----------------| | \*\*type\*\* | rhf | Type of SCF calculation. | | \*\*maxit\*\* | 30 | Maximum number of SCF iterations. | | \*\*maxdiis\*\* | 7 | Maximum size of the DIIS matrix. | | \*\*diis_reset_mod\*\* | 10 | Number of iterations before DIIS reset. | | \*\*diis_reset_conv\*\* | 0.005 | DIIS reset criteria based on error threshold. | | \*\*diis_method_threshold\*\* | 2.0 | Threshold for switching between DIIS methods. | | \*\*diis_type\*\* | cdiis | Default DIIS method. | | \*\*vdiis_cdiis_switch\*\* | 0.3 | Threshold for selecting cDIIS. | | \*\*vdiis_vshift_switch\*\* | 0.003 | Threshold for applying vshift. | | \*\*vshift_cdiis_switch\*\* | 0.3 | Threshold for cDIIS with vshift. | | \*\*vshift\*\* | 0.0 | VSHIFT value. | | \*\*mom\*\* | False | Enables the Maximum Overlap Method (MOM). | | \*\*mom_switch\*\* | 0.003 | MOM activation threshold based on DIIS error. | | \*\*multiplicity\*\* | 1 | Specifies the multiplicity for SCF. | | \*\*conv\*\* | 1.0e-6 | Convergence criteria for DIIS. | | \*\*incremental\*\* | True | Enables incremental Fock build. | | \*\*init_scf\*\* | no | Initial SCF setting. | | \*\*init_it\*\* | 0 | Initial iteration count. | | \*\*save_molden\*\* | True | Option to save a Molden file. |
 </details>
 
 <details>
-<summary>\[SCF\] Details</summary>
+<summary>[SCF] Details</summary>
 
 The **scf** section handles time-independent calculations.
 
@@ -161,7 +161,7 @@ The **scf** section handles time-independent calculations.
 ### DFT Grid Settings \[DFTGRID\]
 
 <details>
-<summary>\[DFTGRID\]</summary>
+<summary>[DFTGRID] Defaults</summary>
 
 | **Keyword** | **Default** | **Description** |
 |-------------|-------------|-----------------|
@@ -178,7 +178,26 @@ The **scf** section handles time-independent calculations.
 | **grid_ao_pruned** | True | Enables AO-based pruning. |
 | **grid_ao_threshold** | 1.0e-15 | Threshold for AO pruning. |
 | **grid_ao_sparsity_ratio** | 0.9 | Sparsity ratio for AO pruning. |
+</details>
+<details>
+<summary>[DFTGRID] Details</summary>
+### \[dftgrid\]
 
+The **dftgrid** section handles the accuracy of DFT calculations.
+
+- **rad_type**: Choose the radial point sampling method for electronic integrals.
+  - **Default**: `mhl`
+- **rad_npts**: Set the number of radial points for electronic integrals.
+  - **Default**: `50`
+- **ang_npts**: Set the number of angular points for electronic integrals.
+  - **Default**: `194`
+- **partfun**: Choose the partition function for electronic integrals.
+  - **Default**: `ssf`
+- **pruned**: Choose the orbital pruning method for electronic integrals.
+  - **Options**:
+    - `empty`: No pruning.
+    - `sg1`: SG-1 pruning. _(Default)_
+    - `ao`: Prune atomic orbitals.
 </details>
 
 ### Time-Dependent Hartree-Fock (TDHF) Options \[TDHF\]
@@ -391,23 +410,7 @@ The **scf** section handles time-independent calculations.
 
 </details>
 
-### \[dftgrid\]
 
-The **dftgrid** section handles the accuracy of DFT calculations.
-
-- **rad_type**: Choose the radial point sampling method for electronic integrals.
-  - **Default**: `mhl`
-- **rad_npts**: Set the number of radial points for electronic integrals.
-  - **Default**: `50`
-- **ang_npts**: Set the number of angular points for electronic integrals.
-  - **Default**: `194`
-- **partfun**: Choose the partition function for electronic integrals.
-  - **Default**: `ssf`
-- **pruned**: Choose the orbital pruning method for electronic integrals.
-  - **Options**:
-    - `empty`: No pruning.
-    - `sg1`: SG-1 pruning. _(Default)_
-    - `ao`: Prune atomic orbitals.
 
 ### \[tdhf\]
 
