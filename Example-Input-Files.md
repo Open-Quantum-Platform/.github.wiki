@@ -15,6 +15,8 @@ At the end of each tutorial, you will find a corresponding log file for the inpu
 - [Energy Calculation with SF-TDDFT](SF-TDDFT Energy)
 - [Gradient Calculation with SF-TDDFT](SF-TDDFT Gradient)
 - [TDDFT Examples](TDDFT Examples)
+- [Energy Calculation with TDDFT](TDDFT Energy)
+- [Gradient Calculation with TDDFT](TDDFT Gradient)
 - [DFT Examples](DFT Examples)
 - [Hessian Examples](Hessian Examples)
 - [Optimization Examples](Optimization Examples)
