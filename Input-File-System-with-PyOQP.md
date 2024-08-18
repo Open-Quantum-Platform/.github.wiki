@@ -20,6 +20,7 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
 
 <details>
 <summary>[INPUT] Details</summary>
+
  The \*\*input\*\* section manages the fundamental information about the molecular system.
 
 - **charge**: Specifies the total molecular charge.
@@ -67,6 +68,7 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
 ### Initial Guess Settings \[GUESS\]
 <details>
 <summary>[GUESS] Defaults</summary>
+
 | **Keyword** | **Default** | **Description** |
 |-------------|-------------|-----------------|
 | **type** | huckel | Method for generating the initial guess. |
@@ -102,6 +104,7 @@ The **guess** section handles the guess orbitals.
 ### Self-Consistent Field (SCF) Options \[SCF\]
 <details>
 <summary>[SCF] Defaults</summary>
+
  | \*\*Keyword\*\* | \*\*Default\*\* | \*\*Description\*\* | |--------------------|-------------|-----------------| | \*\*type\*\* | rhf | Type of SCF calculation. | | \*\*maxit\*\* | 30 | Maximum number of SCF iterations. | | \*\*maxdiis\*\* | 7 | Maximum size of the DIIS matrix. | | \*\*diis_reset_mod\*\* | 10 | Number of iterations before DIIS reset. | | \*\*diis_reset_conv\*\* | 0.005 | DIIS reset criteria based on error threshold. | | \*\*diis_method_threshold\*\* | 2.0 | Threshold for switching between DIIS methods. | | \*\*diis_type\*\* | cdiis | Default DIIS method. | | \*\*vdiis_cdiis_switch\*\* | 0.3 | Threshold for selecting cDIIS. | | \*\*vdiis_vshift_switch\*\* | 0.003 | Threshold for applying vshift. | | \*\*vshift_cdiis_switch\*\* | 0.3 | Threshold for cDIIS with vshift. | | \*\*vshift\*\* | 0.0 | VSHIFT value. | | \*\*mom\*\* | False | Enables the Maximum Overlap Method (MOM). | | \*\*mom_switch\*\* | 0.003 | MOM activation threshold based on DIIS error. | | \*\*multiplicity\*\* | 1 | Specifies the multiplicity for SCF. | | \*\*conv\*\* | 1.0e-6 | Convergence criteria for DIIS. | | \*\*incremental\*\* | True | Enables incremental Fock build. | | \*\*init_scf\*\* | no | Initial SCF setting. | | \*\*init_it\*\* | 0 | Initial iteration count. | | \*\*save_molden\*\* | True | Option to save a Molden file. |
 </details>
 
@@ -150,6 +153,7 @@ The **scf** section handles time-independent calculations.
 ### DFT Grid Settings \[DFTGRID\]
 <details>
 <summary>[DFTGRID] Defaults</summary>
+
 | **Keyword** | **Default** | **Description** |
 |-------------|-------------|-----------------|
 | **hfscale** | -1.0 | Exact exchange scale factor. |
@@ -189,6 +193,7 @@ The **dftgrid** section handles the accuracy of DFT calculations.
 ### Time-Dependent Hartree-Fock (TDHF) Options \[TDHF\]
 <details>
 <summary>[TDHF] Defaults</summary>
+
 | **Keyword** | **Default** | **Description** |
 |-------------|-------------|-----------------|
 | **type** | rpa | Type of TDHF calculation. |
@@ -369,6 +374,7 @@ The **optimize** section handles geometry optimization.
 ### DLFIND Options \[DLFIND\
 <details>
 <summary>[DLFIND] Defaults</summary>
+
 | **Keyword** | **Default** | **Description** |
 |-------------|-------------|-----------------|
 | **printl** | 2 | Level of detail in DLFIND output. |
@@ -448,6 +454,7 @@ The **hess** section handles Hessian and frequency calculations.
 ### Non-Adiabatic Coupling (NAC) Options \[NAC\]
 <details>
 <summary>[NAC] Defaults</summary>
+
 | **Keyword** | **Default** | **Description** |
 |-------------|-------------|-----------------|
 | **type** | numerical | Method for NAC calculation. |
