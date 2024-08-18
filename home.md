@@ -1,6 +1,6 @@
 Welcome to Open Quantum Platform Documentation! This is the Wiki page for Open Quantum Platform.
 
-**OpenQP** (Open Quantum Platform) is a new open-source quantum chemistry library developed to address sustainability and interoperability challenges in the field of computational chemistry. **OpenQP** offers various popular quantum chemical theories as autonomous **modules**, including energy and gradient calculations for HF, DFT, TDDFT, SF-TDDFT, and MRSF-TDDFT. These modules facilitate easy integration with third-party software.
+**OpenQP** (Open Quantum Platform) is a new open-source quantum chemistry platform developed to address sustainability and interoperability challenges in the field of computational chemistry. **OpenQP** offers various popular quantum chemical theories as autonomous **modules**, including energy and gradient calculations for HF, DFT, TDDFT, SF-TDDFT, and MRSF-TDDFT. These modules facilitate easy integration with third-party software.
 
 A scientifically notable feature of **OpenQP** is the innovative Mixed-Reference Spin-Flip Time-Dependent Density Functional Theory (MRSF-TDDFT) and its customized exchange-correlation functionals, such as the DTCAM series of VAEE, XI, XIV, AEE, and VEE. This significantly broadens the applicability of DFT and TDDFT. **OpenQP** also supports parallel execution and is optimized with BLAS and LAPACK for high performance. Future enhancements, including EKT-MRSF-TDDFT and SOC-MRSF-TDDFT, will further expand **OpenQP**'s capabilities.
 
