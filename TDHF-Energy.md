@@ -84,18 +84,7 @@ D   O
 ```
 </details>
  
-- **functional**: Specifies the DFT functional to be used. bhhlyp is a hybrid functional that combines Hartree-Fock exchange with B88 exchange and LYP correlation. It's known for its good performance in a variety of systems.
-<details><summary>Just for your information, here are some more explanation on BHHLYP</summary>
 
-The BHHLYP functional is unique in its approach to mixing exact exchange with DFT exchange-correlation terms. Specifically, it combines:
-
--     50% of exact exchange from Hartree-Fock theory,
--    50% of exchange from the B88 functional (developed by Becke in 1988),
--     and correlation from the LYP functional (developed by Lee, Yang, and Parr).
-
-This particular combination is designed to balance the need for accurate exchange energy representation with the computational efficiency and additional electron correlation effects provided by DFT.
-
-</details>
 
 - **method**: Indicates the computational method, tdhf for time-dependent Hartree-Fock.
 
@@ -116,6 +105,7 @@ This particular combination is designed to balance the need for accurate exchang
 **[tdhf] Section**
 
 - nstate: The number of states for which the energy will be calculated, including the ground state. A value of 3 means the calculation will cover the ground state and two excited states, providing insight into the low-lying electronic excitations of the molecule.
+
 
 
 [Back](Example%20Input%20Files)
