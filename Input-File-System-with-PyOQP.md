@@ -2,9 +2,10 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
 
 ## Full input sections and keywords
 
+### General Keywords [SYSTEM]
 <details>
   <summary>[SYSTEM]</summary>
-### General Keywords [SYSTEM]
+
 
 | **Keyword** | **Default** | **Description** |
 |-------------|-------------|-----------------|
@@ -18,9 +19,9 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
 | **d4**      | False       | Enables or disables DFT-D4 correction. |
 </details>
 
+### Initial Guess Settings [GUESS]
 <details>
   <summary>[GUESS]</summary>
-### Initial Guess Settings [GUESS]
 
 | **Keyword**      | **Default** | **Description** |
 |------------------|-------------|-----------------|
@@ -31,10 +32,10 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
 | **continue_geom** | False      | Specifies whether to use molecular geometry from a JSON file. |
 </details>
 
-<details>
-  <summary>[SCF]</summary>
 ### Self-Consistent Field (SCF) Options [SCF]
 
+<details>
+  <summary>[SCF]</summary>
 | **Keyword**        | **Default** | **Description** |
 |--------------------|-------------|-----------------|
 | **type**           | rhf         | Type of SCF calculation. |
@@ -58,9 +59,9 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
 | **save_molden**    | True        | Option to save a Molden file. |
 </details>
 
+### DFT Grid Settings [DFTGRID]
 <details>
   <summary>[DFTGRID]</summary>
-### DFT Grid Settings [DFTGRID]
 
 | **Keyword**      | **Default** | **Description** |
 |------------------|-------------|-----------------|
@@ -79,9 +80,9 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
 | **grid_ao_sparsity_ratio** | 0.9 | Sparsity ratio for AO pruning. |
 </details>
 
+### Time-Dependent Hartree-Fock (TDHF) Options [TDHF]
 <details>
   <summary>[TDHF]</summary>
-### Time-Dependent Hartree-Fock (TDHF) Options [TDHF]
 
 | **Keyword**        | **Default** | **Description** |
 |--------------------|-------------|-----------------|
@@ -105,9 +106,9 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
 | **conf_threshold** | 5.0e-2      | Threshold for printing important configurations. |
 </details>
 
+### Properties Calculation [Properties]
 <details>
   <summary>[Properties]</summary>
-### Properties Calculation [Properties]
 
 | **Keyword**      | **Default** | **Description** |
 |------------------|-------------|-----------------|
@@ -121,9 +122,9 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
 | **back_door**    | False       | Enables backdoor settings. |
 </details>
 
+### Optimization Options [OPTIMIZE]
 <details>
   <summary>[OPTIMIZE]</summary>
-### Optimization Options [OPTIMIZE]
 
 | **Keyword**        | **Default** | **Description** |
 |--------------------|-------------|-----------------|
@@ -149,9 +150,9 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
 | **init_scf**       | False       | Initial SCF option. |
 </details>
 
+### DLFIND Options [DLFIND]
 <details>
   <summary>[DLFIND]</summary>
-### DLFIND Options [DLFIND]
 
 | **Keyword** | **Default** | **Description** |
 |-------------|-------------|-----------------|
@@ -161,9 +162,9 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
 | **ims**     | 0           | (No description provided) |
 </details>
 
+### Hessian Calculation Options [HESS]
 <details>
   <summary>[HESS]</summary>
-### Hessian Calculation Options [HESS]
 
 | **Keyword**   | **Default** | **Description** |
 |---------------|-------------|-----------------|
@@ -177,9 +178,9 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
 | **clean**     | False       | Option to clean up intermediate files. |
 </details>
 
+### Non-Adiabatic Coupling (NAC) Options [NAC]
 <details>
   <summary>[NAC]</summary>
-### Non-Adiabatic Coupling (NAC) Options [NAC]
 
 | **Keyword**   | **Default** | **Description** |
 |---------------|-------------|-----------------|
