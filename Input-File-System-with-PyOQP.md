@@ -4,7 +4,8 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
 
 ### General Keywords [SYSTEM]
 <details>
-  <summary>[SYSTEM]</summary>
+Default
+ Default <summary>[SYSTEM]</summary>
 
 | **Keyword** | **Default** | **Description** |
 |-------------|-------------|-----------------|
