@@ -137,3 +137,7 @@ This particular combination is designed to balance the need for accurate exchang
 - **istate**: Targets the second excited state (istate=2) for the MEP calculation, aiming to explore the transition pathway from this specific state.
 
 - **energy_shift, step_size, step_tol, rmsd_grad, max_grad**: These parameters fine-tune the optimization process, adjusting the energy criteria, step sizes, and convergence thresholds to ensure accurate and efficient mapping of the Minimum Energy Path.
+
+
+
+[Back](Example%20Input%20Files)
