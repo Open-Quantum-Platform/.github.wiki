@@ -8,7 +8,7 @@ system=
 charge=0
 runtype=energy
 basis=6-31gs
-functional=b3lyp5
+functional=bbhlyp
 method=tdhf
 
 [guess]
