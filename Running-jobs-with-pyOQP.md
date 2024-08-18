@@ -9,13 +9,7 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
 
 2. import in Python
 
-      ```
-      from oqp.oqp import QOP
-      calc = OQP(project=project_name,
-                 input_file=input_name,
-                 log=log_name)
-      calc.run()
-      ```
+TBA
 
 [Going back to Users' Guides](User%20Documentation)
 
