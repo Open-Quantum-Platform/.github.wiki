@@ -14,7 +14,6 @@ Overall, **OpenQP** and **PyOQP** align with modern trends in high-performance s
 - [Users' Guides](User%20Documentation)
 - [Developers' Guides](Developer's%20Documentation)
 - [Administrators' Guides](Administration%20Documentation)
-- [Understanding MRSF-TDDFT](Understanding%20MRSF-TDDFT)
 - [External Software](External Software)
 - [References](References)
 
