@@ -526,5 +526,3 @@ The **nac** section handles Non-Adiabatic Coupling (NAC) calculations.
 
 
 [Going back to Users' Guides](User%20Documentation)
-
-[Going back to Main](Open%20Quantum%20Platform%20Documentation)
