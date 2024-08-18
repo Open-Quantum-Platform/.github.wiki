@@ -23,7 +23,6 @@ At the end of each tutorial, you will find a corresponding log file for the inpu
 - [Optimization Calculation with MRSF-TDDFT](MRSF-TDDFT Optimization)
 - [Optimization Calculation with MRSF-TDDFT Minimum Energy Path(MEP)](MRSF-TDDFT MEP Optimization)
 - [Optimization Calculation with MRSF-TDDFT Minimum Energy Conical Intersection(MECI)](MRSF-TDDFT MECI Optimization)
-- [TDHF Examples](TDHF Examples)
 - [Energy Calculation with TDHF](TDHF Energy)
 - [Gradient Calculation with TDHF](TDHF Gradient)
 - [NACME Examples](NACME Examples)
