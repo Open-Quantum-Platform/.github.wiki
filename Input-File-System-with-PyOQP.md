@@ -3,13 +3,6 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
 ## Full input sections and keywords
 
 <details>
-  <summary>Click me</summary>
-  
-
-
-</details>
-
-<details>
   <summary>[SYSTEM]</summary>
 ### General Keywords [SYSTEM]
 
@@ -25,6 +18,8 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
 | **d4**      | False       | Enables or disables DFT-D4 correction. |
 </details>
 
+<details>
+  <summary>[SYSTEM]</summary>
 ### Initial Guess Settings [GUESS]
 
 | **Keyword**      | **Default** | **Description** |
@@ -34,7 +29,10 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
 | **file2**        | (none)      | Name of the second JSON checkpoint file. |
 | **save_mol**     | False       | Option to save a JSON file after the job is completed. |
 | **continue_geom** | False      | Specifies whether to use molecular geometry from a JSON file. |
+</details>
 
+<details>
+  <summary>[SYSTEM]</summary>
 ### Self-Consistent Field (SCF) Options [SCF]
 
 | **Keyword**        | **Default** | **Description** |
@@ -58,7 +56,10 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
 | **init_scf**       | no          | Initial SCF setting. |
 | **init_it**        | 0           | Initial iteration count. |
 | **save_molden**    | True        | Option to save a Molden file. |
+</details>
 
+<details>
+  <summary>[SYSTEM]</summary>
 ### DFT Grid Settings [DFTGRID]
 
 | **Keyword**      | **Default** | **Description** |
@@ -76,7 +77,10 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
 | **grid_ao_pruned** | True      | Enables AO-based pruning. |
 | **grid_ao_threshold** | 1.0e-15 | Threshold for AO pruning. |
 | **grid_ao_sparsity_ratio** | 0.9 | Sparsity ratio for AO pruning. |
+</details>
 
+<details>
+  <summary>[SYSTEM]</summary>
 ### Time-Dependent Hartree-Fock (TDHF) Options [TDHF]
 
 | **Keyword**        | **Default** | **Description** |
@@ -99,7 +103,10 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
 | **spc_ovov**       | -1.0        | Spin-pair coupling parameter for open virtual MOs (MRSF). |
 | **spc_coov**       | -1.0        | Spin-pair coupling parameter for closed and open virtual MOs (MRSF). |
 | **conf_threshold** | 5.0e-2      | Threshold for printing important configurations. |
+</details>
 
+<details>
+  <summary>[SYSTEM]</summary>
 ### Properties Calculation [Properties]
 
 | **Keyword**      | **Default** | **Description** |
@@ -112,7 +119,10 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
 | **export**       | False       | Export option. |
 | **title**        | (none)      | Title for the output. |
 | **back_door**    | False       | Enables backdoor settings. |
+</details>
 
+<details>
+  <summary>[SYSTEM]</summary>
 ### Optimization Options [OPTIMIZE]
 
 | **Keyword**        | **Default** | **Description** |
@@ -137,7 +147,10 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
 | **pen_incre**      | 1.0         | Increment for penalty method. |
 | **gap_weight**     | 1.0         | Weight for energy gap in optimization. |
 | **init_scf**       | False       | Initial SCF option. |
+</details>
 
+<details>
+  <summary>[SYSTEM]</summary>
 ### DLFIND Options [DLFIND]
 
 | **Keyword** | **Default** | **Description** |
@@ -146,7 +159,10 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
 | **icoord**  | 3           | Coordinate system used during optimization. |
 | **opt**     | 3           | Optimization method selection. |
 | **ims**     | 0           | (No description provided) |
+</details>
 
+<details>
+  <summary>[SYSTEM]</summary>
 ### Hessian Calculation Options [HESS]
 
 | **Keyword**   | **Default** | **Description** |
@@ -159,7 +175,10 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
 | **restart**   | False       | Option to restart from a previous Hessian calculation. |
 | **temperature** | 298.15    | Temperature for thermodynamic calculations. |
 | **clean**     | False       | Option to clean up intermediate files. |
+</details>
 
+<details>
+  <summary>[SYSTEM]</summary>
 ### Non-Adiabatic Coupling (NAC) Options [NAC]
 
 | **Keyword**   | **Default** | **Description** |
@@ -173,7 +192,7 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
 | **clean**     | False       | Option to clean up intermediate files. |
 | **states**    | 1 2         | Specifies the states between which NAC is computed. |
 | **alignreorder** | (none)   | Option to reorder molecular orbitals (MO) and X components. |
-
+</details>
 
 
 ## Details for keywords
