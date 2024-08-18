@@ -14,6 +14,5 @@ Overall, **OpenQP** and **PyOQP** align with modern trends in high-performance s
 - [Users' Guides](User%20Documentation)
 - [Developers' Guides](Developer's%20Documentation)
 - [Administrators' Guides](Administration%20Documentation)
-- [External Software](External Software)
 - [References](References)
 
