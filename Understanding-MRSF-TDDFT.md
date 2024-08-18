@@ -251,4 +251,4 @@ The results of singlets and triplets by various methods are summarized in the ta
 ![Be Atom Table](uploads/9296dd945014147dee4b6548b509a729/Be_atom.png)
 
 
-[Going back to Main](Home)
+[Going back to Users' Guides](User%20Documentation)
