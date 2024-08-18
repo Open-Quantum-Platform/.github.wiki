@@ -31,6 +31,9 @@ To download the source files for OpenQP, use the following command:
 
 ```bash
 git clone ssh://git@github.com:Open-Quantum-Platform/openqp.git
+```
+or
+```
 git clone https://github.com/Open-Quantum-Platform/openqp.git
 ```
 
