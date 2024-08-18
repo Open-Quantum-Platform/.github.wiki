@@ -1,4 +1,4 @@
-To harness the strengths of different programming languages, the core routines of the Open Quantum Platform (**OpenQP**) are encapsulated in a Python library, **liboqp.so**, using **ISO_C_BINDING** and **CFFI**. In this framework (see Fig. 1), high-performance languages like Fortran, C, and C++ are used to build the underlying library, while Python provides an accessible execution environment for these optimized routines. This approach combines the flexibility and user-friendliness of Python with the efficiency and speed of compiled languages.
+To harness the strengths of different programming languages, the core routines of the Open Quantum Platform (**OpenQP**) are encapsulated in a Python library, **liboqp.so**, using **ISO_C_BINDING** and **CFFI**. In this framework, high-performance languages like Fortran, C, and C++ are used to build the underlying library, while Python provides an accessible execution environment for these optimized routines. This approach combines the flexibility and user-friendliness of Python with the efficiency and speed of compiled languages.
 
 
 ![scheme-2](uploads/284fe2f822a774f7fadd7e9c7a0c9a55/scheme-2.png)
