@@ -2,9 +2,9 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
 
 ## Full input sections and keywords
 
-### General Keywords [SYSTEM]
+### General Keywords [INPUT]
 <details>
-  <summary>[SYSTEM] Defaults</summary>
+  <summary>[INPUT] Defaults</summary>
 
 | **Keyword** | **Default** | **Description** |
 |-------------|-------------|-----------------|
@@ -18,18 +18,56 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
 | **d4**      | False       | Enables or disables DFT-D4 correction. |
 </details>
 <details>
-  <summary>[SYSTEM] Details</summary>
+  <summary>[INPUT] Details</summary>
+The **input** section manages the fundamental information about the molecular system.
 
-| **Keyword** | **Default** | **Description** |
-|-------------|-------------|-----------------|
-| **charge**  | 0           | Specifies the molecular charge. |
-| **basis**   | (none)      | Defines the basis set. |
-| **functional** | (none)  | Specifies the exchange-correlation functional. |
-| **method**  | hf          | Defines the quantum mechanical method. |
-| **runtype** | energy      | Indicates the type of calculation to perform. |
-| **system**  | (none)      | Defines the molecular geometry, which can be provided as coordinates or an external XYZ file. |
-| **system2** | (none)      | Specifies a second molecular geometry, if needed. |
-| **d4**      | False       | Enables or disables DFT-D4 correction. |
+- **charge**: Specifies the total molecular charge.
+  - **Default**: `0`
+
+- **basis**: Sets the basis set for the calculation.
+  - **Details**: Check available options in the `opq/share/basis_sets` directory.
+  - **Default**: *None* (no default value)
+
+- **functional**: Defines the functional to be used.
+  - **Details**: Use DTCAM-TUNE for tuning and optimizing the functionals. For more information, visit the [DTCAM-Functionals](DTCAM-Functionals) page. Special functionals like DTCAM-VEE, DTCAM-AEE, DTCAM-XI, DTCAM-XIV, DTCAM-VAEE are available.
+  - **Default**: *None* (will default to Hartree-Fock if not set)
+
+- **method**: Specifies the type of HF/DFT calculation to perform.
+  - **Options**:
+    - `hf`: Time-independent calculations, including HF and DFT. *(Default)*
+    - `tdhf`: Time-dependent calculations, including TDDFT and MRSF-TDDFT.
+
+- **runtype**: Selects the type of OQP calculation to perform.
+  - **Options**:
+    - `energy`: Single-point energy calculation. *(Default)*
+    - `grad`: Single-point energy calculation along with gradients.
+    - `hess`: Frequency calculation.
+    - `nac`: Non-adiabatic coupling calculation.
+    - `nacme`: Computes NAC along the distortion `dt`.
+    - `soc`: Spin-orbit coupling calculation. *(Not available yet)*
+    - `optimize`: Local minimum geometry optimization.
+    - `meci`: Minimum energy conical intersection optimization.
+    - `mep`: Minimum energy path calculation.
+    - `ts`: Transition state optimization.
+    - `neb`: Nudged elastic band calculation. *(Not available yet)*
+
+- **system**: Specifies the molecular structure or the XYZ file containing it.
+  - **Options**:
+    - `system=filename.xyz`: Opens a specified XYZ file.
+    - Alternatively, you can input coordinates directly in the next lines as shown below:
+      ```
+      system=
+           O  -0.0000000000   0.0000000000  -0.0410615540
+           H  -0.5331943294   0.5331943294  -0.6144692230
+           H   0.5331943294  -0.5331943294  -0.6144692230
+      ```
+
+- **d4**: Applies DFT-D4 dispersion correction.
+  - **Options**:
+    - `False`: Do not compute DFT-D4 corrections based on the functional. *(Default)*
+    - `True`: Compute DFT-D4 corrections for energy and gradients. Note that some functionals may not be supported.
+
+
 </details>
 
 ### Initial Guess Settings [GUESS]
@@ -44,9 +82,44 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
 | **save_mol**     | False       | Option to save a JSON file after the job is completed. |
 | **continue_geom** | False      | Specifies whether to use molecular geometry from a JSON file. |
 </details>
+<details>
+  <summary>[GUESS]</summary>
+
+| **Keyword**      | **Default** | **Description** |
+|------------------|-------------|-----------------|
+| **type**         | huckel      | Method for generating the initial guess. |
+| **file**         | (none)      | Name of the JSON checkpoint file. |
+| **file2**        | (none)      | Name of the second JSON checkpoint file. |
+| **save_mol**     | False       | Option to save a JSON file after the job is completed. |
+| **continue_geom** | False      | Specifies whether to use molecular geometry from a JSON file. |
+</details>
 
 ### Self-Consistent Field (SCF) Options [SCF]
 
+<details>
+  <summary>[SCF]</summary>
+| **Keyword**        | **Default** | **Description** |
+|--------------------|-------------|-----------------|
+| **type**           | rhf         | Type of SCF calculation. |
+| **maxit**          | 30          | Maximum number of SCF iterations. |
+| **maxdiis**        | 7           | Maximum size of the DIIS matrix. |
+| **diis_reset_mod** | 10          | Number of iterations before DIIS reset. |
+| **diis_reset_conv** | 0.005      | DIIS reset criteria based on error threshold. |
+| **diis_method_threshold** | 2.0 | Threshold for switching between DIIS methods. |
+| **diis_type**      | cdiis       | Default DIIS method. |
+| **vdiis_cdiis_switch** | 0.3     | Threshold for selecting cDIIS. |
+| **vdiis_vshift_switch** | 0.003  | Threshold for applying vshift. |
+| **vshift_cdiis_switch** | 0.3    | Threshold for cDIIS with vshift. |
+| **vshift**         | 0.0         | VSHIFT value. |
+| **mom**            | False       | Enables the Maximum Overlap Method (MOM). |
+| **mom_switch**     | 0.003       | MOM activation threshold based on DIIS error. |
+| **multiplicity**   | 1           | Specifies the multiplicity for SCF. |
+| **conv**           | 1.0e-6      | Convergence criteria for DIIS. |
+| **incremental**    | True        | Enables incremental Fock build. |
+| **init_scf**       | no          | Initial SCF setting. |
+| **init_it**        | 0           | Initial iteration count. |
+| **save_molden**    | True        | Option to save a Molden file. |
+</details>
 <details>
   <summary>[SCF]</summary>
 | **Keyword**        | **Default** | **Description** |
@@ -118,6 +191,30 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
 | **spc_coov**       | -1.0        | Spin-pair coupling parameter for closed and open virtual MOs (MRSF). |
 | **conf_threshold** | 5.0e-2      | Threshold for printing important configurations. |
 </details>
+<details>
+  <summary>[TDHF]</summary>
+
+| **Keyword**        | **Default** | **Description** |
+|--------------------|-------------|-----------------|
+| **type**           | rpa         | Type of TDHF calculation. |
+| **maxit**          | 50          | Maximum number of Davidson iterations. |
+| **maxit_zv**       | 50          | Maximum number of Z-vector iterations. |
+| **multiplicity**   | 1           | Spin multiplicity. |
+| **conv**           | 1.0e-6      | Convergence criteria for Davidson. |
+| **nstate**         | 1           | Number of states to compute. |
+| **zvconv**         | 1.0e-6      | Convergence criteria for Z-vector. |
+| **nvdav**          | 50          | Number of Davidson vectors. |
+| **tlf**            | 2           | TLF method. |
+| **hfscale**        | -1.0        | Exact exchange scale factor. |
+| **cam_flag**       | False       | Enables CAM functional. |
+| **cam_alpha**      | -1.0        | Alpha parameter for CAM. |
+| **cam_beta**       | -1.0        | Beta parameter for CAM. |
+| **cam_mu**         | -1.0        | Mu parameter for CAM. |
+| **spc_coco**       | 1.0         | Spin-pair coupling parameter for closed and open virtual MOs (MRSF). |
+| **spc_ovov**       | -1.0        | Spin-pair coupling parameter for open virtual MOs (MRSF). |
+| **spc_coov**       | -1.0        | Spin-pair coupling parameter for closed and open virtual MOs (MRSF). |
+| **conf_threshold** | 5.0e-2      | Threshold for printing important configurations. |
+</details>
 
 ### Properties Calculation [Properties]
 <details>
@@ -162,8 +259,44 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
 | **gap_weight**     | 1.0         | Weight for energy gap in optimization. |
 | **init_scf**       | False       | Initial SCF option. |
 </details>
+<details>
+  <summary>[OPTIMIZE]</summary>
+
+| **Keyword**        | **Default** | **Description** |
+|--------------------|-------------|-----------------|
+| **lib**            | scipy       | Optimization engine. |
+| **optimizer**      | bfgs        | Optimization algorithm. |
+| **step_size**      | 0.1         | Step size for optimization. |
+| **step_tol**       | 1e-2        | Tolerance for step size. |
+| **maxit**          | 30          | Maximum number of optimization iterations. |
+| **mep_maxit**      | 10          | Maximum iterations for MEP optimization. |
+| **rmsd_grad**      | 1e-4        | RMSD criteria for gradients. |
+| **rmsd_step**      | 1e-3        | RMSD criteria for step size. |
+| **max_grad**       | 3e-4        | Maximum gradient criteria. |
+| **max_step**       | 2e-3        | Maximum step size criteria. |
+| **istate**         | 0           | First state for optimization. |
+| **jstate**         | 1           | Second state for optimization. |
+| **energy_shift**   | 1e-6        | Energy shift criteria. |
+| **energy_gap**     | 1e-5        | Energy gap criteria. |
+| **meci_search**    | penalty     | Method for MECI searching. |
+| **pen_sigma**      | 1.0         | Sigma value for penalty method. |
+| **pen_alpha**      | 0.0         | Alpha value for penalty method. |
+| **pen_incre**      | 1.0         | Increment for penalty method. |
+| **gap_weight**     | 1.0         | Weight for energy gap in optimization. |
+| **init_scf**       | False       | Initial SCF option. |
+</details>
 
 ### DLFIND Options [DLFIND]
+<details>
+  <summary>[DLFIND]</summary>
+
+| **Keyword** | **Default** | **Description** |
+|-------------|-------------|-----------------|
+| **printl**  | 2           | Level of detail in DLFIND output. |
+| **icoord**  | 3           | Coordinate system used during optimization. |
+| **opt**     | 3           | Optimization method selection. |
+| **ims**     | 0           | (No description provided) |
+</details>
 <details>
   <summary>[DLFIND]</summary>
 
@@ -192,6 +325,21 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
 </details>
 
 ### Non-Adiabatic Coupling (NAC) Options [NAC]
+<details>
+  <summary>[NAC]</summary>
+
+| **Keyword**   | **Default** | **Description** |
+|---------------|-------------|-----------------|
+| **type**      | numerical   | Method for NAC calculation. |
+| **dt**        | 1           | Time step for NAC calculation. |
+| **dx**        | 0.0001      | Step size for coordinate displacement. |
+| **bp**        | False       | (No description provided) |
+| **nproc**     | 1           | Number of processors to use. |
+| **restart**   | False       | Option to restart NAC calculation. |
+| **clean**     | False       | Option to clean up intermediate files. |
+| **states**    | 1 2         | Specifies the states between which NAC is computed. |
+| **alignreorder** | (none)   | Option to reorder molecular orbitals (MO) and X components. |
+</details>
 <details>
   <summary>[NAC]</summary>
 
