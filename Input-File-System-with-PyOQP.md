@@ -105,7 +105,27 @@ The **guess** section handles the guess orbitals.
 <details>
 <summary>[SCF] Defaults</summary>
 
- | \*\*Keyword\*\* | \*\*Default\*\* | \*\*Description\*\* | |--------------------|-------------|-----------------| | \*\*type\*\* | rhf | Type of SCF calculation. | | \*\*maxit\*\* | 30 | Maximum number of SCF iterations. | | \*\*maxdiis\*\* | 7 | Maximum size of the DIIS matrix. | | \*\*diis_reset_mod\*\* | 10 | Number of iterations before DIIS reset. | | \*\*diis_reset_conv\*\* | 0.005 | DIIS reset criteria based on error threshold. | | \*\*diis_method_threshold\*\* | 2.0 | Threshold for switching between DIIS methods. | | \*\*diis_type\*\* | cdiis | Default DIIS method. | | \*\*vdiis_cdiis_switch\*\* | 0.3 | Threshold for selecting cDIIS. | | \*\*vdiis_vshift_switch\*\* | 0.003 | Threshold for applying vshift. | | \*\*vshift_cdiis_switch\*\* | 0.3 | Threshold for cDIIS with vshift. | | \*\*vshift\*\* | 0.0 | VSHIFT value. | | \*\*mom\*\* | False | Enables the Maximum Overlap Method (MOM). | | \*\*mom_switch\*\* | 0.003 | MOM activation threshold based on DIIS error. | | \*\*multiplicity\*\* | 1 | Specifies the multiplicity for SCF. | | \*\*conv\*\* | 1.0e-6 | Convergence criteria for DIIS. | | \*\*incremental\*\* | True | Enables incremental Fock build. | | \*\*init_scf\*\* | no | Initial SCF setting. | | \*\*init_it\*\* | 0 | Initial iteration count. | | \*\*save_molden\*\* | True | Option to save a Molden file. |
+| \*\*Keyword\*\* | \*\*Default\*\* | \*\*Description\*\* | 
+|--------------------|-------------|-----------------| 
+| \*\*type\*\* | rhf | Type of SCF calculation. | 
+| \*\*maxit\*\* | 30 | Maximum number of SCF iterations. | 
+| \*\*maxdiis\*\* | 7 | Maximum size of the DIIS matrix. | 
+| \*\*diis_reset_mod\*\* | 10 | Number of iterations before DIIS reset. | 
+| \*\*diis_reset_conv\*\* | 0.005 | DIIS reset criteria based on error threshold. | 
+| \*\*diis_method_threshold\*\* | 2.0 | Threshold for switching between DIIS methods. | 
+| \*\*diis_type\*\* | cdiis | Default DIIS method. | 
+| \*\*vdiis_cdiis_switch\*\* | 0.3 | Threshold for selecting cDIIS. | 
+| \*\*vdiis_vshift_switch\*\* | 0.003 | Threshold for applying vshift. | 
+| \*\*vshift_cdiis_switch\*\* | 0.3 | Threshold for cDIIS with vshift. | 
+| \*\*vshift\*\* | 0.0 | VSHIFT value. | 
+| \*\*mom\*\* | False | Enables the Maximum Overlap Method (MOM). | 
+| \*\*mom_switch\*\* | 0.003 | MOM activation threshold based on DIIS error. | 
+| \*\*multiplicity\*\* | 1 | Specifies the multiplicity for SCF. |
+| \*\*conv\*\* | 1.0e-6 | Convergence criteria for DIIS. |
+| \*\*incremental\*\* | True | Enables incremental Fock build. | 
+| \*\*init_scf\*\* | no | Initial SCF setting. | 
+| \*\*init_it\*\* | 0 | Initial iteration count. | 
+| \*\*save_molden\*\* | True | Option to save a Molden file. |
 </details>
 
 <details>
@@ -240,9 +260,9 @@ The **tdhf** section handles time-dependent calculations.
   - **Default**: `50`
 </details>
 
-### Properties Calculation \[Properties\]
+### Properties Calculation \[PROPERTIES\]
 <details>
-<summary>[Properties] Defaults</summary>
+<summary>[PROPERTIES] Defaults</summary>
 
 | **Keyword** | **Default** | **Description** |
 |-------------|-------------|-----------------|
@@ -371,7 +391,7 @@ The **optimize** section handles geometry optimization.
     - `False`: Do not perform initial SCF iterations after the first optimization step.
 </details>
 
-### DLFIND Options \[DLFIND\
+### DLFIND Options \[DLFIND\]
 <details>
 <summary>[DLFIND] Defaults</summary>
 
