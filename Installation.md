@@ -89,9 +89,9 @@ export LD_LIBRARY_PATH=$OPENQP_ROOT/lib:$LD_LIBRARY_PATH
 After installation, you can run tests using the following commands:
 
 ```bash
-openqp --run-tests other       # Run tests from the 'other' folder in examples
-openqp --run-tests all         # Run all tests from all folders in examples
-openqp --run-tests path_to_folder  # Run tests from a specific folder
+openqp --run_tests other       # Run tests from the 'other' folder in examples
+openqp --run_tests all         # Run all tests from all folders in examples
+openqp --run_tests path_to_folder  # Run tests from a specific folder
 ```
 
 
