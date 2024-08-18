@@ -9,14 +9,14 @@ At the end of each tutorial, you will find a corresponding log file for the inpu
 
 ## Contents
 ### Calculations by OpenQP
+- [Energy Calculation with DFT](DFT Energy)
+- [Gradient Calculation with DFT](DFT Gradient)
 - [Energy Calculation with MRSF-TDDFT](MRSF-TDDFT Energy)
 - [Gradient Calculation with MRSF-TDDFT](MRSF-TDDFT Gradient)
 - [Energy Calculation with SF-TDDFT](SF-TDDFT Energy)
 - [Gradient Calculation with SF-TDDFT](SF-TDDFT Gradient)
 - [Energy Calculation with TDDFT](TDDFT Energy)
 - [Gradient Calculation with TDDFT](TDDFT Gradient)
-- [Energy Calculation with DFT](DFT Energy)
-- [Gradient Calculation with DFT](DFT Gradient)
 - [Numerical Hessian calculation with MRSF-TDDFT](MRSF-TDDFT Hessian)
 - [Numerical Hessian calculation with RHF/DFT](RHF/DFT Hessian)
 - [Optimization Calculation with RHF/DFT](RHF/DFT Optimization)
