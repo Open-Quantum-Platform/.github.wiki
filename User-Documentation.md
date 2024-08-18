@@ -6,7 +6,7 @@
 - **Transition State Searches**: Identify the transition states of any electronic state, crucial for understanding reaction mechanisms.
 - **Minimum Energy Conical Intersection Searches**: Locate the conical intersections, which are critical points where two electronic states intersect with minimal energy.
 - **Numerical Vibrational Frequency Calculations**: Compute vibrational frequencies numerically to analyze the vibrational modes of molecules.
-- **Nonadiabatic Coupling Calculations**: Compute nonadiabatic couplings between electronic states.
+- **Nonadiabatic Coupling Calculations**: Compute nonadiabatic couplings between electronic states. It computes both NACME and NAC Vector. The former is utilized during NAMD simulation, while the latter produces a full 3N Vector of NAC.
 
 For more detailed instructions, please refer to the provided keywords and examples.
 
