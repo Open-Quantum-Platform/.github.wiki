@@ -34,3 +34,5 @@ grad=3
 **[properties] Section**
 
 - **grad**: Specifies that the gradient calculation will be performed for the third state, likely referring to one of the excited states.
+
+[Back](Example%20Input%20Files)
