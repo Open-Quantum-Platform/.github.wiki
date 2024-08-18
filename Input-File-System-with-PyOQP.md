@@ -3,9 +3,9 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
 ## Full input sections and keywords
 
 ### General Keywords [SYSTEM]
+- Defaults
 <details>
-Default
- Default <summary>[SYSTEM]</summary>
+  <summary>[SYSTEM]</summary>
 
 | **Keyword** | **Default** | **Description** |
 |-------------|-------------|-----------------|
@@ -18,6 +18,7 @@ Default
 | **system2** | (none)      | Specifies a second molecular geometry, if needed. |
 | **d4**      | False       | Enables or disables DFT-D4 correction. |
 </details>
+-Details
 
 ### Initial Guess Settings [GUESS]
 <details>
