@@ -9,7 +9,8 @@ At the end of each tutorial, you will find a corresponding log file for the inpu
 
 ## Contents
 
-- [MRSF-TDDFT Examples](MRSF-TDDFT Examples)
+- [Energy Calculation with MRSF-TDDFT](MRSF-TDDFT Examples)
+- [Gradient Calculation with MRSF-TDDFT](MRSF-TDDFT Examples)
 - [SF-TDDFT Examples](SF-TDDFT Examples)
 - [TDDFT Examples](TDDFT Examples)
 - [DFT Examples](DFT Examples)
