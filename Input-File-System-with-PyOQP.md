@@ -3,9 +3,8 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
 ## Full input sections and keywords
 
 ### General Keywords [SYSTEM]
-- Defaults
 <details>
-  <summary>[SYSTEM]</summary>
+  <summary>[SYSTEM] Defaults</summary>
 
 | **Keyword** | **Default** | **Description** |
 |-------------|-------------|-----------------|
@@ -18,7 +17,20 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
 | **system2** | (none)      | Specifies a second molecular geometry, if needed. |
 | **d4**      | False       | Enables or disables DFT-D4 correction. |
 </details>
--Details
+<details>
+  <summary>[SYSTEM] Details</summary>
+
+| **Keyword** | **Default** | **Description** |
+|-------------|-------------|-----------------|
+| **charge**  | 0           | Specifies the molecular charge. |
+| **basis**   | (none)      | Defines the basis set. |
+| **functional** | (none)  | Specifies the exchange-correlation functional. |
+| **method**  | hf          | Defines the quantum mechanical method. |
+| **runtype** | energy      | Indicates the type of calculation to perform. |
+| **system**  | (none)      | Defines the molecular geometry, which can be provided as coordinates or an external XYZ file. |
+| **system2** | (none)      | Specifies a second molecular geometry, if needed. |
+| **d4**      | False       | Enables or disables DFT-D4 correction. |
+</details>
 
 ### Initial Guess Settings [GUESS]
 <details>
