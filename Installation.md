@@ -2,10 +2,11 @@
 
 OpenQP relies on several external libraries, including `tagarray`, `BLAS`, `LAPACK`, `nlOPT`, `libXC`, `SciPy`, `NumPy`, `libDLfind`, and `cffi`. These libraries are automatically downloaded and installed during the compilation and installation process, so a network connection is required.
 
-However, there are some prerequisites:
+However, there are some prerequisites and considerations:
 
 - **CMake (Version 3.25 or higher)**: This must be installed before starting the compilation process.
 - **BLAS/LAPACK**: The appropriate variants of these libraries should be pre-installed to ensure compatibility with your preferred setups.
+- **DFT-D4 Dispersion Correction**: It may not properly compile in a newer version of Linux. 
 
 **Note**: OpenQP currently supports only the GCC compiler due to specific features it utilizes. While using Ninja is optional, it can be beneficial for faster compilation, though OpenQP can be compiled without it.
 
