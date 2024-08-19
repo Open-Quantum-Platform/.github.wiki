@@ -11,8 +11,8 @@ Overall, **OpenQP** and **PyOQP** align with modern trends in high-performance s
 ## Contents
 
 - [Installation](Installation)
-- [Users' Guides](User%20Documentation)
-- [Developers' Guides](Developer's%20Documentation)
+- [User Guides: A Comprehensive Guide to Input Keywords with Examples](User%20Documentation)
+- [Developers' Guides with Practical Coding Examples](Developer's%20Documentation)
 - [Administrators' Guides](Administration%20Documentation)
 - [References](References)
 
