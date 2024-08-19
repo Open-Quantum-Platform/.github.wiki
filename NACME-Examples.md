@@ -61,7 +61,7 @@ export=True
 
 **\[input\] Section**
 
-- **system**: This is the coordination of your system, your system's coordination can be achieved through two primary methods for OQP. The first method employs the Standard Cartesian format, as illustrated in the provided example. The second method utilizes the .XYZ format. To leverage the.XYZ format, save your coordination details in this format within your input folder, for instance, H2O.xyz. Subsequently, it can be easily applied by specifying system=ref.xyz in your input file.
+- **system**: This is the coordination of your system, your system's coordination can be achieved through two primary methods for OpenQP. The first method employs the Standard Cartesian format, as illustrated in the provided example. The second method utilizes the .XYZ format. To leverage the.XYZ format, save your coordination details in this format within your input folder, for instance, H2O.xyz. Subsequently, it can be easily applied by specifying system=ref.xyz in your input file.
 Here is an example of.XYZ format:
 ```
 22
@@ -95,7 +95,7 @@ H        0.000000000      3.333448128      0.550067590
 
 - **runtype**: Specifies the type of calculation. energy means that the computation aims to determine the electronic energy of the molecule without performing geometry optimization or calculating properties like gradients or Hessians.
 
-- **basis**: The basis set used for the calculation, 6-31gs in this case. The 6-31gs is a split-valence basis set with polarization functions on heavy atoms, designed to provide a good balance between accuracy and computational cost. You can find all of the basis-sets supported by OQP within the basis_set folder.
+- **basis**: The basis set used for the calculation, 6-31gs in this case. The 6-31gs is a split-valence basis set with polarization functions on heavy atoms, designed to provide a good balance between accuracy and computational cost. You can find all of the basis-sets supported by OpenQP within the basis_set folder.
 
 **\[guess\] Section**
 
