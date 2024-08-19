@@ -46,7 +46,7 @@ spin 0
 coupling 1 2, 1 3, 2 3
 
 &openqp
-openqp /Users/cheolhochoi/clone/modules
+openqp /path/to/openqp
 threads 4
 use_hpc 0
 
