@@ -26,6 +26,7 @@ A new series of exchange-correlation (XC) functionals have been developed by **Q
 - **DTCAM-XI**
 - **DTCAM-XIV**
 - **DTCAM-VAEE**
+- **DTCAM-STG**
 
 To provide flexibility in tuning the DTCAM-B3LYP functional for optimal results in different calculations, you can select `functional=dtcam-tune`. This allows customization of the variables in the general formula of these range-separated hybrid functionals.
 
