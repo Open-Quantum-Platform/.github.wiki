@@ -88,8 +88,8 @@ nstate=5
 6. bash run script of run.sh
 ```bash
 # environment variables for OpenQP
-export PYRAI2MD=$HOME/clone/PYRAI2MD-hiam
-export OPENQP_ROOT=$HOME/clone/modules
+export PYRAI2MD=/path/to/PYRAI2MD-hiam
+export OPENQP_ROOT=/path/to/openqp
 # run command
 pyrai2md input
 ```
