@@ -1,3 +1,6 @@
+## An example of performing NAMD using OpenQP and PyRAI2MD. 
+Note that /path/to/... should be replaced with real paths.
+
 1. Installation of PyRAI2MD
 
 ```bash
