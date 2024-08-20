@@ -25,7 +25,7 @@
   - **Details**: Check available options in the `opq/share/basis_sets` directory.
   - **Default**: _None_ (no default value)
 - **functional**: Defines the functional to be used.
-  - **Details**: Various functionals can be chosen including DTCAM series. For more information, visit the [DTCAM-Functionals](DTCAM-Functionals) page. Special functionals like DTCAM-VEE, DTCAM-AEE, DTCAM-XI, DTCAM-XIV, DTCAM-VAEE are available.
+  - **Details**: Various functionals can be chosen including DTCAM series such as DTCAM-VEE, DTCAM-AEE, DTCAM-XI, DTCAM-XIV, DTCAM-VAE. For more information, visit the [DTCAM-Functionals](DTCAM-Functionals) page. 
   - **Default**: _None_ (will default to Hartree-Fock if not set)
 - **method**: Specifies the type of HF/DFT calculation to perform.
   - **Options**:
