@@ -31,7 +31,7 @@
        - `B3LYP`: A popular hybrid functional that combines Hartree-Fock exchange with density functional theory (DFT) exchange-correlation.
        - `BHHLYP`: This functional incorporates a higher proportion of Hartree-Fock exchange, which can be useful for systems where greater exact exchange is required.
        - `CAM-B3LYP`: A range-separated hybrid functional, CAM-B3LYP is designed to improve the description of charge-transfer excitations by blending short-range and long-range exchange-correlation effects.
-       - Many others in libXC
+       - Many others in [libXC](https://libxc.gitlab.io/functionals/previous/libxc-5.1.7/). Note that OpenQP utilizes libXC version 5.1.7.
     - Functionals for MRSF-TDDFT Calculations
        - `DTCAM-VEE`: Designed for vertical excitation energy (VEE) calculations.
        - `DTCAM-AEE`: Suitable for VEEs as well as conical intersections.
