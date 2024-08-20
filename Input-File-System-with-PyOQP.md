@@ -25,7 +25,7 @@
   - **Details**: Check available options in the `openqp/share/basis_sets` directory. The name of file is the corresponding basis set.
   - **Default**: 6-31g
 - **functional**: Defines the functional to be used.
-  - **Default**: _None_ (will default to Hartree-Fock if not set)
+  - **Default**: _None_ (default to Hartree-Fock if not set)
   - **Details**: When setting up DFT and TD-DFT calculations, you have the option to select from various functionals, depending on the specific needs of your study. Below is a summary of the available functionals:  
     - Standard Functionals
        - `B3LYP`: A popular hybrid functional that combines Hartree-Fock exchange with density functional theory (DFT) exchange-correlation.
