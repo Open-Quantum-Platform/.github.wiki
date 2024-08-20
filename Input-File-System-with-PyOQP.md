@@ -5,7 +5,7 @@
 | **Keyword** | **Default** | **Description** |
 |-------------|-------------|-----------------|
 | **charge** | 0 | Specifies the molecular charge. |
-| **basis** | (none) | Defines the basis set. |
+| **basis** | 6-31g | Defines the basis set. |
 | **functional** | (none) | Specifies the exchange-correlation functional. |
 | **method** | hf | Defines the quantum mechanical method. |
 | **runtype** | energy | Indicates the type of calculation to perform. |
