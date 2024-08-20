@@ -22,8 +22,8 @@
 - **charge**: Specifies the total molecular charge.
   - **Default**: `0`
 - **basis**: Sets the basis set for the calculation.
-  - **Details**: Check available options in the `opq/share/basis_sets` directory.
-  - **Default**: _None_ (no default value)
+  - **Details**: Check available options in the `openqp/share/basis_sets` directory. The name of file is the corresponding basis set.
+  - **Default**: 6-31g
 - **functional**: Defines the functional to be used.
   - **Default**: _None_ (will default to Hartree-Fock if not set)
   - **Details**: When setting up DFT and TD-DFT calculations, you have the option to select from various functionals, depending on the specific needs of your study. Below is a summary of the available functionals:  
