@@ -25,8 +25,21 @@
   - **Details**: Check available options in the `opq/share/basis_sets` directory.
   - **Default**: _None_ (no default value)
 - **functional**: Defines the functional to be used.
-  - **Details**: Various functionals can be chosen including DTCAM series such as DTCAM-VEE, DTCAM-AEE, DTCAM-XI, DTCAM-XIV, DTCAM-VAE. For more information, visit the [DTCAM-Functionals](DTCAM-Functionals) page. 
   - **Default**: _None_ (will default to Hartree-Fock if not set)
+  - **Details**: When setting up DFT and TD-DFT calculations, you have the option to select from various functionals, depending on the specific needs of your study. Below is a summary of the available functionals:  
+    - Standard Functionals
+       - `B3LYP`: A popular hybrid functional that combines Hartree-Fock exchange with density functional theory (DFT) exchange-correlation.
+       - `BHHLYP`: This functional incorporates a higher proportion of Hartree-Fock exchange, which can be useful for systems where greater exact exchange is required.
+       - `CAM-B3LYP`: A range-separated hybrid functional, CAM-B3LYP is designed to improve the description of charge-transfer excitations by blending short-range and long-range exchange-correlation effects.
+       - Many others in libXC
+    - Functionals for MRSF-TDDFT Calculations
+       - `DTCAM-VEE`: Designed for vertical excitation energy (VEE) calculations.
+       - `DTCAM-AEE`: Suitable for VEEs as well as conical intersections.
+       - `DTCAM-XI`: Optimized for core and valence ionization potentials.
+       - `DTCAM-XIV`: Optimized for core and valence ionization potentials as well as VEE.
+       - `DTCAM-VAEE`: Optimized for VEE with Double-Tuning and Valence Attenuation Concepts.
+Each of these functionals has been developed to enhance the accuracy and reliability of MRSF-TDDFT calculations, offering specialized capabilities for different types of electronic excitations and energy evaluations. For more information, visit the [DTCAM-Functionals](DTCAM-Functionals) page.
+
 - **method**: Specifies the type of HF/DFT calculation to perform.
   - **Options**:
     - `hf`: Time-independent calculations, including HF and DFT. _(Default)_
