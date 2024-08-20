@@ -38,6 +38,7 @@
        - `DTCAM-XI`: Optimized for core and valence ionization potentials.
        - `DTCAM-XIV`: Optimized for core and valence ionization potentials as well as VEE.
        - `DTCAM-VAEE`: Optimized for VEE with Double-Tuning and Valence Attenuation Concepts.
+       
 Each of these functionals has been developed to enhance the accuracy and reliability of MRSF-TDDFT calculations, offering specialized capabilities for different types of electronic excitations and energy evaluations. For more information, visit the [DTCAM-Functionals](DTCAM-Functionals) page.
 
 - **method**: Specifies the type of HF/DFT calculation to perform.
