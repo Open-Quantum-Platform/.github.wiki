@@ -10,7 +10,7 @@ brew install cmake ninja
 ```
 3. Download OQP.
 ```bash
-git clone ssh://git@qchemlab.knu.ac.kr:21022/open-quantum-package/modules.git
+git clone ssh://git@github.com:Open-Quantum-Platform/openqp.git
 ```
 4. We should use gcc by Homebrew rather than the gcc provided by OSX. Typically, the gcc by Homebrew has a specific version number on its name like gcc-11. Assuming you have version 11 of gcc, the cmake script should be modified as
 ```bash
