@@ -44,7 +44,7 @@ git clone https://github.com/Open-Quantum-Platform/openqp.git
 To compile OpenQP with Ninja and enable OpenMP parallelization, follow these steps:
 
 ```bash
-cd modules
+cd openqp
 cmake -B build -G Ninja -DUSE_LIBINT=OFF -DCMAKE_C_COMPILER=gcc -DCMAKE_CXX_COMPILER=g++ -DCMAKE_Fortran_COMPILER=gfortran -DCMAKE_INSTALL_PREFIX=. -DENABLE_OPENMP=ON -DLINALG_LIB_INT64=OFF
 ninja -C build install
 pip install pyoqp/.
@@ -58,7 +58,7 @@ bash pyoqp/patch.sh
 If you prefer to compile OpenQP without using Ninja and without OpenMP support, use the following commands:
 
 ```bash
-cd modules
+cd openqp
 cmake -B build -DUSE_LIBINT=OFF -DCMAKE_C_COMPILER=gcc -DCMAKE_CXX_COMPILER=g++ -DCMAKE_Fortran_COMPILER=gfortran -DCMAKE_INSTALL_PREFIX=. -DENABLE_OPENMP=ON -DLINALG_LIB_INT64=OFF
 make -C build install
 pip install pyoqp/.
