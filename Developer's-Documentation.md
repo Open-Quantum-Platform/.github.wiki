@@ -12,7 +12,7 @@ As illustrated in Fig. below, the Open Quantum Platform (**OpenQP**) is built on
 
 ## Contents
 
-- [Design Principles of OpenQP](Structure%20of%20OpenQP)
+- [Interface Structure of OpenQP](Structure%20of%20OpenQP)
 - [Quantum Chemistry Modules for Easy Interoperability](Modules%20of%20OpenQP)
 - [Simple Data Structure for Easy Interoperability](Data%20of%20OpenQP)
 - [Dynamic Memory Allocation/Deallocation by TagArray Across Languagues](Tagarray)
