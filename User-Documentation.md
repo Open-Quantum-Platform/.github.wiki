@@ -1,6 +1,6 @@
 ## PyOQP
 
-**PyOQP** is the primary wrapper for the Open Quantum Platform (OpenQP), developed by **Prof. Jingbai Li** at the Hoffmann Institute of Advanced Materials, Shenzhen, China. Leveraging the energy and gradient information from Oqua, PyOQP enables users to perform a variety of quantum chemical calculations, including:
+**PyOQP** is the primary wrapper for the Open Quantum Platform (OpenQP), developed by **Prof. Jingbai Li** at the Hoffmann Institute of Advanced Materials, Shenzhen, China. Leveraging the energy and gradient information from OpenQP, PyOQP enables users to perform a variety of quantum chemical calculations, including:
 
 - **Geometry Optimization**: Optimize the geometry of any electronic state to find the lowest energy configuration.
 - **Transition State Searches**: Identify the transition states of any electronic state, crucial for understanding reaction mechanisms.
