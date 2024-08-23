@@ -122,6 +122,6 @@ CMD ["/bin/bash"]
 
 For more details and command syntax, refer to the [Docker manual](https://docs.docker.com/engine/reference/builder/).
 
-[Going back to Administration Documentation](Administration20%Documentation)
+[Going back to Administration Documentation](Administration%20Documentation)
 
 
