@@ -25,7 +25,7 @@ For installation guides specific to [MacOS](MacOS), [Ubuntu](Ubuntu), and [CentO
 
 ---
 
-### 2. **Downloading OQP Source Files**
+### 2. **Downloading OpenQP Source Files**
 
 To download the source files for OpenQP, use the following command:
 
