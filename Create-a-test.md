@@ -7,4 +7,4 @@ That’s it!
 
 Now, if you run `openqp --run_test <your_subdirectory_name>`, it will execute the tests for your files.
 
-[Going back to Code Examples](Code Examples)
+[Going back to Code Examples](Code%20Examples)
