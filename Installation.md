@@ -69,7 +69,7 @@ bash pyoqp/patch.sh
 
 - **Sequential Execution without OpenMP**: To run OpenQP sequentially, without OpenMP, include `-DENABLE_OPENMP=OFF` in the CMake command.
 - **Use of libint**: Including `-DUSE_LIBINT=ON` will replace the default ERI (based on Rys Quadrature) with libint.
-
+- Use `-DLINALG_LIB_INT64=OFF` to ensure compatibility with third-party software like libdlfind compiled with 32-bit BLAS.
 ---
 
 ### **Environmental Settings**
@@ -80,6 +80,13 @@ Set the necessary environment variables as follows:
 export OPENQP_ROOT=/path/to/openqp
 export OMP_NUM_THREADS=4
 export LD_LIBRARY_PATH=$OPENQP_ROOT/lib:$LD_LIBRARY_PATH
+```
+
+**Special Environmental Settings for MKL Math Library:**
+
+```bash
+export MKL_INTERFACE_LAYER="LP64"                            # Due to -DLINALG_LIB_INT64=OFF
+export MKL_THREADING_LAYER=SEQUENTIAL
 ```
 
 ---
