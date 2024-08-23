@@ -12,5 +12,3 @@ PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materia
       TBA
 
 [Going back to Users' Guides](User%20Documentation)
-
-[Going back to Main](Open%20Quantum%20Platform%20Documentation)
