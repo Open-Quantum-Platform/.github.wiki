@@ -12,10 +12,10 @@ For more detailed instructions, please refer to the provided keywords and exampl
 
 ## Contents
 
-- [Input File System with PyOQP](Input File System with PyOQP)
-- [Example Input Files](Example Input Files) 
+- [Input File System with PyOQP](Input%20File%20System%20with%20PyOQP)
+- [Example Input Files](Example%20Input%20Files) 
 - [Understanding MRSF-TDDFT](Understanding%20MRSF-TDDFT)
-- [Running Jobs with PyOQP](Running jobs with pyOQP) 
-- [Original Input File System (deprecated)](Original Input File System) 
+- [Running Jobs with PyOQP](Running%20jobs%20with%20pyOQP) 
+- [Original Input File System (deprecated)](Original%20Input%20File%20System) 
 
 [Going back to Main](Home)
