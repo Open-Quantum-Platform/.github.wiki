@@ -2,7 +2,7 @@
 
 PyOQP is initiated by Prof. Jingbai Li at Hoffmann Institute of Advanced Materials, Shenzhen, China, which is a new Python interface of liboqp.so core OQP library.
 
-1. run oqp with command
+1. run OpenQP with command
 
       openqp input
 
