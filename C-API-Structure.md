@@ -124,4 +124,4 @@ end type
 This process outlines how to set up and run quantum chemical calculations using the Open Quantum Platform through its C API, ensuring a seamless integration between C and Fortran components.
 
 
-[Going back to Developer Documentation](Developer's Documentation)
+[Going back to Developer's Documentation](Developer's%20Documentation)
