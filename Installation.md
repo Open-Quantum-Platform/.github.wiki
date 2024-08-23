@@ -21,7 +21,6 @@ For installation guides specific to [MacOS](MacOS), [Ubuntu](Ubuntu), and [CentO
 - **libDLfind** (Version >= 0.0.3)
 - **cffi**
 - **Ninja** (Optional)
-- **Python 3** with `cffi` package installed
 
 ---
 
