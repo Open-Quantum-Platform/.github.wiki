@@ -1,5 +1,5 @@
 ## Time-Dependent Density Functional Theory (TDDFT)
-
+<details>
 Time-Dependent Density Functional Theory (TDDFT) offers a practical framework for studying excited states in quantum systems, particularly when the external perturbation is relatively small, preserving the ground state's integrity. In such cases, the system's responses are primarily dependent on the ground-state wave function. This formulation has significant advantages:
 
 - **Excited State Derivation**: TDDFT allows us to derive excited states as variations or responses of the ground state, eliminating the need for additional methods to obtain excited states. In essence, any excited state can be obtained as a "response state" of the ground state.
@@ -13,7 +13,7 @@ However, despite its popularity, the Linear-Response (LR)-TDDFT method has some 
 4. **Lack of Coupling**: It lacks the capability to model the coupling between ground and excited states, which is essential for conical intersections (CI) and avoided crossings.
 
 Researchers and scientists should be aware of these limitations when applying LR-TDDFT and consider alternative methods or approaches for cases where these limitations may impact the accuracy of their calculations.
-
+<\details>
 ## Spin-Flip Time-Dependent Density Functional Theory (SF-TDDFT)
 
 Spin-Flip Time-Dependent Density Functional Theory (SF-TDDFT) offers an efficient solution to several drawbacks associated with the Linear-Response (LR)-TDDFT method. SF-TDDFT takes a different approach by considering an open-shell high-spin triplet state (e.g., Restricted Open-Shell Hartree-Fock or ROHF) as a reference, in contrast to the closed-shell reference used in LR-TDDFT.
