@@ -68,7 +68,7 @@ bash pyoqp/patch.sh
 
 - **Sequential Execution without OpenMP**: To run OpenQP sequentially, without OpenMP, include `-DENABLE_OPENMP=OFF` in the CMake command.
 - **Use of libint**: Including `-DUSE_LIBINT=ON` will replace the default ERI (based on Rys Quadrature) with libint.
-- Use `-DLINALG_LIB_INT64=OFF` to ensure compatibility with third-party software like libdlfind compiled with 32-bit BLAS.
+- Use `-DLINALG_LIB_INT64=OFF` to ensure compatibility with third-party software like libdlfind compiled with BLAS index arrays with the 32-bit integer type.
 ---
 
 ### **Environmental Settings**
