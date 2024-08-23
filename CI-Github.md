@@ -47,3 +47,5 @@ To create or update the Docker image used in CI, follow these steps:
    - This will make the image the default for all branches during CI. Don’t forget to revert any changes you made to the CI configuration file in your branch.
 
 By following these steps, you can effectively manage and update the Docker images used in the OQP CI pipeline on GitHub, ensuring that all necessary software and tools are available for building and running the platform.
+
+[Going back to Administration Documentation](Administration%20Documentation)
