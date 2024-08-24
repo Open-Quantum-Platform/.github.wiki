@@ -20,7 +20,7 @@ At the end of each tutorial, you will find a corresponding log file for the inpu
 - [Energy Calculation with MRSF-TDDFT](MRSF-TDDFT%20Energy)
 - [Gradient Calculation with MRSF-TDDFT](MRSF-TDDFT%20Gradient)
 - [Numerical Hessian calculation with MRSF-TDDFT](MRSF-TDDFT%20Hessian)
-- [Numerical Hessian calculation with RHF/DFT](RHF/DFT%20Hessian)
+- [Numerical Hessian calculation with RHF/DFT](RHF%20DFT%20Hessian)
 - [Optimization Calculation with RHF/DFT](RHF%20DFT%20Optimization)
 - [Optimization Calculation with MRSF-TDDFT](MRSF-TDDFT%20Optimization)
 - [Optimization Calculation with MRSF-TDDFT Minimum Energy Path(MEP)](MRSF-TDDFT%20MEP%20Optimization)
