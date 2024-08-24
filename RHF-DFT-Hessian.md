@@ -69,4 +69,4 @@ H        0.533194329     -0.533194329     -0.614469223
 
 
 
-[Back](Quantum%20Chemistry%20Documentation)
+[Back](Example%20Input%20Files)
