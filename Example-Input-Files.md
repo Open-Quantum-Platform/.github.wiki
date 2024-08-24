@@ -26,7 +26,7 @@ At the end of each tutorial, you will find a corresponding log file for the inpu
 - [Optimization Calculation with MRSF-TDDFT Minimum Energy Path(MEP)](MRSF-TDDFT%20MEP%20Optimization)
 - [Optimization Calculation with MRSF-TDDFT Minimum Energy Conical Intersection(MECI)](MRSF-TDDFT%20MECI%20Optimization)
 - [NACME Calculation with MRSF-TDDFT](MRSF-TDDFT%20NACME)
-- [Using and Tuning DTCAM- Functionals](DTCAM-Functionals)
+- [Using DTCAM- Functionals](DTCAM-Functionals)
 - [MECI Search](MECI%20Search)
 
 ### Interoperations with External SW
