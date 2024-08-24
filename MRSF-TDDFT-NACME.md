@@ -30,7 +30,7 @@ Follow the order of the inputs as listed on this page to ensure accurate results
 
 ```
 [input]
-basis=6-31g*
+basis=6-31gs
 functional=bhhlyp
 method=tdhf
 runtype=energy
