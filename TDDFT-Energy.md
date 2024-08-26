@@ -37,7 +37,7 @@ H        0.533194329     -0.533194329     -0.614469223
 
 - **runtype**: Specifies the type of calculation. energy means that the computation aims to determine the electronic energy of the molecule without performing geometry optimization or calculating properties like gradients or Hessians.
 
-- **basis**: The basis set used for the calculation, 6-31gs in this case. The 6-31gs is a split-valence basis set with polarization functions on heavy atoms, designed to provide a good balance between accuracy and computational cost. You can find all of the basis-sets supported by OpenQP within the basis_set folder. Note that the basis-set files names are like 6-31g* -> 6-31g(d), 6-31g** -> 6-31g(d,p) so these is no * at all. 
+- **basis**: The basis set used for the calculation, 6-31gs in this case. The 6-31gs is a split-valence basis set with polarization functions on heavy atoms, designed to provide a good balance between accuracy and computational cost. You can find all of the basis-sets supported by OpenQP within the basis_set folder. Note that the basis-set file names are like 6-31g* -> 6-31g(d), 6-31g** -> 6-31g(d,p) so there are no * at all. 
  
 - **functional**: Specifies the use of the b3lyp5 functional, a widely used hybrid functional in DFT calculations that combines local and non-local exchange-correlation effects. The B3LYP functional is known for its general applicability and good performance across a wide range of molecular systems.
 
