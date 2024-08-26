@@ -76,4 +76,4 @@ The `hfscale` parameter determines the proportion of Hartree-Fock exchange inclu
   - The `hfscale` parameter is used to set the proportion of Hartree-Fock exchange directly.
   - For example, `hfscale=0.55` means that 55% of the exchange interaction is treated using the exact Hartree-Fock method, while the remaining 45% is treated using the density functional approximation (DFA).
 
-[Back](Tuning%20DTCAM-%20Functional)
+[Back](DTCAM-Functionals)
