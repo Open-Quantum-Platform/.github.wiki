@@ -30,7 +30,7 @@ Follow the order of the inputs as listed on this page to ensure accurate results
 
 ```
 [input]
-basis=6-31gs
+basis=6-31g(d)
 functional=bhhlyp
 method=tdhf
 runtype=energy
@@ -95,7 +95,7 @@ H        0.000000000      3.333448128      0.550067590
 
 - **runtype**: Specifies the type of calculation. energy means that the computation aims to determine the electronic energy of the molecule without performing geometry optimization or calculating properties like gradients or Hessians.
 
-- **basis**: The basis set used for the calculation, 6-31gs in this case. The 6-31gs is a split-valence basis set with polarization functions on heavy atoms, designed to provide a good balance between accuracy and computational cost. You can find all of the basis-sets supported by OpenQP within the basis_set folder.
+- **basis**: The basis set used for the calculation, 6-31gs in this case. The 6-31gs is a split-valence basis set with polarization functions on heavy atoms, designed to provide a good balance between accuracy and computational cost. You can find all of the basis-sets supported by OpenQP within the basis_set folder. Note that the basis-set file names are like 6-31g* -> 6-31g(d), 6-31g** -> 6-31g(d,p) so there are no * at all. 
 
 **\[guess\] Section**
 
@@ -126,7 +126,7 @@ H        0.000000000      3.333448128      0.550067590
 **Second Input**
 ```
 [input]
-basis=6-31g*
+basis=6-31g(d)
 functional=bhhlyp
 method=tdhf
 runtype=nacme
