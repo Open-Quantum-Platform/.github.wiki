@@ -25,6 +25,7 @@ At the end of each tutorial, you will find a corresponding log file for the inpu
 - [Optimization Calculation with MRSF-TDDFT](MRSF-TDDFT%20Optimization)
 - [Optimization Calculation with MRSF-TDDFT Minimum Energy Path(MEP)](MRSF-TDDFT%20MEP%20Optimization)
 - [Optimization Calculation with MRSF-TDDFT Minimum Energy Conical Intersection(MECI)](MRSF-TDDFT%20MECI%20Optimization)
+- [Initial Guess Settings for Self-consistent Field Calculations](Initial%20Guess%Options)
 - [NACME Calculation with MRSF-TDDFT](MRSF-TDDFT%20NACME)
 - [Using Molden File](Using%20Molden%20File)
 - [Using DTCAM- Functionals](DTCAM-Functionals)
