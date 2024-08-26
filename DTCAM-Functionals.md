@@ -3,7 +3,7 @@ Density Functional Theory (MRSF-TDDFT) and its custom exchange-correlation funct
 as the DTCAM series (VAEE, XI, XIV, AEE, and VEE). 
 To use these functionals you can easily put functionals=dtcam-vaee or others in the [input] section. 
 
-## An Examples of an MRSF-TDDFT Energy calculation
+## An Examples of an MRSF-TDDFT DTCAM-VAEE Energy calculation
 
 ```
 [input]
