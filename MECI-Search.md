@@ -15,7 +15,7 @@ runtype=meci
 functional=bhhlyp
 charge=0
 method=tdhf
-basis=6-31g*
+basis=6-31g(d)
 
 [scf]
 type=rohf
