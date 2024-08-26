@@ -7,7 +7,7 @@ system=
    H   0.5331943294  -0.5331943294  -0.6144692230
 charge=0
 functional=bhhlyp
-basis=6-31gs
+basis=6-31g(d)
 runtype=hess
 method=tdhf
 
@@ -38,7 +38,7 @@ H        0.533194329     -0.533194329     -0.614469223
 
 - **runtype**: Set to hess, indicating that the calculation will focus on obtaining the Hessian matrix, which involves calculating second derivatives of the energy with respect to nuclear coordinates.
 
-- **basis**: The basis set used for the calculation, 6-31gs in this case. The 6-31gs is a split-valence basis set with polarization functions on heavy atoms, designed to provide a good balance between accuracy and computational cost. You can find all of the basis-sets supported by OpenQP within the basis_set folder.
+- **basis**: The basis set used for the calculation, 6-31gs in this case. The 6-31gs is a split-valence basis set with polarization functions on heavy atoms, designed to provide a good balance between accuracy and computational cost. You can find all of the basis-sets supported by OpenQP within the basis_set folder. Note that the basis-set file names are like 6-31g* -> 6-31g(d), 6-31g** -> 6-31g(d,p) so there are no * at all. 
  
 - **functional**: Specifies the DFT functional to be used. bhhlyp is a hybrid functional that combines Hartree-Fock exchange with B88 exchange and LYP correlation. It's known for its good performance in a variety of systems.
 
